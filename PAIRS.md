@@ -1,0 +1,52 @@
+# The 105 simultaneous extensions in ErdÅ‘s #835
+
+## Scope
+
+All indices below start at zero. We consider k=16 and an order-17 point symmetry that permutes the colours. The result here excludes the starter partition in witness.json, **even if every triple is allowed to change**. It does not exclude arbitrary starter partitions or arbitrary colourings.
+
+## Reduction
+
+Write F for the fifteen fixed points. Label the other points and the colours by residues modulo 17, with the symmetry adding one on both sets. This is possible by the prime-order analysis in README.md. Normalize the block F plus point 0 to have colour zero. Each 15-set has all colours on its extensions, since the union of any two extensions has size 17. On every translation orbit of 16-sets there is exactly one block of colour zero.
+
+For i in F let M_i be the pairs of residues completing F minus i to colour zero. For each residue u, the extensions of (F minus i) plus u show that M_i is a matching of the 16 nonzero residues, with 0 excluded because it completes F. Every circular distance occurs once by translation. The 17-set F plus a pair of nonzero residues shows that the 15 matchings partition the edges on the nonzero residues.
+
+For two omitted indices i,j let L_ij be the triples of residues completing the remaining 13 fixed points to colour zero. Every one of the 40 translation orbits of triples must occur once. Given a pair of residues, the corresponding 15-set can be extended either by restoring i or j or by adding a third residue. Therefore L_ij covers each edge of K17 outside M_i and M_j once and covers none of those two matchings. Conversely these tests express all lower extension conditions for this pair.
+
+Two tables L_ij and L_ih for distinct j,h must share no triple. Otherwise their two blocks have intersection 15 and the same colour. By translation this also excludes all conflicts of nonzero colours. Tables for disjoint index pairs cannot create such a conflict as they already differ in two fixed points. There are exactly 8400 permitted incidences (i,t) between indices and triples, since for each i exactly 8 times 15 triples contain a matching edge. Choosing 105 times 40 triples uses 8400 incidences. Thus the disjointness condition saturates every permitted incidence. This argument concerns the first three layers only.
+
+## Computation
+
+For each pair there are 456 candidate triples. Indeed each of the 16 forbidden edges excludes 15 triples, with 16 double counts at the vertices of the two matchings and no triangles in their union. An exact cover has 160 columns (120 edges and 40 orbits). Each row covers three edges and one orbit.
+
+Running python audit.py individual.json verifies 105 individual tables directly and checks their 17 translates. These particular tables violate 2931 incidences counted with excess multiplicity. For example L_01 and L_02 both contain (1,10,11). Failure of this assembly alone would prove nothing about alternative choices.
+
+To settle the simultaneous question it suffices to keep the six pairs (0,y), y=1 through 6. Exhaustively enumerate each table, then count disjoint choices. The first column gives y in the order used to add the tables.
+
+| y | Exact covers for this pair | Compatible choices so far |
+|---|---:|---:|
+| 1 | 452 | 452 |
+| 2 | 471 | 15367 |
+| 6 | 484 | 33686 |
+| 5 | 490 | 3901 |
+| 3 | 499 | 18 |
+| 4 | 521 | 0 |
+
+Consequently even the seven labelled matchings M_0 through M_6 cannot coexist in a solution with the stated action. The particular L_01 of witness.json plays no role in this negative result.
+
+## Why the enumeration is exhaustive
+
+In enumerate.c each column stores a bit for each available row containing it, with bit 15 reserved for already covered columns. The program checks that degrees are at most 15. For each selected row its precomputed mask removes all rows intersecting it. Covered columns retain their high bit and are skipped. The ordinary build imposes no extra exclusions. The optional SIMD path chooses the same minimum using the degree in bits 8 to 12 and the column index in bits 0 to 7. At depth d precisely 4d columns are covered. Every completion must contain exactly one available row meeting the chosen uncovered column, so branching over its bits partitions all completions. Zero degree ends a branch. Depth 40 is a complete cover.
+
+combine.py constructs for each pair of domains a mask of allowed later rows for each earlier row. Intersection with the current options retains exactly the tables disjoint from all earlier choices. The recursion visits all compatible choices once. A second review independently checked all 2917 output tables and reproduced the prefix counts by successively forming unions of disjoint triple sets. That review did not independently repeat the exhaustive C generation.
+
+## Reproduction
+
+Use Python 3.13 without -O and a C compiler with GCC or Clang builtins. The following commands run from the repository root. The scalar build works without AVX-512. On the research machine Zig 0.13 was used as the compiler via zig cc with -march=native for acceleration.
+
+    python verify.py
+    python audit.py individual.json
+    cc -O3 enumerate.c -o fast.exe
+    python free.py 1 2 3 4 5 6
+    python combine.py free 1 2 3 4 5 6
+
+The last two commands regenerate domains and count compatible choices. Use a clean checkout. The summary of local tables can be verified without a compiler. The local positive witnesses and the exhaustive negative computation have different purposes.
