@@ -25,6 +25,10 @@ x = {(p, t): fresh() for p in P for t in T}
 # XOR variables used to put the 15 interchangeable matching labels in
 # lexicographic order by their 120-bit edge indicators.
 diff = {(i, e): fresh() for i in range(14) for e in M_edges}
+mul_diff = {(h, e): fresh() for h in range(2, 17) for e in M_edges}
+
+def scaled_edge(e, h):
+    return tuple(sorted((h * e[0] % 17, h * e[1] % 17)))
 
 x_by_pair_edge = defaultdict(list)
 x_by_pair_orbit = defaultdict(list)
@@ -82,6 +86,19 @@ for i in range(14):
         solver.add_clause([a, -b, d])
     for r, e in enumerate(M_edges):
         solver.add_clause([-z[i, e], z[i + 1, e]] + [diff[i, q] for q in M_edges[:r]])
+
+# Multiplying all residues by any nonzero h preserves translation orbits
+# and starter status. Normalize the least matching M_0 to the least of its
+# 16 multiplier images, removing this remaining global residue symmetry.
+for h in range(2, 17):
+    for e in M_edges:
+        a, b, d = z[0, e], z[0, scaled_edge(e, h)], mul_diff[h, e]
+        solver.add_clause([-a, -b, -d])
+        solver.add_clause([a, b, -d])
+        solver.add_clause([-a, b, d])
+        solver.add_clause([a, -b, d])
+    for r, e in enumerate(M_edges):
+        solver.add_clause([-z[0, e], z[0, scaled_edge(e, h)]] + [mul_diff[h, q] for q in M_edges[:r]])
 
 # Each pair table covers precisely the edges outside its two matchings.
 for i, j in P:
