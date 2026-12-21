@@ -1,9 +1,9 @@
-"""Two-star LP with arbitrary uniform partial class matchings by shape.
+"""Exact separator for two-star partial class-matching families.
 
 For each partition shape, relative S14 cycle type, and admissible matching
-size, use a uniform partial matching of ordinary class slots. The edge between
-the two exceptional classes is forbidden because the corresponding leaves are
-adjacent. The LP also enforces the exact marginal probability of every shape.
+size, test two uniform partial matching laws: all matchings avoiding the
+exceptional edge, and all matchings avoiding every diagonal edge. The exact
+shape marginal is enforced in the separation certificate.
 """
 
 from collections import Counter
@@ -11,7 +11,6 @@ from functools import lru_cache
 from fractions import Fraction as F
 from itertools import product
 from math import comb, factorial, prod
-from scipy.sparse import lil_matrix
 
 import moment_two_stars_s14_cycle_lp as s14
 import moment_two_stars_symmetric_lp as base
@@ -19,11 +18,10 @@ import moment_two_stars_coupling as coupling
 
 
 SEPARATOR = tuple(map(F, (
-    -1, F(-50402845, 830303581), 1, -1, -1, 1, -1, -1,
-    -1, 1, 1, -1, 1, 1, -1, -1, 1, -1, 1, 1,
-    -1, -1, 1, -1, -1, -1, 1, 1,
-    F(-352400623, 352457300), F(-975868569, 980871977),
-    F(-891897669, 896661748), -1,
+    -1, F(2856332, 792066581), 1, -1, -1, 1, -1, -1,
+    -1, 1, F(39536929, 93196660), -1, 1, 1, -1, -1,
+    1, -1, 1, 1, -1, -1, 1, -1, -1, -1, 1, 1,
+    -1, F(-803624415, 806957092), F(-208091866, 208998105), -1,
 )))
 
 
@@ -35,10 +33,15 @@ def match_count(s, h):
     return choose(s, h) ** 2 * factorial(h) if h >= 0 else 0
 
 
-def partial_edge_probability(shape, special, exceptional, u, v, h):
+def partial_edge_probability(shape, special, exceptional, u, v, h,
+                             derange_all=False):
     s = len(shape) - 1
     if s == 0 or u == special or v == special:
         return F(0)
+    if derange_all:
+        if s < 2 or u == v:
+            return F(0)
+        return F(h, s * (s - 1))
     if exceptional == special:
         return F(h, s * s)
     if u == exceptional and v == exceptional:
@@ -53,11 +56,22 @@ def partial_edge_probability(shape, special, exceptional, u, v, h):
     return F(containing, total)
 
 
-def validate_matching_law(shape, h):
+def validate_matching_law(shape, h, derange_all=False):
     s = len(shape) - 1
     assert 0 <= h <= s and 2 * s - h <= 15
     if s == 0:
         assert h == 0
+        return
+    if derange_all:
+        if s == 1:
+            assert h == 0
+            return
+        assert s >= 2
+        cycle_edges = {(i, (i + 1) % s) for i in range(s)}
+        assert len(cycle_edges) == s and all(i != j for i, j in cycle_edges)
+        p = F(h, s * (s - 1))
+        assert s * (s - 1) * p == h
+        assert (s - 1) * p == F(h, s) <= 1
         return
     # If the exceptional class is special, every ordinary edge has inclusion
     # probability h/s^2 and every row has expected degree h/s <= 1.
@@ -76,7 +90,7 @@ def validate_matching_law(shape, h):
 
 
 @lru_cache(maxsize=None)
-def moment_shape(left_indices, right_indices, shape, h):
+def moment_shape(left_indices, right_indices, shape, h, derange_all=False):
     tags = [("S", -1), ("P", 0)]
     tags += [("P", i) for i in left_indices]
     tags += [("P", i) for i in right_indices]
@@ -121,12 +135,13 @@ def moment_shape(left_indices, right_indices, shape, h):
         exceptional = assign[("P", 0)]
         u = assign[("P", left_indices[0])]
         v = assign[("P", right_indices[0])]
-        p = partial_edge_probability(shape, special, exceptional, u, v, h)
+        p = partial_edge_probability(shape, special, exceptional, u, v, h,
+                                     derange_all)
         result += F(numerator, denominator) * p
     return result
 
 
-def transformed_moment(row, shape, h, relative_perm):
+def transformed_moment(row, shape, h, relative_perm, derange_all=False):
     left, right, _ = row
     nonzero = [j for j in right if j != 0]
     law = s14.image_law(relative_perm, len(set(nonzero)))
@@ -144,7 +159,8 @@ def transformed_moment(row, shape, h, relative_perm):
                     nxt += 1
                 normalized.append(relabel[index])
         total += probability * moment_shape(
-            tuple(normalized[:len(left)]), tuple(normalized[len(left):]), shape, h)
+            tuple(normalized[:len(left)]), tuple(normalized[len(left):]),
+            shape, h, derange_all)
     return total
 
 
@@ -159,24 +175,25 @@ def main():
         for ctype in s14.partitions(14):
             perm = s14.cycle_perm(ctype)
             for h in range(h_min, s + 1):
-                validate_matching_law(shape, h)
-                options.append((shape, h, ctype))
-                columns.append([transformed_moment(row, shape, h, perm)
-                                for row in rows])
+                for derange_all in (False, True):
+                    validate_matching_law(shape, h, derange_all)
+                    options.append((shape, h, ctype, derange_all))
+                    columns.append([transformed_moment(
+                        row, shape, h, perm, derange_all) for row in rows])
     target = [r[2] for r in rows]
     m, n = len(rows) + len(shapes), len(options)
     target_vector = target + [weight for _, weight in shapes]
     differences = []
-    for j, (shape, h, ctype) in enumerate(options):
+    for j, (shape, h, ctype, derange_all) in enumerate(options):
         shape_row = [F(shape == other_shape) for other_shape, _ in shapes]
         vector = columns[j] + shape_row
         differences.append([vector[i] - target_vector[i] for i in range(m)])
-    assert n == 2565 and m == len(SEPARATOR) == 32
+    assert n == 5130 and m == len(SEPARATOR) == 32
     margins = [sum((SEPARATOR[i] * d[i] for i in range(m)), F(0))
                for d in differences]
     assert min(margins) == F(
-        611064261207792010951344947066396888699,
-        23526032997816586782104265371050721761425,
+        72654093504910624562534280832539831027299,
+        2899469626912516892830273814238477486411300,
     )
     print("shape/cycle/matching columns checked", n, "equations", m)
     print("EXACT FARKAS SEPARATOR; minimum margin", min(margins))
