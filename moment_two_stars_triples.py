@@ -50,6 +50,58 @@ def triple_mono_probability(blocks):
     return (1 + K * sum(pair_kernels) + K * (K - 1) * harmonic) / (K + 1) ** 2
 
 
+def canonical_indices(indices):
+    """Orbit representative under permuting and flipping the seven pairs."""
+    groups = {}
+    flips = {}
+    result = []
+    for index in indices:
+        if index == 0:
+            result.append((0, 0))
+            continue
+        group, bit = divmod(index - 1, 2)
+        if group not in groups:
+            groups[group] = len(groups)
+            flips[group] = bit
+        result.append((groups[group] + 1, bit ^ flips[group]))
+    return tuple(result)
+
+
+def triple_orbit_tables(left, right):
+    """All G-orbits for 2-left/1-right and 1-left/2-right triples."""
+    two_left = {}
+    for i in range(15):
+        for j in range(i + 1, 15):
+            for l in range(15):
+                representative = (i, j, l)
+                key = min(canonical_indices(representative),
+                          canonical_indices((j, i, l)))
+                two_left.setdefault(key, [representative, 0])[1] += 1
+
+    two_right = {}
+    for i in range(15):
+        for j in range(15):
+            for l in range(j + 1, 15):
+                representative = (i, j, l)
+                key = min(canonical_indices(representative),
+                          canonical_indices((i, l, j)))
+                two_right.setdefault(key, [representative, 0])[1] += 1
+
+    def values(orbits, orientation):
+        result = []
+        for key, (representative, multiplicity) in sorted(orbits.items()):
+            i, j, l = representative
+            blocks = ((left[i], left[j], right[l]) if orientation == 0
+                      else (left[i], right[j], right[l]))
+            result.append((key, multiplicity, triple_mono_probability(blocks)))
+        return result
+
+    assert len(two_left) == len(two_right) == 11
+    assert sum(value[1] for value in two_left.values()) == 1575
+    assert sum(value[1] for value in two_right.values()) == 1575
+    return values(two_left, 0), values(two_right, 1)
+
+
 def coupling_triple_probability(aligned):
     """All-equal probability for two left leaves and one right leaf.
 
@@ -150,6 +202,7 @@ def main():
     ]
     aligned, aligned_components = coupling_triple_probability(aligned=True)
     separate, separate_components = coupling_triple_probability(aligned=False)
+    two_left_orbits, two_right_orbits = triple_orbit_tables(left, right)
     assert required_same_group == F(1, 210)
     assert required_separate_groups == F(22, 5915)
     assert required_same_group != required_separate_groups
@@ -157,6 +210,7 @@ def main():
     assert separate != required_separate_groups
     assert sum(same_group_vector, F(0)) == F(79, 1365)
     assert sum(separate_groups_vector, F(0)) == F(346, 5915)
+    assert len(two_left_orbits) == len(two_right_orbits) == 11
 
     print("pair-coupling aligned triple prediction", aligned)
     print("aligned A1/A2/B components", *aligned_components)
@@ -168,6 +222,12 @@ def main():
     print("sum for same-group left pair", sum(same_group_vector, F(0)))
     print("different-group left pair: triple targets over right leaves", separate_groups_vector)
     print("sum for different-group left pair", sum(separate_groups_vector, F(0)))
+    print("2-left/1-right orbit equations (key, multiplicity, target)")
+    for row in two_left_orbits:
+        print(row)
+    print("1-left/2-right orbit equations (key, multiplicity, target)")
+    for row in two_right_orbits:
+        print(row)
     print("The exchangeable pair coupling does not extend to the three-block tables.")
 
 
