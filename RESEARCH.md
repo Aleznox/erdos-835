@@ -160,6 +160,12 @@ Al cocientar por el grupo que permuta los siete pares de índices y permite inte
 
 El mismo verificador enumera también las seis órbitas orientadas de parejas hoja-hoja cruzadas, con multiplicidades 1,14,14,14,14,168 y requisitos 0,2/35,2/35,1/15,1/15,2/35, respectivamente. Comprueba que sus multiplicidades suman 225 y que el total requerido es 196/15. Por tanto, las restricciones inferiores del LP reducido quedan fijadas exactamente como seis ecuaciones de pareja y 22 de triple.
 
+## 21 de diciembre de 2026 · Obstrucción a la partición idénticamente alineada
+
+Probé la subclase en que ambas estrellas usan exactamente la misma partición aleatoria de sus 16 hojas, con el mismo índice en cada lado. La terna (B₀,B₁,C₁) requiere probabilidad de monocromía 2/455, calculada por la tabla THREE_BLOCKS. Sin embargo, en cualquier realización de esa subclase, si B₀ y B₁ tienen el mismo color, están en una clase ordinaria u o en la clase especial. En la clase especial, C₁ tiene el color del otro centro y la terna no es monocroma. En una clase ordinaria u, C₁ pertenece también a u por la alineación de índices; hacer coincidirlo con B₀ requiere emparejar u consigo mismo entre estrellas. Pero B₀ y C₀ también pertenecen a u y son adyacentes, así que ese emparejamiento está prohibido. La probabilidad producida es por tanto cero.
+
+**Demostrado:** compartir la partición con alineación idéntica no puede satisfacer ni siquiera esa tabla local de triple. `moment_two_stars_aligned_obstruction.py` comprueba la cifra requerida y reproduce el argumento estructural con `Fraction`; comando: `python -X utf8 moment_two_stars_aligned_obstruction.py`. Esto no descarta acoplamientos que permuten las posiciones dentro de los siete grupos 2×2 ni acoplamientos con particiones distintas en las dos estrellas.
+
 ## 21 de diciembre de 2026 · Testigo racional para las dos sumas agregadas
 
 Para cada forma de partición, el tamaño de la parte especial se distribuye con probabilidad proporcional al tamaño de la parte, porque la hoja especial es una etiqueta uniforme entre las 16. Condicionando en la forma y el tamaño de esa parte, describí un emparejamiento parcial entre clases ordinarias mediante enteros m_ab: número de aristas que emparejan una clase de tamaño a en la primera estrella con una de tamaño b en la segunda. Las restricciones de capacidad de filas/columnas garantizan que estos enteros se pueden realizar con clases distintas; exigir h≥max(0,2s−15) aristas garantiza que las 2s−h clases coloreadas que quedan usan como máximo los 15 colores comunes.
