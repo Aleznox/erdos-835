@@ -1,11 +1,11 @@
 """Exact obstruction for arbitrary matching on two-star partition orbits.
 
-Both stars use the same partition shape; the right partition is obtained by
-swapping the two positions in every one of the seven geometric pairs. The
-partition law is the exact exchangeable shape law. For each orbit of a
-partition under permutations/flips of the seven pairs, choose an independent
-fractional partial matching of ordinary classes. Bipartite matching
-integrality makes each feasible matrix a mixture of actual matchings.
+Both stars use the same partition shape; a command-line mask specifies which
+of the seven geometric pairs are swapped on the right. The partition law is
+the exact exchangeable shape law. For each orbit of a partition under
+permutations/flips of the seven pairs, choose an independent fractional
+partial matching of ordinary classes. Bipartite matching integrality makes
+each feasible matrix a mixture of actual matchings.
 """
 
 from collections import Counter
@@ -14,8 +14,6 @@ from fractions import Fraction as F
 from math import factorial
 import sys
 
-import numpy as np
-import moment_two_stars as geometry
 import moment_two_stars_coupling as coupling
 import moment_two_stars_partition_orbits as partition_orbits
 import moment_two_stars_symmetric_lp as base
