@@ -12,6 +12,7 @@ from collections import Counter
 from functools import lru_cache
 from fractions import Fraction as F
 from math import factorial
+import sys
 
 import numpy as np
 import moment_two_stars as geometry
@@ -123,7 +124,7 @@ def max_matching_value(allowed, edge_cost, h_min, negate=False):
     return -best if negate else best
 
 
-def main():
+def main(sigma_mask=0x7F):
     rows = base.build_rows()
     orbit_records = []
     for shape in coupling.SHAPES:
@@ -148,7 +149,7 @@ def main():
         edge_cost = {edge: F(0) for edge in allowed}
         for row_number, row in enumerate(rows):
             coefficients = orbit_row_coefficients(row, positions, special,
-                                                   set(allowed))
+                                                   set(allowed), sigma_mask)
             for edge, coefficient in coefficients.items():
                 edge_cost[edge] += (SEPARATOR[row_number] * orbit_weight
                                     * coefficient)
@@ -157,14 +158,16 @@ def main():
         total_orbit_mass += orbit_weight
     target_value = sum((SEPARATOR[i] * rows[i][2] for i in range(28)), F(0))
     assert total_orbit_mass == 1
-    assert support_min == support_max == 0
     assert target_value == F(4, 455)
+    if sigma_mask == 0x7F:
+        assert support_min == support_max == 0
     print("partition orbits", len(orbit_records),
           "exact matching support interval", support_min, support_max)
+    print("relative flip mask", hex(sigma_mask))
     print("dual target value", target_value)
-    print("EXACT GEOMETRY-DEPENDENT MATCHING OBSTRUCTION; gap", target_value)
+    print("separates target:", not (support_min <= target_value <= support_max))
     print("dual vector", SEPARATOR)
 
 
 if __name__ == "__main__":
-    main()
+    main(int(sys.argv[1], 0) if len(sys.argv) > 1 else 0x7F)

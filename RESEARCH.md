@@ -226,6 +226,10 @@ Permití que la ley del matching parcial dependiera de cada órbita de la partic
 
 **Demostrado por certificado finito:** para esta geometría relativa concreta, el intervalo exacto del funcional en toda la familia de matchings dependientes de órbita es `[0,0]`, mientras que el vector objetivo de momentos da `4/455`. El separador es `(-1,0,0,0,0,0,-1,0,1,0,0,0,0,0,0,0,0,-1,0,0,1,0,0,0,0,0,0,0)`. **Verificado computacionalmente con aritmética exacta:** `python -X utf8 moment_two_stars_geometric_matching_lp.py` enumera las órbitas y reproduce el intervalo y la brecha. **Límite:** esto excluye solo la inversión de los siete pares dentro de esta familia de acoplamientos; no excluye otras permutaciones relativas, otros acoplamientos de formas ni demuestra incompatibilidad de los 105 pares. No hay conclusión global nueva ni resolución de #835.
 
+## 21 de diciembre de 2026 · Control con una sola inversión de par
+
+Generalicé el verificador para aceptar una máscara de intercambios relativa como argumento. La corrida `python -X utf8 moment_two_stars_geometric_matching_lp.py 0x01` conserva el mismo funcional y permite matching dependiente de cada una de las 1.592 órbitas, pero con solo el primer par invertido. El intervalo exacto de soporte es `[0,5168458/241306065]`; el valor objetivo `4/455` cae dentro, así que este funcional no separa esa geometría. **Verificado computacionalmente con fracciones:** la corrida calcula exactamente ambos extremos. **Alcance:** esto no es una construcción factible ni una prueba de compatibilidad; solo identifica un límite del separador obtenido para la inversión total.
+
 ## 21 de diciembre de 2026 · Condicionamiento y dos colores
 
 BINARY.md y conditioned.py, publicados en 31c01a5 y enviados como anexo v97meq, verifican 7880 matrices con aritmética exacta. La revisión adversarial no encontró objeciones. El redondeo en coma flotante daba falsos pivotes negativos. La suma de dimensiones ponderada recupera el espacio armónico completo. La positividad condicional binaria no elimina la semilla de un color.
