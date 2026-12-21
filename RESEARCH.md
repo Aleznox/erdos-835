@@ -304,6 +304,80 @@ paso es una codificación o búsqueda estructuralmente más fuerte
 tipo cobertura exacta, o descomposición), calibrada en los mismos
 casos, antes de cualquier corrida any-starter. Detalle en PAIRS.md.
 
+## 21 de diciembre de 2026 · Grado por vértice y ramificación por grupo (carril A)
+
+Se calibraron dos de los tres refuerzos anteriores y ambos miden
+peor; es evidencia de benchmark, no demostración sobre
+factorizaciones. (1) Restricciones redundantes de grado por vértice:
+en toda tabla hay 8 ternas por el vértice 0 y 7 por cada vértice no
+nulo (demostrado por conteo de aristas incidentes y verificado en
+las 105 tablas de individual.json; candidatas uniformes 104/79 por
+par). Codificadas con contadores Sinz at-most-k (validados
+exhaustivamente para n≤7), un par pasa de 456 variables/9.683
+cláusulas a 10.016/30.034 y CaDiCaL en configuración plain tarda
+41,9 s y 309.007 conflictos frente a 3,3 s sin ellas; en el caso
+seis no hay veredicto dentro del límite. Codificación Sinz
+descartada; las identidades de grado quedan disponibles para una
+codificación más barata o para descomposición. (2) Ramificación por
+grupo/columna tipo DLX dentro del CDCL local (`--groups`): con
+minimización de aprendidas, el par pasa de 13.559 conflictos/0,86 s
+(defecto VSIDS reproducido en la misma corrida) a 572.873
+conflictos/62,3 s; ambos modelos reverificados desde las
+definiciones. Regla de ramificación descartada. Queda la tercera
+vía: descomposición, enumerar las tablas de unos pocos pares con un
+índice común (unas 500 por par en el witness, como en la exclusión
+de los seis pares) y combinar elecciones disjuntas, generalizado del
+witness a un starter central con varios vecinos, antes de cualquier
+corrida any-starter. Ningún timeout demuestra nada. Detalle en
+PAIRS.md.
+
+## 2026-12-21 · Carril A: central+6 vecinos, segunda tupla excluida
+
+Enumerar todas las tablas de un par con `enumerate.c` compilado
+`-march=native` cuesta 45,8 s (770.821.333 nodos) y reproduce las 452
+tablas conocidas del par witness (0,1), reverificadas desde las
+definiciones. Con eso, la descomposición central+vecinos se ejecutó
+sobre una tupla nueva: starter central 0 con vecinos greedy disjuntos
+218, 472, 773, 1082, 1332, 1624 (distinta de la del witness y no
+equivalente por multiplicadores). Tablas por par: 492, 468, 447, 474,
+488, 493; elecciones compatibles al añadir vecinos por tamaño de
+familia: 447, 15341, 32764, 3454, 14, 0. Recuento independiente por
+uniones disjuntas sucesivas reprodujo todos los prefijos. Verificado
+computacionalmente para esta tupla; no demuestra que toda tupla
+central+6 sea incompatible ni descarta acciones de orden 17 en
+general. Siguiente: muestrear más tuplas (~3,2 min por tupla en
+paralelo) antes de buscar una prueba por conteo. Detalle y
+reproducción en PAIRS.md (`central_neighbors.py`).
+
+Análisis del bloqueo en esa tupla (mismas tablas enumeradas, sin
+enumeración nueva): cada subconjunto de cinco de los seis vecinos
+admite elecciones compatibles —19, 11, 18, 16, 18 y 14 según el vecino
+omitido— y ninguna se extiende al sexto: la intersección mínima entre
+la unión de cinco tablas compatibles (200 ternas) y cualquier tabla
+del vecino restante es de 3 a 7 ternas, nunca 0–2. El colapso 5→6 es
+simétrico en los seis vecinos, no un artefacto del orden de
+combinación, y el margen de bloqueo es de al menos tres ternas.
+Verificado computacionalmente para esta tupla; sigue sin demostrar
+que toda tupla central+6 sea incompatible.
+
+Tercera tupla central+6 muestreada el mismo día con semilla fija
+(`central_neighbors.py seed835`: mezcla de índices con
+`random.Random(835)` y greedy de starters disjuntos): central 1121,
+vecinos 2283, 926, 3592, 2877, 1341, 3176, no equivalente a greedy0
+por multiplicadores. Tablas por par: 491, 531, 433, 487, 447, 464
+(742–798 millones de nodos cada uno), reverificadas desde las
+definiciones. Elecciones compatibles por prefijo: 433, 14151, 29253,
+3186, 9, 0. Recuento independiente con máscaras de 680 bits: 0
+elecciones para los seis vecinos; cada subconjunto de cinco admite
+8–20 elecciones y la intersección mínima con el sexto es de 2–7
+ternas (una sola elección llega a 2; el resto ≥3). Tres tuplas
+muestreadas (witness, greedy0, seed835) fallan con perfiles casi
+idénticos. Verificado computacionalmente para estas tuplas; no
+demuestra que toda tupla central+6 sea incompatible ni descarta
+orden 17 en general. Siguiente: más semillas para estimar si el
+fallo es universal o buscar una prueba por conteo/momentos del
+bloqueo 5→6.
+
 ## 21 de diciembre de 2026 · Corrección del orden de composición en máscaras
 
 Una auditoría del barrido encontró que `moment_two_stars_geometric_matching_lp.py` aplicaba la máscara de inversión después de la acción aleatoria del grupo. Eso no modelaba una permutación relativa fija en las posiciones geométricas y produjo intervalos incorrectos para las máscaras `0x01`–`0x06` y `0x15`. Se corrigió el orden: primero se aplica la inversión fija a los índices físicos del lado derecho y después una única acción aleatoria común a ambos lados.
