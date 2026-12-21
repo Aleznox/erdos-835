@@ -1,0 +1,161 @@
+"""Exact triple-moment audit for the exchangeable two-star pair coupling."""
+
+from collections import Counter, defaultdict
+from fractions import Fraction as F
+from itertools import product
+from math import comb, factorial, prod
+
+import moment_two_stars as geometry
+import moment_two_stars_coupling as pair_coupling
+import three
+
+
+K = 16
+N_BLOCKS = comb(2 * K, K)
+def falling(n, r):
+    return prod(n - i for i in range(r))
+
+
+def triple_mono_probability(blocks):
+    """The forced all-equal probability from the exact three-block table."""
+    cells = [0] * 8
+    for point in range(2 * K):
+        mask = sum((point in blocks[slot]) << slot for slot in range(3))
+        cells[mask] += 1
+    assert all(
+        sum(cells[mask] for mask in range(8) if mask & bit) == K
+        for bit in (1, 2, 4)
+    )
+
+    determinant = three.det()
+    polynomial = {(0,) * 8: 1}
+    for _ in range(K // 2):
+        next_polynomial = defaultdict(int)
+        for exponent, coefficient in polynomial.items():
+            for monomial, factor in determinant.items():
+                new_exponent = tuple(a + b for a, b in zip(exponent, monomial))
+                next_polynomial[new_exponent] += coefficient * factor
+        polynomial = next_polynomial
+
+    orbit_size = factorial(2 * K) // prod(factorial(value) for value in cells)
+    harmonic = F(polynomial.get(tuple(cells), 0) * N_BLOCKS, orbit_size)
+    pair_kernels = []
+    for left, right in ((1, 2), (1, 4), (2, 4)):
+        distance = sum(
+            cells[mask]
+            for mask in range(8)
+            if mask & left and not mask & right
+        )
+        pair_kernels.append(F((-1) ** distance, comb(K, distance)))
+    return (1 + K * sum(pair_kernels) + K * (K - 1) * harmonic) / (K + 1) ** 2
+
+
+def coupling_triple_probability(aligned):
+    """All-equal probability for two left leaves and one right leaf.
+
+    For aligned=True the right leaf has the same index as one left leaf, so
+    both use one position of the shared random partition. Otherwise the
+    right leaf is a distinct position.
+    """
+    alpha = F(66647040, 1708679213)
+    beta = F(94197488, 1708679213)
+    gamma = 1 - alpha - beta
+    full_weight = F(664734848470375, 687934197047439)
+    a1 = a2 = b_min = b_full = F(0)
+    denominator = falling(K, 4 if aligned else 5)
+
+    for shape, shape_weight in pair_coupling.SHAPES.items():
+        n = len(shape)
+        ordinary_count = n - 1
+        sums = [0, F(0), 0, 0]
+        assignments = (
+            ((special, left_class, left_class, exceptional)
+             for special, left_class, exceptional in product(range(n), repeat=3))
+            if aligned
+            else product(range(n), repeat=4)
+        )
+        for special, left_class, right_class, exceptional in assignments:
+            if left_class == special or right_class == special:
+                continue
+            positions = (
+                (special, left_class, left_class, exceptional)
+                if aligned
+                else (special, left_class, left_class, right_class, exceptional)
+            )
+            counts = Counter(positions)
+            probability_numerator = 1
+            for part, count in counts.items():
+                probability_numerator *= falling(shape[part], count)
+            if not probability_numerator:
+                continue
+
+            if left_class == right_class and exceptional != left_class:
+                sums[0] += probability_numerator
+            if exceptional == special:
+                if right_class == left_class:
+                    sums[1] += F(probability_numerator, denominator)
+            else:
+                if right_class == left_class and left_class != exceptional:
+                    sums[1] += F(
+                        probability_numerator * (ordinary_count - 2),
+                        denominator * (ordinary_count - 1),
+                    )
+                if not aligned and left_class == exceptional and right_class != exceptional:
+                    sums[1] += F(
+                        probability_numerator,
+                        denominator * (ordinary_count - 1),
+                    )
+                if not aligned and right_class == exceptional and left_class != exceptional:
+                    sums[1] += F(
+                        probability_numerator,
+                        denominator * (ordinary_count - 1),
+                    )
+            if not aligned and left_class != right_class:
+                h = max(0, 2 * ordinary_count - 15)
+                sums[2] += probability_numerator * h
+                sums[3] += probability_numerator
+
+        a1 += shape_weight * F(sums[0], denominator)
+        a2 += shape_weight * sums[1]
+        if ordinary_count >= 2:
+            b_min += shape_weight * F(
+                sums[2], denominator * ordinary_count * (ordinary_count - 1)
+            )
+            b_full += shape_weight * F(sums[3], denominator * 14)
+
+    b = (1 - full_weight) * b_min + full_weight * b_full
+    return alpha * a1 + beta * a2 + gamma * b, (a1, a2, b)
+
+
+def main():
+    points = set(range(15))
+    center_a, center_b = 15, 16
+    outside = tuple(range(17, 32))
+    permutation = geometry.permutation_with_fixed_points(1)
+    left = [points - {i} | {center_a, outside[i]} for i in range(15)]
+    right = [
+        points - {i} | {center_b, outside[permutation[i]]}
+        for i in range(15)
+    ]
+
+    required_same_group = triple_mono_probability((left[1], left[2], right[1]))
+    required_separate_groups = triple_mono_probability((left[1], left[2], right[3]))
+    aligned, aligned_components = coupling_triple_probability(aligned=True)
+    separate, separate_components = coupling_triple_probability(aligned=False)
+    assert required_same_group == F(1, 210)
+    assert required_separate_groups == F(22, 5915)
+    assert required_same_group != required_separate_groups
+    assert aligned != required_same_group
+    assert separate != required_separate_groups
+
+    print("pair-coupling aligned triple prediction", aligned)
+    print("aligned A1/A2/B components", *aligned_components)
+    print("pair-coupling separate triple prediction", separate)
+    print("separate A1/A2/B components", *separate_components)
+    print("required all-equal, all pair distances 2", required_same_group)
+    print("required all-equal, pair distances 2,3,3", required_separate_groups)
+    print("The exchangeable pair coupling does not extend to the three-block tables.")
+
+
+if __name__ == "__main__":
+    main()
