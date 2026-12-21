@@ -26,18 +26,14 @@ SEPARATOR = tuple(map(F, (
 
 KNOWN_SUPPORTS = {
     0x00: (F(0), F(2168403, 26811785)),
-    0x01: (F(0), F(5168458, 241306065)),
-    0x02: (F(0), F(35923, 487487)),
-    0x03: (F(0), F(19868, 1462461)),
-    0x04: (F(0), F(19475891, 241306065)),
-    0x05: (F(0), F(569858, 26811785)),
-    0x06: (F(0), F(1145723, 16087071)),
+    0x01: (F(0), F(0)),
+    0x03: (F(0), F(0)),
     0x07: (F(0), F(0)),
     0x0F: (F(0), F(0)),
     0x1F: (F(0), F(0)),
     0x3F: (F(0), F(0)),
+    0x15: (F(0), F(0)),
     0x7F: (F(0), F(0)),
-    0x15: (F(0), F(569858, 26811785)),
 }
 
 
@@ -97,12 +93,15 @@ def sigma_index(index, mask):
 def orbit_row_coefficients(row, positions, special, allowed_edges,
                            sigma_mask=0x7F):
     left, right, _ = row
-    combined = left + right
+    # Apply the fixed relative permutation in physical role coordinates,
+    # then apply the same random orbit embedding to both stars. Applying the
+    # mask after the embedding computes a different relative permutation.
+    physical_right = tuple(sigma_index(i, sigma_mask) for i in right)
+    combined = left + physical_right
     coefficients = Counter()
     for mapped, probability in local_actions(combined):
         left_classes = [positions[i] for i in mapped[:len(left)]]
-        right_classes = [positions[sigma_index(i, sigma_mask)]
-                         for i in mapped[len(left):]]
+        right_classes = [positions[i] for i in mapped[len(left):]]
         if len(set(left_classes)) != 1 or len(set(right_classes)) != 1:
             continue
         u, v = left_classes[0], right_classes[0]

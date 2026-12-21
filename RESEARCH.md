@@ -303,3 +303,13 @@ paso es una codificación o búsqueda estructuralmente más fuerte
 (restricciones redundantes implicadas, ramificación por columna/fila
 tipo cobertura exacta, o descomposición), calibrada en los mismos
 casos, antes de cualquier corrida any-starter. Detalle en PAIRS.md.
+
+## 21 de diciembre de 2026 · Corrección del orden de composición en máscaras
+
+Una auditoría del barrido encontró que `moment_two_stars_geometric_matching_lp.py` aplicaba la máscara de inversión después de la acción aleatoria del grupo. Eso no modelaba una permutación relativa fija en las posiciones geométricas y produjo intervalos incorrectos para las máscaras `0x01`–`0x06` y `0x15`. Se corrigió el orden: primero se aplica la inversión fija a los índices físicos del lado derecho y después una única acción aleatoria común a ambos lados.
+
+**Verificado computacionalmente con fracciones:** las corridas `python -S -X utf8 moment_two_stars_geometric_matching_lp.py MASK` reproducen para representantes de peso 0 a 7: `0x00` → `[0,2168403/26811785]`; `0x01`, `0x03`, `0x07`, `0x0f`, `0x1f`, `0x3f` y `0x7f` → `[0,0]`. También se ejecutó el no prefijo `0x15` (peso 3), que da `[0,0]`, igual que `0x07`. Cada ejecución enumera las 1.592 órbitas y verifica el objetivo del funcional `4/455`.
+
+La conjugación por permutaciones de los siete pares lleva una máscara a cualquier otra del mismo peso; el objetivo por órbitas y la familia de matchings por órbita se transportan bajo esa acción. Por ello, para **esta familia concreta** basta un representante por peso. La versión anterior de este apartado que afirmaba que `0x07` y `0x15` daban intervalos distintos queda reemplazada por esta corrección.
+
+**Alcance:** para cada geometría de peso positivo, el separador excluye la familia de matchings fraccionarios dependientes de la órbita de partición especificada por el script. Para `0x00`, el intervalo contiene el objetivo y no acredita factibilidad. No se cubren acoplamientos generales de formas ni se decide la compatibilidad completa de los 105 pares; #835 sigue abierto.
