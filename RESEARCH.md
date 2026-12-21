@@ -29,3 +29,24 @@ Este testigo muestra que las condiciones locales anteriores son compatibles para
 **Límite y siguiente paso.** No se ha descartado una solución asimétrica ni se han cubierto los demás k. Para la vía cíclica de orden 17, starter_count.py cuenta 4457408 pares no ordenados de emparejamientos disjuntos, en 278658 órbitas por multiplicadores. Son posibles entradas del cálculo, sin garantía de que se extiendan a particiones. La siguiente reducción consiste en buscar restricciones para un emparejamiento central y todos sus vecinos, antes de enumerar tablas para cada órbita. En paralelo conviene aplicar la identidad de transversales a distintas particiones sin suponer simetría.
 
 El formulario confirmó la recepción de la ampliación con identificador kyjrfw. La primera copia tenía caracteres mal codificados en los documentos. Se corrigió la codificación de las cuatro notas sin cambios en el código ni en los resultados.
+## 21 de diciembre de 2026 · Tres bloques sin hipótesis de simetría
+
+GitHub ya muestra correctamente los símbolos. El formulario confirmó con jzdre3 la petición privada de asociar los enlaces corregidos a kyjrfw. No consta que la hayan aplicado.
+
+THREE_BLOCKS.md demuestra que para k par desde 16 existen tablas probabilísticas compatibles en grupos de tres bloques que superan las identidades de extensión y el test de matrices de covarianza condicional descrito. Una coloración real impondría esas mismas tablas al permutar los puntos. La revisión adversarial confirmó la demostración, incluida la resta de la media condicional y la unicidad sin permutar colores. No se conoce todavía un acoplamiento global.
+
+El primer enumerador omitía tipos al limitar en exceso la cuarta celda. La prueba por complementos lo detectó. three.py corrige el límite y verifica que las órbitas suman todo el espacio. Para k=16 cubre 4401 tipos y 4320 extensiones y confirma también integridad por asignación de colores. Pasaron los controles finitos para k=2,4,6,10,12,16,18,22,28,30. La demostración general de positividad empieza en 16.
+
+Siguiente paso sin simetrías: añadir un cuarto bloque. En el ensayo preliminar sobre la sección de patrones de paridad par, imponer una transformación de Hadamard en puntos de evaluación no dio contradicción entera. Para k=16 el sistema muestreado dejó 13 parámetros libres. Falta imponer las condiciones fuera de esa sección y las restricciones positivas para dos bloques fijados. La referencia de contexto es https://arxiv.org/abs/1703.05171.
+
+El envío de la prueba de tres bloques quedó registrado con ztd629. Los códigos de recepción aún no dan acceso a páginas públicas de los resultados.
+
+## Cuatro bloques de un solo color
+
+Se generaron todas las ecuaciones de extensión de una terna monocroma por un conjunto de 15 puntos. La eliminación racional experimental dejó 13 parámetros en k=16. La primera aproximación en coma flotante sufrió cancelación y produjo recuentos negativos. Escalar antes de reducir la base con enteros permitió encontrar una semilla factible. En k=4 y k=6 se controló el procedimiento en diseños conocidos.
+
+El certificado de FOUR_BLOCKS.md parte de 48 valores y reconstruye los 107193 recuentos desconocidos. Comprueba con enteros las 778071 ecuaciones, la divisibilidad por estabilizadores y el total global. El revisor comprobó los recuentos y señaló una dependencia del orden canónico al eliminar bloques repetidos. Se cambió el algoritmo para borrar explícitamente una copia de un par equivalente.
+
+Bloqueo concreto de esta vía para k=16. Las condiciones anteriores admiten una solución, luego no pueden descartar un diseño. El resultado de los 105 pares sigue limitado al ejemplo de witness.json. El siguiente paso es probar positividad semidefinida de los segundos momentos condicionados a dos bloques y añadir los patrones con dos colores repetidos. Ni el certificado ni la dimensión experimental establecen existencia de un diseño.
+
+La regeneración tras la corrección reprodujo los resultados, incluido el total global. Publicado en GitHub en c70445b y enviado como parcial con referencia nhw29k. Se solicitó que puedan agruparlo con ztd629. Pendiente de evaluación.
