@@ -57,6 +57,17 @@ def main():
     assert geometry(0)[1] - independent_total == F(8, 105)
     assert geometry(1)[1] == independent_total == F(196, 15)
 
+    # In a shared-partition coupling, suppose a random leaf permutation has
+    # one-point-match probabilities p2 and p3 on the distance-two and
+    # distance-three classes. A two-value color coupling would need H for a
+    # matched position and L for distinct positions.
+    p2, p3 = F(1, 28), F(1, 14)
+    target2, target3 = F(1, 15), F(2, 35)
+    H = (target2 * (1 - p3) - target3 * (1 - p2)) / (p2 - p3)
+    L = (p2 * target3 - p3 * target2) / (p2 - p3)
+    assert (H, L) == (F(-4, 21), F(8, 105))
+    print(f"shared-partition ansatz requires H={H}, L={L}; H<0")
+
 
 if __name__ == "__main__":
     main()
