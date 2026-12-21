@@ -228,7 +228,7 @@ Permití que la ley del matching parcial dependiera de cada órbita de la partic
 
 ## 21 de diciembre de 2026 · Control con una sola inversión de par
 
-Generalicé el verificador para aceptar una máscara de intercambios relativa como argumento. La corrida `python -X utf8 moment_two_stars_geometric_matching_lp.py 0x01` conserva el mismo funcional y permite matching dependiente de cada una de las 1.592 órbitas, pero con solo el primer par invertido. El intervalo exacto de soporte es `[0,5168458/241306065]`; el valor objetivo `4/455` cae dentro, así que este funcional no separa esa geometría. **Verificado computacionalmente con fracciones:** la corrida calcula exactamente ambos extremos. **Alcance:** esto no es una construcción factible ni una prueba de compatibilidad; solo identifica un límite del separador obtenido para la inversión total.
+Generalicé el verificador para aceptar una máscara de intercambios relativa como argumento. Con solo el primer par invertido (`python -X utf8 moment_two_stars_geometric_matching_lp.py 0x01`), el intervalo exacto de soporte es `[0,5168458/241306065]`. Con dos pares invertidos (`python -X utf8 moment_two_stars_geometric_matching_lp.py 0x03`), es `[0,19868/1462461]`. En ambos casos el valor objetivo `4/455` cae dentro, así que este funcional no separa esas geometrías. **Verificado computacionalmente con fracciones:** ambas corridas calculan exactamente sus extremos sobre las mismas 1.592 órbitas. **Alcance:** esto no es una construcción factible ni una prueba de compatibilidad; solo identifica que el separador obtenido sirve para la inversión total y falla en estas máscaras de pesos uno y dos.
 
 ## 21 de diciembre de 2026 · Condicionamiento y dos colores
 
