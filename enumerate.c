@@ -9,14 +9,16 @@
 #define R 456
 static int row[C][16],deg[C],col[R][4],answer[40];
 static uint16_t keep[R][C],state[41][C];
-static unsigned long long nodes,count;
+static unsigned long long nodes,count,cap;
 #if defined(__AVX512BITALG__) && defined(__clang__) && __clang_major__ == 18
 __attribute__((target("avx512f,avx512bw,avx512bitalg,evex512")))
 #endif
 static void search(int d){
+    if(cap&&count>=cap)return;
     if(d==40){
         count++;
-        for(int i=0;i<40;i++)printf("%d%c",answer[i],i==39?'\n':' ');
+        if(!cap||count==1)
+            for(int i=0;i<40;i++)printf("%d%c",answer[i],i==39?'\n':' ');
         return;
     }
     nodes++;
@@ -51,8 +53,14 @@ static void search(int d){
         search(d+1);
     }
 }
-int main(void){
+int main(int argc,char **argv){
     int n;
+    if(argc>2)return 2;
+    if(argc==2){
+        char *end;
+        cap=strtoull(argv[1],&end,10);
+        if(!cap||*end)return 2;
+    }
     if(scanf("%d",&n)!=1||n>R||n<1)return 2;
     for(int r=0;r<n;r++)for(int j=0;j<4;j++){
         int c;if(scanf("%d",&c)!=1||c<0||c>=C||deg[c]>=15)return 3;

@@ -1,4 +1,10 @@
-"""Count scaling-equivalence classes of edge-disjoint order-17 starters."""
+"""Count scaling-equivalence classes of edge-disjoint order-17 starters.
+
+With an optional output path argument, also write one representative
+``i j size`` per class, sorted by ``(size, i, j)``.  The indices refer to
+``starters(17)`` in its deterministic generation order.
+"""
+import sys
 from collections import Counter
 from itertools import combinations
 
@@ -52,4 +58,15 @@ assert sum(size * count for size, count in orbit_sizes.items()) == disjoint_pair
 print(f"edge_disjoint_pairs={disjoint_pair_count}")
 print(f"multiplier_pair_classes={len(classes)}")
 print(f"class_size_histogram={dict(sorted(orbit_sizes.items()))}")
+
+if len(sys.argv) > 2:
+    raise SystemExit("usage: starter_pair_orbits.py [representatives.txt]")
+if len(sys.argv) == 2:
+    representatives = sorted(
+        (record[2], record[0], record[1]) for record in classes.values()
+    )
+    with open(sys.argv[1], "w", encoding="ascii") as output:
+        for size, i, j in representatives:
+            output.write(f"{i} {j} {size}\n")
+    print(f"representatives_written={len(representatives)} path={sys.argv[1]}")
 
