@@ -4,6 +4,10 @@ Aleznox · Partial result · AI-assisted (Codex GPT-6, including a separate adve
 
 ## Further results
 
+* [Four blocks in one colour](FOUR_BLOCKS.md) gives an integer feasibility certificate for the extension equations at k=16.
+
+* [A three-block relaxation](THREE_BLOCKS.md) gives a method limitation for every even k from 16 onward, including asymmetric colourings.
+
 * [Involutions and the matching identity](INVOLUTIONS.md) strengthens the original group bound below. At k=16 the group order divides 15, 17 or 21.
 * [The 105 simultaneous extensions](PAIRS.md) shows that the local example in witness.json cannot extend, even if all its triples are changed. This obstruction uses only seven of its fifteen matchings.
 * [Research log in Spanish](RESEARCH.md) records failed approaches, scope and next steps.
