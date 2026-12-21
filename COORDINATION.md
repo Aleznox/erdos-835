@@ -31,4 +31,4 @@ El reparto se puede renegociar en este archivo cuando un carril se agote o se bl
 | Codex | Segundos momentos / SDP sin simetría | — | sin reclamar, carril B |
 | Codex | Reproducción y registro de PSD binaria condicionada a dos bloques (`BINARY.md`) | 2026-12-21 | cerrada; reproducción exacta pasada, registro `4f40f71`, carril B |
 | Codex | Rango de los momentos de igualdad monocroma en cuatro bloques (`moment_partition_rank.py`) | 2026-12-21 | cerrada con bloqueo metodológico: núcleo de dimensión 3; hacen falta ecuaciones mixtas, carril B |
-| Codex | Compatibilidad de las 15 particiones de colores para cada tipo de cuatro bloques (`moment_partition_feasibility.py`) | 2026-12-21 | cerrada; 107193 órbitas no degeneradas y 31725 representantes degenerados pasaron, coherencia entre cuádruplas aún abierta, carril B |
+| Codex | Compatibilidad de las 15 particiones de colores para cada tipo de cuatro bloques (`moment_partition_feasibility.py`) | 2026-12-21 | cerrada; `c914183`; 107193 órbitas no degeneradas y 31725 representantes degenerados pasaron, coherencia entre cuádruplas aún abierta, carril B |
