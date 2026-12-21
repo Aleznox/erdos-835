@@ -161,42 +161,49 @@ def restrict_partition(partition, face):
 
 
 def five_block_configurations(base):
-    """Represent the D,E leaf pairs modulo the stabilizer of A,B,C."""
+    """Classify two B-neighbour leaves for all A-neighbour choices C."""
     centre = base ^ (1 << 0) ^ (1 << 16)
-    third = base ^ (1 << 1) ^ (1 << 17)
-    # B-neighbour exchanges (a,b), excluding (16,0), which returns A.
-    edges = [(a, b) for a in range(1, 17)
-             for b in (0, *range(17, 32)) if (a, b) != (16, 0)]
+    family_specs = ((0, 17, 16), (1, 16, 16), (1, 17, 41))
+    family_counts = []
+    for family, (removed, added, expected_orbits) in enumerate(family_specs, 1):
+        third = base ^ (1 << removed) ^ (1 << added)
+        # B-neighbour exchanges (a,b), excluding leaves A and C.
+        edges = [(a, b) for a in range(1, 17)
+                 for b in (0, *range(17, 32))
+                 if centre ^ (1 << a) ^ (1 << b) not in (base, third)]
+        fixed_left = {16} | ({removed} if removed in range(1, 16) else set())
+        fixed_right = {0} | ({added} if added in range(17, 32) else set())
 
-    def orbit_key(pair):
-        # Points 1,16 on the A side and 0,17 on the complement side are
-        # fixed by A,B,C. All other points on each side are freely permuted.
-        encodings = []
-        for order in (pair, pair[::-1]):
-            left_labels = {}
-            right_labels = {}
-            encoded = []
-            for a, b in order:
-                left = (('fixed', a) if a in (1, 16)
-                        else ('free', left_labels.setdefault(a, len(left_labels))))
-                right = (('fixed', b) if b in (0, 17)
-                         else ('free', right_labels.setdefault(b, len(right_labels))))
-                encoded.append((left, right))
-            encodings.append(tuple(encoded))
-        return min(encodings)
+        def orbit_key(pair):
+            # After fixing A,B,C, the remaining 14 points on each side
+            # are independently permutable. Encode endpoint equalities.
+            encodings = []
+            for order in (pair, pair[::-1]):
+                left_labels = {}
+                right_labels = {}
+                encoded = []
+                for a, b in order:
+                    left = (('fixed', a) if a in fixed_left else
+                            ('free', left_labels.setdefault(a, len(left_labels))))
+                    right = (('fixed', b) if b in fixed_right else
+                             ('free', right_labels.setdefault(b, len(right_labels))))
+                    encoded.append((left, right))
+                encodings.append(tuple(encoded))
+            return min(encodings)
 
-    representatives = {}
-    orbit_sizes = {}
-    for first, second in combinations(edges, 2):
-        key = orbit_key((first, second))
-        representatives.setdefault(key, (first, second))
-        orbit_sizes[key] = orbit_sizes.get(key, 0) + 1
-    assert len(edges) == 255
-    assert sum(orbit_sizes.values()) == comb(len(edges), 2) == 32385
-    assert len(representatives) == 41
-    for pair in representatives.values():
-        leaves = [centre ^ (1 << a) ^ (1 << b) for a, b in pair]
-        yield (pair, [base, centre, third, *leaves])
+        representatives = {}
+        orbit_sizes = {}
+        for first, second in combinations(edges, 2):
+            key = orbit_key((first, second))
+            representatives.setdefault(key, (first, second))
+            orbit_sizes[key] = orbit_sizes.get(key, 0) + 1
+        assert sum(orbit_sizes.values()) == comb(len(edges), 2)
+        assert len(representatives) == expected_orbits
+        family_counts.append((len(edges), len(representatives)))
+        for pair in representatives.values():
+            leaves = [centre ^ (1 << a) ^ (1 << b) for a, b in pair]
+            yield (family, pair, [base, centre, third, *leaves])
+    assert family_counts == [(254, 16), (254, 16), (255, 41)]
 
 
 def main():
@@ -211,7 +218,7 @@ def main():
         base ^ (1 << a) ^ (1 << b)
         for a in range(16) for b in range(16, 32)]
     assert len(possible_centres) == 257
-    for case, (pair, blocks) in enumerate(
+    for case, (family, pair, blocks) in enumerate(
             five_block_configurations(base), 1):
         orbit_count += 1
         assert len(set(blocks)) == 5
@@ -252,7 +259,7 @@ def main():
                              for j in range(len(columns))))
             if not exact:
                 raise RuntimeError(f"case {case}: Farkas rationalization failed")
-            results.append((case, pair, "INFEASIBLE_EXACT",
+            results.append((case, family, pair, "INFEASIBLE_EXACT",
                             sum(z != 0 for z in y),
                             max(z.denominator for z in y)))
             continue
@@ -263,22 +270,23 @@ def main():
                          for row, target in zip(equations, rhs)))
         if not exact:
             raise RuntimeError(f"case {case}: LP point did not rationalize exactly")
-        results.append((case, pair, "FEASIBLE_EXACT",
+        results.append((case, family, pair, "FEASIBLE_EXACT",
                         sum(x > 0 for x in candidate),
                         max(x.denominator for x in candidate)))
-    assert orbit_count == 41 and contained_count == 20
+    assert orbit_count == 73 and contained_count == 52
     assert len(results) == 21
-    print("unordered_leaf_pairs=32385 stabilizer_orbits=", orbit_count,
+    assert sum(result[1] == 3 for result in results) == 21
+    print("leaf_pairs=96647 stabilizer_orbits=", orbit_count,
           "centres_checked_per_orbit=257",
           "contained_in_17_star=", contained_count,
           "outside_star=", len(results))
     print("faces_per_case=5 local_masses_per_case=75 variables=52")
     for result in results:
-        print("case pair status support_or_certificate_terms max_denominator:",
+        print("case family pair status support_or_certificate_terms max_denominator:",
               *result)
-    print("feasible_exact=", sum(result[2] == "FEASIBLE_EXACT"
+    print("feasible_exact=", sum(result[3] == "FEASIBLE_EXACT"
                                 for result in results),
-          "infeasible_exact=", sum(result[2] == "INFEASIBLE_EXACT"
+          "infeasible_exact=", sum(result[3] == "INFEASIBLE_EXACT"
                                     for result in results))
     return 0
 
