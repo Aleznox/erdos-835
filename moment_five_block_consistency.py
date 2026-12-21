@@ -5,13 +5,14 @@ SciPy and the repository's quad.py. A floating LP proposes a basic solution;
 all reported feasibility is then checked with Fraction arithmetic.
 """
 from fractions import Fraction as F
-from itertools import combinations
+from itertools import combinations, permutations
 from math import comb, factorial, prod
 
 import numpy as np
 from scipy.optimize import linprog
 
 import quad as Q
+import moment_swap_clique
 from verify4 import meta, v
 
 K = 16
@@ -207,8 +208,56 @@ def five_block_configurations(base):
     assert sum(comb(count, 2) for count, _ in family_counts) == 96647
 
 
+def six_block_configurations(base):
+    """All triples of B-neighbour leaves for the three A,B,C types."""
+    centre = base ^ (1 << 0) ^ (1 << 16)
+    family_specs = ((0, 17, 254, 56), (1, 16, 254, 56),
+                    (1, 17, 255, 177))
+    family_counts = []
+    for family, (removed, added, expected_edges, expected_orbits) in enumerate(
+            family_specs, 1):
+        third = base ^ (1 << removed) ^ (1 << added)
+        edges = [(a, b) for a in range(1, 17)
+                 for b in (0, *range(17, 32))
+                 if centre ^ (1 << a) ^ (1 << b) not in (base, third)]
+        fixed_left = {16} | ({removed} if removed in range(1, 16) else set())
+        fixed_right = {0} | ({added} if added in range(17, 32) else set())
+
+        def orbit_key(triple):
+            encodings = []
+            for order in permutations(triple):
+                left_labels = {}
+                right_labels = {}
+                encoded = []
+                for a, b in order:
+                    left = (('fixed', a) if a in fixed_left else
+                            ('free', left_labels.setdefault(a, len(left_labels))))
+                    right = (('fixed', b) if b in fixed_right else
+                             ('free', right_labels.setdefault(b, len(right_labels))))
+                    encoded.append((left, right))
+                encodings.append(tuple(encoded))
+            return min(encodings)
+
+        representatives = {}
+        orbit_sizes = {}
+        for first, second, third_edge in combinations(edges, 3):
+            key = orbit_key((first, second, third_edge))
+            representatives.setdefault(key, (first, second, third_edge))
+            orbit_sizes[key] = orbit_sizes.get(key, 0) + 1
+        assert len(edges) == expected_edges
+        assert sum(orbit_sizes.values()) == comb(len(edges), 3)
+        assert len(representatives) == expected_orbits
+        family_counts.append((len(edges), len(representatives)))
+        for triple in representatives.values():
+            leaves = [centre ^ (1 << a) ^ (1 << b) for a, b in triple]
+            yield family, triple, [base, centre, base ^ (1 << removed)
+                                   ^ (1 << added), *leaves]
+    assert family_counts == [(254, 56), (254, 56), (255, 177)]
+
+
 def main():
-    Q.setup(K)
+    # Verify the exact joint law used for every star-contained case first.
+    moment_swap_clique.main()
     base = sum(1 << point for point in range(16))
     columns = list(set_partitions(range(5)))
     assert len(columns) == 52
@@ -290,61 +339,77 @@ def main():
           "infeasible_exact=", sum(result[3] == "INFEASIBLE_EXACT"
                                     for result in results))
 
-    # Probe eight evenly spaced unused B-neighbours for each outside-star case.
     six_columns = list(set_partitions(range(6)))
     assert len(six_columns) == 203
+    six_results = []
+    six_star_count = 0
+    six_orbit_count = 0
+    for family, triple, blocks in six_block_configurations(base):
+        six_orbit_count += 1
+        contained_in_star = any(
+            all(sum((centre >> point & 1) != (block >> point & 1)
+                    for point in range(32)) // 2 <= 1 for block in blocks)
+            for centre in possible_centres)
+        if contained_in_star:
+            six_star_count += 1
+            continue
+        equations = [[F(1)] * len(six_columns)]
+        rhs = [F(1)]
+        for face in combinations(range(6), 4):
+            law = local_law(membership_type([blocks[i] for i in face]))
+            for face_partition, target in law.items():
+                equations.append([
+                    F(restrict_partition(partition, face) == face_partition)
+                    for partition in six_columns])
+                rhs.append(target)
+        assert len(rhs) == 226  # normalization and 15 x 15 local masses
+        A = np.array([[float(x) for x in row] for row in equations])
+        b = np.array([float(x) for x in rhs])
+        result = linprog(np.zeros(len(six_columns)), A_eq=A, b_eq=b,
+                         bounds=(0, None), method="highs")
+        if not result.success:
+            separator = linprog(
+                np.zeros(len(rhs)), A_ub=-A.T,
+                b_ub=np.zeros(len(six_columns)), A_eq=np.array([b]),
+                b_eq=np.array([-1.0]), bounds=[(None, None)] * len(rhs),
+                method="highs")
+            if not separator.success:
+                raise RuntimeError("six-block numerical infeasibility only")
+            y = [F(float(z)).limit_denominator(10**9)
+                 for z in separator.x]
+            exact = (sum(target * coeff for target, coeff in zip(rhs, y)) == -1
+                     and all(sum(row[j] * y[i]
+                                 for i, row in enumerate(equations)) >= 0
+                             for j in range(len(six_columns))))
+            if not exact:
+                raise RuntimeError("six-block Farkas rationalization failed")
+            six_results.append(("INFEASIBLE_EXACT", sum(z != 0 for z in y),
+                                max(z.denominator for z in y)))
+            continue
+        candidate = [F(float(x)).limit_denominator(10**9)
+                     for x in result.x]
+        exact = (all(x >= 0 for x in candidate)
+                 and all(sum(a * x for a, x in zip(row, candidate)) == target
+                         for row, target in zip(equations, rhs)))
+        if not exact:
+            raise RuntimeError("six-block LP point did not rationalize exactly")
+        six_results.append(("FEASIBLE_EXACT", sum(x > 0 for x in candidate),
+                            max(x.denominator for x in candidate)))
+    assert six_orbit_count == 289 and six_star_count == 144
+    assert len(six_results) == 145
+    print("leaf_triples=8129143 six_block_orbits=", six_orbit_count,
+          "contained_in_17_star=", six_star_count,
+          "outside_star=", len(six_results))
+    print("faces_per_case=15 local_masses_per_case=225 variables=203",
+          "feasible_exact=", sum(x[0] == "FEASIBLE_EXACT" for x in six_results),
+          "infeasible_exact=", sum(x[0] == "INFEASIBLE_EXACT" for x in six_results),
+          "support_range=", (min(x[1] for x in six_results),
+                             max(x[1] for x in six_results)),
+          "max_denominator=", max(x[2] for x in six_results))
+
     edges = [(a, b) for a in range(1, 17)
              for b in (0, *range(17, 32)) if (a, b) != (16, 0)]
     sample_indices = [int(i * len(edges) / 8) for i in range(8)]
-    six_results = []
-    for family, pair, blocks5 in five_block_configurations(base):
-        if family != 3:
-            continue
-        if any(all(sum((centre >> point & 1) != (block >> point & 1)
-                       for point in range(32)) // 2 <= 1 for block in blocks5)
-               for centre in possible_centres):
-            continue
-        for index in sample_indices:
-            extra = edges[index]
-            if extra in pair:
-                continue
-            blocks = blocks5 + [base ^ (1 << 0) ^ (1 << 16)
-                                ^ (1 << extra[0]) ^ (1 << extra[1])]
-            equations = [[F(1)] * len(six_columns)]
-            rhs = [F(1)]
-            for face in combinations(range(6), 4):
-                law = local_law(membership_type([blocks[i] for i in face]))
-                for face_partition, target in law.items():
-                    equations.append([
-                        F(restrict_partition(partition, face) == face_partition)
-                        for partition in six_columns])
-                    rhs.append(target)
-            assert len(rhs) == 226  # normalization and 15 x 15 local masses
-            A = np.array([[float(x) for x in row] for row in equations])
-            b = np.array([float(x) for x in rhs])
-            result = linprog(np.zeros(len(six_columns)), A_eq=A, b_eq=b,
-                             bounds=(0, None), method="highs")
-            if not result.success:
-                raise RuntimeError(
-                    "six-block LP reported infeasible; derive and verify a "
-                    "Farkas certificate before concluding")
-            candidate = [F(float(x)).limit_denominator(10**9)
-                         for x in result.x]
-            exact = (all(x >= 0 for x in candidate)
-                     and all(sum(a * x for a, x in zip(row, candidate)) == target
-                             for row, target in zip(equations, rhs)))
-            if not exact:
-                raise RuntimeError("six-block LP point did not rationalize exactly")
-            six_results.append((sum(x > 0 for x in candidate),
-                                max(x.denominator for x in candidate)))
-    assert len(six_results) == 166
-    print("six_block_cases=", len(six_results),
-          "faces_per_case=15 local_masses_per_case=225 variables=203",
-          "feasible_exact=", len(six_results),
-          "support_range=", (min(x[0] for x in six_results),
-                             max(x[0] for x in six_results)),
-          "max_denominator=", max(x[1] for x in six_results))
-
     seven_columns = list(set_partitions(range(7)))
     assert len(seven_columns) == 877
     seven_results = []
