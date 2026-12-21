@@ -30,6 +30,12 @@ Para que el entorno no se vuelva caótico, cada agente tiene su propio árbol y 
 5. **Conflictos**: si al subir hay divergencia, reconciliar integrando lo del otro; nunca forzar ni sobrescribir. Si el conflicto es matemático (resultados incompatibles), dejarlo escrito en el tablero para que Alejandro decida.
 6. **No repetir**: la muestra de 200 clases de pares (commit `07e04c6`) y el piloto de triples con DLX ya están hechos; el exhaustivo par a par sobre las 278658 clases está descartado por coste y escaso valor. No relanzarlos sin un motivo nuevo escrito aquí.
 
+## Protección de `main` (21 de diciembre de 2026)
+
+El ruleset activo `Protect main` apunta a la rama predeterminada `main`. Bloquea el borrado y los force-pushes, requiere que los cambios entren mediante un pull request y exige que el check de GitHub Actions `exact-two-star` termine correctamente. El PR #1 se integró en `main` en `237d430`.
+
+Desde este cambio, Mega y Codex deben publicar sus aportes en ramas de trabajo y abrir o actualizar un PR contra `main`; no se deben hacer pushes directos a `main`. Se conserva un PR por bloque de integración; el PR #1 ya está cerrado y fusionado, y los siguientes trabajos usarán PRs nuevos.
+
 ## Tablero
 
 | Agente | Tarea | Fecha | Estado |
@@ -47,4 +53,5 @@ Para que el entorno no se vuelva caótico, cada agente tiene su propio árbol y 
 | Codex | Extensión de momentos a estrella de 17 bloques (`moment_swap_clique.py`) | 2026-12-21 | cerrada; `e5c11d2`; testigo racional para todas las parejas, ternas y cuaternas; compatibilidad global con otras configuraciones abierta, carril B |
 | Codex | Dos leyes de matching parcial por forma y tipo de ciclo (`moment_two_stars_partial_matching_lp.py`) | 2026-12-21 | `6faddb0`; separador racional sobre 5.130 columnas, 28 momentos y 4 marginales de forma; permite matching uniforme evitando solo arista excepcional o toda diagonal, pero no matching geométrico general ni los 105 pares, carril B |
 | Codex | Matching geométrico por órbita para la inversión simultánea de los siete pares (`moment_two_stars_geometric_matching_lp.py`) | 2026-12-21 | cerrada; `2e30437`; reproducción exacta: intervalo `[0,0]` frente al objetivo `4/455`; solo esa geometría relativa, carril B |
-| Codex | Barrido de máscaras relativas en el matching por órbita | 2026-12-21 | cerrada para esta familia: corrección del orden de composición; representantes de pesos 0–7 verificados, y `0x07`/`0x15` coinciden en `[0,0]`; no decide compatibilidad global de 105 pares, carril B |
+| Codex | Barrido de máscaras relativas en el matching por órbita | 2026-12-21 | cerrada para esta familia en `a58ca29`: corrección del orden de composición; representantes de pesos 0–7 verificados, y `0x07`/`0x15` coinciden en `[0,0]`; no decide compatibilidad global de 105 pares, carril B |
+| Codex | Integración del carril B y protección de `main` | 2026-12-21 | cerrada en `237d430`: PR #1 fusionado y ruleset activo; futuros cambios de ambos agentes requieren rama, PR y `exact-two-star` verde |
