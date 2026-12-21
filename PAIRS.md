@@ -14,6 +14,8 @@ For two omitted indices i,j let L_ij be the triples of residues completing the r
 
 Two tables L_ij and L_ih for distinct j,h must share no triple. Otherwise their two blocks have intersection 15 and the same colour. By translation this also excludes all conflicts of nonzero colours. Tables for disjoint index pairs cannot create such a conflict as they already differ in two fixed points. There are exactly 8400 permitted incidences (i,t) between indices and triples, since for each i exactly 8 times 15 triples contain a matching edge. Choosing 105 times 40 triples uses 8400 incidences. Thus the disjointness condition saturates every permitted incidence. This argument concerns the first three layers only.
 
+Equivalently, fix one translation orbit of triples. It has 17 triples, exactly three containing residue 0. For any one of its triples, the chosen pair tables containing it form a matching on the indices not excluded by its matching edges: 6 edges on 12 indices for a triple not containing 0, or 7 edges on 14 indices for a triple containing 0. Each omitted-index pair must occur once in the orbit, so these 17 small matchings partition all 105 edges of `K_15`. This orbit-level decomposition is enforced by the pair-orbit and local-incidence constraints in the SAT models.
+
 ## Computation
 
 For each pair there are 456 candidate triples. Indeed each of the 16 forbidden edges excludes 15 triples, with 16 double counts at the vertices of the two matchings and no triangles in their union. An exact cover has 160 columns (120 edges and 40 orbits). Each row covers three edges and one orbit.
