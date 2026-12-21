@@ -97,10 +97,15 @@ for p in P:
     for o in set(O.values()):
         exactly_one(x_by_pair_orbit[p, o])
 
-# Tables with a common omitted index cannot reuse a colour-zero triple.
+# For each index and triple, use it exactly once iff it avoids that
+# index's matching. The old at-most-one formulation implied the lower
+# bound only through a global tight-count argument; stating it explicitly
+# gives the SAT solver much stronger local propagation.
 for i in range(15):
     for t in T:
-        at_most_one(x_by_index_triple[i, t])
+        group = list(x_by_index_triple[i, t])
+        group.extend(z[i, e] for e in edges[t] if e in M_edge_set)
+        exactly_one(group)
 
 print(f'starters={len(S)} primary={nvars} auxiliary={top_id-nvars} groups={groups} solver={solver_name}', flush=True)
 sat = solver.solve()
