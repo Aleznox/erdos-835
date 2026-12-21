@@ -4,6 +4,8 @@ Aleznox · Partial result · AI-assisted (Codex GPT-6, including a separate adve
 
 ## Further results
 
+* [Two-block conditioning](BINARY.md) verifies conditional covariance for one colour at k=16.
+
 * [Four blocks in one colour](FOUR_BLOCKS.md) gives an integer feasibility certificate for the extension equations at k=16.
 
 * [A three-block relaxation](THREE_BLOCKS.md) gives a method limitation for every even k from 16 onward, including asymmetric colourings.
