@@ -66,3 +66,61 @@ BINARY.md y conditioned.py, publicados en 31c01a5 y enviados como anexo v97meq, 
 Para dos colores distintos, mixed.py cuenta conjuntamente las dos orientaciones AABB y BBAA. maff.py reduce 2284373 ecuaciones sobre 306545 incógnitas a 41 parámetros. mint.py encontró recuentos positivos para las incógnitas, mínimo 846694288, y verificó las ecuaciones. Resultado experimental pendiente de revisión. Siguiente paso: reconstruir las 15 particiones de cuatro posiciones por coincidencia de colores y comprobar marginales, no negatividad y extensión antes de estudiar covarianzas mixtas.
 
 Reproducción de la prueba binaria con la biblioteca compilada según FOUR_BLOCKS.md: python quadgen.py 16 y python conditioned.py. Los experimentos mixtos son locales.
+
+## 21 de diciembre de 2026 · Codificación SAT pairwise (carril A)
+
+Todos los grupos exact-one de los modelos de 105 pares tienen tamaño
+≤17, así que `sat_pairwise.py` los codifica con AMO pairwise sin
+ninguna variable auxiliar: witness fijo 47.880 variables y 1.525.688
+cláusulas (grupo máximo 14, se evitan 262.080 auxiliares del contador
+secuencial) y any-starter 76.680 variables y 3.889.320 cláusulas
+(grupo máximo 17, se evitan los 458.640 auxiliares ya conocidos, lo
+que reverifica el censo de grupos). `sat_verify.py` comprueba
+cualquier modelo desde las definiciones.
+
+Sin solver SAT en la máquina de trabajo, se escribió un CDCL compacto
+(`sat_cdcl.cpp`, estilo MiniSat) validado contra fuerza bruta en 800
+CNF aleatorias pequeñas. Medido contra casos conocidos es débil en
+cobertura exacta: una tabla de par del witness en 8,7 s con fase
+inicial verdadera (timeout a 120 s con fase falsa; el contador DLX
+tarda 0,11 s), y timeouts a 90 s en un triple que ya había hecho
+timeout con DLX y en el caso UNSAT conocido de los seis pares. La vía
+MILP (HiGHS) ni resolvió un par en 30 s. Nada de esto demuestra nada
+nuevo sobre factorizaciones: la codificación queda lista para
+CaDiCaL sobre los DIMACS generados, que es el siguiente paso exacto
+antes de aplicar nada al modelo any-starter. Detalle en PAIRS.md.
+
+## 21 de diciembre de 2026 · Minimización de aprendidas en el CDCL local (carril A)
+
+Se añadió minimización de cláusulas aprendidas (Sörensson–Biere) a
+`sat_cdcl.cpp`, validada contra fuerza bruta en 800 CNF aleatorias
+pequeñas (2.400 corridas con variantes, 0 discrepancias). La tabla de
+par del witness pasa de 86.355 conflictos / 8,6 s a 13.559 / 0,79 s
+(fase inicial verdadera, modelo reverificado desde definiciones). Un
+tope de aprendidas (`--learnt-cap 30000`) sube el caso UNSAT conocido
+de los seis pares de 1,11M a 1,41M conflictos en 120 s, aún UNKNOWN;
+el triple (69,1933,3054) sigue UNKNOWN a 60 s. Reinicio Glucose por
+LBD, borrado por LBD y vigilado de nivel máximo se midieron peores en
+estas instancias y quedan como opciones de ablación. Los timeouts no
+demuestran nada: el siguiente paso sigue siendo CaDiCaL sobre los
+DIMACS pairwise (seis/all105/any105). Detalle en PAIRS.md.
+
+## 21 de diciembre de 2026 · CaDiCaL sobre la codificación pairwise (carril A)
+
+Se compiló CaDiCaL 3.1.1 desde fuente en la máquina de trabajo y se
+midió contra los casos conocidos. Por defecto: tabla de par del
+witness SAT en 26,3 s (modelo reverificado desde las definiciones),
+pero el caso UNSAT conocido de los seis pares y los dos triples que
+habían hecho timeout con DLX quedan UNKNOWN a 180 s. La eliminación
+acotada de variables perjudica en esta estructura exact-one: sin ella
+(`--elim=false --sweep=false --factor=false`) el par baja a 3,3 s,
+aun así por encima del CDCL local con minimización (0,79 s) y del DLX
+(0,11 s); con esa configuración, seis, ambos triples y all-105 con
+witness fijo siguen UNKNOWN a 300 s en paralelo. Los timeouts no
+demuestran nada y el UNSAT de los seis pares sigue apoyándose en la
+enumeración exhaustiva previa. Conclusión: un solucionador de
+producción no rescata la codificación pairwise plana; el siguiente
+paso es una codificación o búsqueda estructuralmente más fuerte
+(restricciones redundantes implicadas, ramificación por columna/fila
+tipo cobertura exacta, o descomposición), calibrada en los mismos
+casos, antes de cualquier corrida any-starter. Detalle en PAIRS.md.

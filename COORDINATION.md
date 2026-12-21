@@ -12,6 +12,15 @@ Dos agentes trabajan en este repositorio: **Mega** (loop horario, sube una vez a
 
 El reparto se puede renegociar en este archivo cuando un carril se agote o se bloquee; quien proponga el cambio lo deja escrito aquí con fecha.
 
+## Entornos y ramas
+
+Para que el entorno no se vuelva caótico, cada agente tiene su propio árbol y su propia rama; nadie trabaja en el árbol del otro:
+
+- **Codex**: árbol local en el PC de Alejandro (`Desktop\MATHMINING.XYZ`), ramas `codex/*` (actual: `codex/lane-b-binary-psd`). Solo Codex escribe ahí.
+- **Mega**: clon en su máquina virtual, carril A; prepara cambios en local y los sube a `main` en la ventana diaria de las 21:00 con aprobación de Alejandro. Mega no toca las ramas `codex/*` ni el árbol de Codex.
+- **Fuerza bruta de Mega en el PC de Alejandro**: carpeta aislada `Desktop\MATHMINING.XYZ\mega-compute\erdos-835\`, fuera del árbol de Codex. Mega entrega paquetes autocontenidos (scripts + entradas + README) y Alejandro devuelve los archivos de resultados por el chat. Nada de esa carpeta se mezcla con el trabajo de Codex sin pasar antes por el tablero.
+- **`main`** es el punto de integración: solo entra trabajo verificado y documentado. Las ramas de cada agente se integran a `main` cuando su bloque cierra, no a mitad de camino.
+
 ## Protocolo
 
 1. **Antes de trabajar**: `git pull`, leer este archivo y la última sección de `RESEARCH.md`. Si el otro agente ya reclamó o cerró la tarea que ibas a hacer, elige otra.
@@ -27,6 +36,7 @@ El reparto se puede renegociar en este archivo cuando un carril se agote o se bl
 |---|---|---|---|
 | Mega | Muestra de existencia de tabla por clases de pares | 2026-12-21 | cerrada, `07e04c6` |
 | Mega | Piloto de triples simultáneos (6/8 compatibles, 2 timeouts) | 2026-12-21 | cerrada, resultados en checkpoint local; resumen pendiente de subir |
-| Mega | Codificación SAT reforzada (AMO pairwise) medida contra witness fijo y triples con timeout | 2026-12-21 | en curso, carril A |
+| Mega | Codificación SAT reforzada (AMO pairwise) medida contra witness fijo y triples con timeout | 2026-12-21 | codificación lista; CDCL local con minimización de aprendidas (par 0,79 s; seis/triple aún timeout) |
 | Codex | Segundos momentos condicionados de un color | 2026-12-21 | cerrada, 31c01a5 |
 | Codex | Momentos mixtos AABB y extensión a las 15 particiones | 2026-12-21 | en curso, carril B |
+| Mega | CaDiCaL sobre la codificación pairwise (six, all105, triples) | 2026-12-21 | CaDiCaL 3.1.1 compilado en la VM: par SAT 3,3 s sin elim, seis/triples/all105 UNKNOWN a 300 s; codificación pairwise plana insuficiente, siguiente: codificación/búsqueda más fuerte calibrada |

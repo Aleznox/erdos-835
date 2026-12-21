@@ -85,3 +85,87 @@ The counts reproduced were 3,857 starters (0.3 s), 4,457,408 edge-disjoint pairs
 
 This is evidence, not a proof, that pair-by-pair existence may hold for every class: a systematic sample is not a random one, and a hypothetical class without a table would require exhausting its search tree, which could cost far more than finding a first table. At the sampled mean, checking all 278,658 classes this way would take about 193 hours on one such core (bootstrap interval for the mean alone: roughly 170 to 218 hours), most likely to eliminate no pair at all. The pair-by-pair exhaustive check is therefore not the next step. The next step is simultaneous restrictions: a central matching together with all its neighbours in a hypothetical factorization, or a stronger encoding/solver for the all-105 SAT model above, where incompatibilities between tables can actually appear.
 
+
+## Pairwise at-most-one encoding and a local CDCL benchmark
+
+Every exact-one group in the models above has at most 17 variables, so
+`sat_pairwise.py` encodes each group as one long clause plus all pairwise
+binary clauses, with no auxiliary variables at all:
+
+| model | variables | clauses | groups | max group | sequential-counter auxiliaries avoided |
+|---|---:|---:|---:|---:|---:|
+| one witness pair table | 456 | 9,683 | 160 | 13 | 1,664 |
+| six witness pairs `(0,y)`, disjoint tables | 2,736 | 63,602 | 1,520 | 13 | — |
+| fixed witness, all 105 tables, incidence | 47,880 | 1,525,688 | 25,200 | 14 | 262,080 |
+| any starter, all 105 tables (`all105_edge_sat.py` model) | 76,680 | 3,889,320 | 29,160 | 17 | 458,640 |
+
+The last auxiliary count matches the sequential-counter figure quoted
+above, which cross-checks the group census. `sat_pairwise.py` writes
+DIMACS plus a JSON variable map; `sat_verify.py` rechecks any satisfying
+assignment directly from the definitions (matchings, tables, incidence
+saturation), so a SAT answer never has to be trusted from the solver.
+
+No SAT solver was available in the working VM, so `sat_cdcl.cpp` is a
+compact MiniSat-style CDCL solver (watched literals, 1UIP learning,
+VSIDS, phase saving, Luby restarts, learnt-clause deletion). It agreed
+with brute force on 800 random small CNFs. On the calibration cases it
+is much weaker than the exact-cover counter: one witness pair table
+took 8.7 s with true initial phase (86,355 conflicts; false initial
+phase timed out at 120 s), against 0.11 s for `enumerate.c`. A starter
+triple that timed out under DLX and the known-UNSAT six-pair witness
+case both timed out at 90 s. A MILP encoding (HiGHS) did not solve even
+one pair table in 30 s. Conclusion: the pairwise encoding is ready and
+compact, but deciding the six-pair, fixed-105 or any-starter instances
+needs a production solver (CaDiCaL) on these DIMACS files; the local
+solver's timeouts prove nothing, and an UNSAT from it would be
+computational evidence without a DRAT certificate.
+
+Reproduction:
+
+    python sat_pairwise.py pair        # also: six, all105, any105,
+                                       # triangle i j k
+    g++ -O3 -std=c++17 -o sat_cdcl sat_cdcl.cpp
+    ./sat_cdcl sat_pair.cnf --seconds 60 --phase 1 > pair.out
+    python sat_verify.py pair pair.out
+
+### Learned-clause minimization ablation (2026-12-21, later run)
+
+Adding Sörensson–Biere learned-clause minimization to `sat_cdcl.cpp`
+(validated against brute force on 800 random small CNFs, 2,400 runs
+including restart/phase variants, 0 mismatches) changed the calibration
+pair table from 86,355 conflicts / 8.6 s to 13,559 conflicts / 0.79 s
+with true initial phase; the model was rechecked from the definitions.
+A learned-clause cap (`--learnt-cap 30000`, restart and reduce on
+reaching it) raised throughput on the known-UNSAT six-pair case from
+1.11M to 1.41M conflicts in 120 s, still UNKNOWN. The triple
+(69, 1933, 3054) also remained UNKNOWN at 60 s (655,360 conflicts).
+Glucose-style LBD restarts, LBD-based clause deletion and forcing the
+maximum-level watched literal (`--restart glucose`, `--reduce lbd`,
+`--watch-max 1`) were each measured worse on these exact-cover
+instances — e.g. the pair did not finish in 60 s under Glucose
+restarts — so they are kept only as ablation options; the defaults are
+Luby restarts, activity-based deletion, minimization on, cap 30,000.
+None of the timeouts proves anything; a production solver (CaDiCaL on
+the pairwise DIMACS) remains the next step for six/all105/any105.
+
+### CaDiCaL benchmark (2026-12-21, later run)
+
+CaDiCaL 3.1.1 was built from source in the working VM (no binary or
+PySAT distribution was available) and run on the pairwise DIMACS.
+Default configuration: the witness pair table is SAT in 26.3 s (model
+rechecked from the definitions), but the known-UNSAT six-pair case and
+both DLX-timeout triples `(69,1933,3054)` and `(103,945,2140)` are
+UNKNOWN at 180 s. Bounded variable elimination hurts badly on this
+exact-one structure: on the pair, `--sat` takes 17.6 s, `--unsat`
+69.0 s, `--elim=false` 3.7 s and `--elim=false --sweep=false
+--factor=false` 3.3 s (still slower than the local minimized CDCL at
+0.79 s and DLX at 0.11 s). With that plain configuration, six, both
+triples and fixed-witness all-105 are all UNKNOWN at 300 s (four
+parallel jobs on four cores). Timeouts prove nothing; in particular
+the six-pair UNSAT still rests on the earlier exhaustive enumeration,
+not on SAT. Conclusion: a production solver does not rescue the plain
+pairwise encoding. The next step is a structurally stronger encoding
+or search (redundant implied constraints, column/row branching in the
+exact-cover style, or decomposition), calibrated on the same cases,
+before any any-starter run; running any-105 with this encoding and
+solver setup is not justified by the calibration data.
