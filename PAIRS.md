@@ -1,4 +1,4 @@
-# The 105 simultaneous extensions in ErdÅ‘s #835
+# The 105 simultaneous extensions in Erdős #835
 
 ## Scope
 

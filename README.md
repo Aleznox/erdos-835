@@ -1,6 +1,6 @@
-# Symmetries of a hypothetical solution to ErdÅ‘s #835 at k=16
+# Symmetries of a hypothetical solution to Erdős #835 at k=16
 
-Aleznox Â· Partial result Â· AI-assisted (Codex GPT-6, including a separate adversarial review agent)
+Aleznox · Partial result · AI-assisted (Codex GPT-6, including a separate adversarial review agent)
 
 ## Further results
 
@@ -27,7 +27,7 @@ For q>17 a window of 16 consecutive cycle points moves to an adjacent window, im
 
 For a fixed-point-free involution take seven pairs of its cycles' points (seven whole orbits) as a 14-set. The remaining 18 points similarly carry a partition of their edges into 17 perfect matchings. Every invariant matching has nine edges and must contain a fixed edge. There are only nine such edges, so t<=9. This completes the table. By Cauchy's theorem a nontrivial kernel would contain a prime-order element, contradicting the table.
 
-For each odd q listed there is no subgroup of order q squared. A cyclic one would have a generator whose q-th power moves at most floor(17/qÂ²) times qÂ² colours, fewer than the required 17-t (for q=3 this is 9 versus 15). For an elementary abelian one Burnside's lemma would require qÂ² to divide 17+(qÂ²-1)t, whereas 17-t is not divisible by qÂ². Thus each odd Sylow subgroup has order at most q by the subgroup theorem for p-groups.
+For each odd q listed there is no subgroup of order q squared. A cyclic one would have a generator whose q-th power moves at most floor(17/q²) times q² colours, fewer than the required 17-t (for q=3 this is 9 versus 15). For an elementary abelian one Burnside's lemma would require q² to divide 17+(q²-1)t, whereas 17-t is not divisible by q². Thus each odd Sylow subgroup has order at most q by the subgroup theorem for p-groups.
 
 For a Sylow 2-subgroup P the stabilizer of a point fixes another point by parity on the remaining 31. It acts freely on the remaining 30 since any nonidentity element fixing a third point has an involutory power fixing all three. Its order therefore divides 30 and is at most two. Orbit-stabilizer gives |P|<=64, proving the bound without 17.
 
