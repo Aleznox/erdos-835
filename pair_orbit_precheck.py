@@ -5,12 +5,14 @@ the 3,857 starters and each of the 40 translation orbits of triples. It does
 not choose representatives or certify a complete pair table.
 """
 import numpy as np
+from itertools import combinations
 
 from pairs import O, T, edges
 from starters import starters
 
 
 S = starters(17)
+M_edges = list(combinations(range(1, 17), 2))
 ORBITS = sorted(set(O.values()))
 ORBIT_TRIPLES = [[t for t in T if O[t] == orbit] for orbit in ORBITS]
 assert len(S) == 3857
@@ -42,6 +44,18 @@ for q in range(len(ORBIT_TRIPLES)):
 upper = np.triu_indices(len(S), 1)
 min_counts = minimum[upper]
 totals = total[upper]
+matching_masks = np.zeros((len(S), 2), dtype=np.uint64)
+edge_index = {edge: q for q, edge in enumerate(M_edges)}
+for i, matching in enumerate(S):
+    for edge in matching:
+        q = edge_index[edge]
+        matching_masks[i, q // 64] |= np.uint64(1) << np.uint64(q % 64)
+disjoint = ((matching_masks[:, 0, None] & matching_masks[None, :, 0]) == 0) & (
+    (matching_masks[:, 1, None] & matching_masks[None, :, 1]) == 0
+)
+disjoint_pairs = disjoint[upper]
+disjoint_min_counts = min_counts[disjoint_pairs]
+disjoint_totals = totals[disjoint_pairs]
 assert len(min_counts) == 7_436_296
 assert int(min_counts.min()) == 11
 assert int(min_counts.max()) == 12
@@ -50,9 +64,16 @@ assert int((min_counts == 12).sum()) == 5_824
 assert int(totals.min()) == 456
 assert int(np.median(totals)) == 456
 assert int(totals.max()) == 521
+assert set(map(int, np.unique(disjoint_totals))) == {456}
 
 print("distinct_starter_pairs=7436296")
 print("minimum_per_orbit_options_histogram={11: 7430472, 12: 5824}")
 print("total_allowed_representatives_min_median_max=456 456 521")
+print(f"edge_disjoint_starter_pairs={len(disjoint_min_counts)}")
+print("edge_disjoint_pair_total_allowed_representatives=456")
+print(
+    "edge_disjoint_minimum_per_orbit_histogram="
+    + str({int(v): int((disjoint_min_counts == v).sum()) for v in np.unique(disjoint_min_counts)})
+)
 print("orbit_availability_obstructions=0")
 
