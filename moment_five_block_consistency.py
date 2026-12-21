@@ -160,76 +160,126 @@ def restrict_partition(partition, face):
     return tuple(sorted(out))
 
 
+def five_block_configurations(base):
+    """Represent the D,E leaf pairs modulo the stabilizer of A,B,C."""
+    centre = base ^ (1 << 0) ^ (1 << 16)
+    third = base ^ (1 << 1) ^ (1 << 17)
+    # B-neighbour exchanges (a,b), excluding (16,0), which returns A.
+    edges = [(a, b) for a in range(1, 17)
+             for b in (0, *range(17, 32)) if (a, b) != (16, 0)]
+
+    def orbit_key(pair):
+        # Points 1,16 on the A side and 0,17 on the complement side are
+        # fixed by A,B,C. All other points on each side are freely permuted.
+        encodings = []
+        for order in (pair, pair[::-1]):
+            left_labels = {}
+            right_labels = {}
+            encoded = []
+            for a, b in order:
+                left = (('fixed', a) if a in (1, 16)
+                        else ('free', left_labels.setdefault(a, len(left_labels))))
+                right = (('fixed', b) if b in (0, 17)
+                         else ('free', right_labels.setdefault(b, len(right_labels))))
+                encoded.append((left, right))
+            encodings.append(tuple(encoded))
+        return min(encodings)
+
+    representatives = {}
+    orbit_sizes = {}
+    for first, second in combinations(edges, 2):
+        key = orbit_key((first, second))
+        representatives.setdefault(key, (first, second))
+        orbit_sizes[key] = orbit_sizes.get(key, 0) + 1
+    assert len(edges) == 255
+    assert sum(orbit_sizes.values()) == comb(len(edges), 2) == 32385
+    assert len(representatives) == 41
+    for pair in representatives.values():
+        leaves = [centre ^ (1 << a) ^ (1 << b) for a, b in pair]
+        yield (pair, [base, centre, third, *leaves])
+
+
 def main():
     Q.setup(K)
-    # Two adjacent centres, with leaves chosen so the five blocks are not
-    # all members of one 17-block star.
     base = sum(1 << point for point in range(16))
-    centre = base ^ (1 << 0) ^ (1 << 16)
-    blocks = [base, centre,
-              base ^ (1 << 1) ^ (1 << 17),
-              centre ^ (1 << 2) ^ (1 << 18),
-              centre ^ (1 << 3) ^ (1 << 19)]
-    distances = [[sum((blocks[i] >> point & 1) != (blocks[j] >> point & 1)
-                      for point in range(32)) // 2
-                  for j in range(5)] for i in range(5)]
-    assert not any(all(distances[i][j] == 1 for j in range(5) if j != i)
-                   for i in range(5))
     columns = list(set_partitions(range(5)))
     assert len(columns) == 52
-    equations = [[F(1)] * len(columns)]
-    rhs = [F(1)]
-    for face in combinations(range(5), 4):
-        law = local_law(membership_type([blocks[i] for i in face]))
-        for face_partition, target in law.items():
-            row = [F(restrict_partition(p, face) == face_partition)
-                   for p in columns]
-            equations.append(row)
-            rhs.append(target)
-    A = np.array([[float(x) for x in row] for row in equations])
-    b = np.array([float(x) for x in rhs])
-    result = linprog(np.zeros(len(columns)), A_eq=A, b_eq=b,
-                     bounds=(0, None), method="highs")
-    print("five blocks=", [f"0x{x:08x}" for x in blocks])
-    print("distance-one star centre among selected blocks=NONE")
-    print("faces=5 local_partition_masses=75 variables=52")
-    print("floating_lp_status=", result.message)
-    if not result.success:
-        # Farkas alternative: find y with A^T y >= 0 and b^T y = -1.
-        separator = linprog(np.zeros(len(rhs)), A_ub=-A.T,
-                            b_ub=np.zeros(len(columns)),
-                            A_eq=np.array([b]), b_eq=np.array([-1.0]),
-                            bounds=[(None, None)] * len(rhs), method="highs")
-        if not separator.success:
-            print("Numerical infeasibility; no Farkas separator found.")
-            return 2
-        y = [F(float(z)).limit_denominator(10**9) for z in separator.x]
-        exact = (sum(target * coeff for target, coeff in zip(rhs, y)) == -1
-                 and all(sum(row[j] * y[i] for i, row in enumerate(equations)) >= 0
-                         for j in range(len(columns))))
+    results = []
+    contained_count = 0
+    orbit_count = 0
+    possible_centres = [base] + [
+        base ^ (1 << a) ^ (1 << b)
+        for a in range(16) for b in range(16, 32)]
+    assert len(possible_centres) == 257
+    for case, (pair, blocks) in enumerate(
+            five_block_configurations(base), 1):
+        orbit_count += 1
+        assert len(set(blocks)) == 5
+        contained_in_star = any(
+            all(sum((centre >> point & 1) != (block >> point & 1)
+                    for point in range(32)) // 2 <= 1 for block in blocks)
+            for centre in possible_centres)
+        if contained_in_star:
+            contained_count += 1
+            continue
+        equations = [[F(1)] * len(columns)]
+        rhs = [F(1)]
+        for face in combinations(range(5), 4):
+            law = local_law(membership_type([blocks[i] for i in face]))
+            for face_partition, target in law.items():
+                row = [F(restrict_partition(p, face) == face_partition)
+                       for p in columns]
+                equations.append(row)
+                rhs.append(target)
+        assert len(rhs) == 76  # normalization and 5 x 15 local masses
+        A = np.array([[float(x) for x in row] for row in equations])
+        b = np.array([float(x) for x in rhs])
+        result = linprog(np.zeros(len(columns)), A_eq=A, b_eq=b,
+                         bounds=(0, None), method="highs")
+        if not result.success:
+            # Exact Farkas alternative: A^T y >= 0 and b^T y = -1.
+            separator = linprog(np.zeros(len(rhs)), A_ub=-A.T,
+                                b_ub=np.zeros(len(columns)),
+                                A_eq=np.array([b]), b_eq=np.array([-1.0]),
+                                bounds=[(None, None)] * len(rhs), method="highs")
+            if not separator.success:
+                raise RuntimeError(f"case {case}: numerical infeasibility only")
+            y = [F(float(z)).limit_denominator(10**9)
+                 for z in separator.x]
+            exact = (sum(target * coeff for target, coeff in zip(rhs, y)) == -1
+                     and all(sum(row[j] * y[i]
+                                 for i, row in enumerate(equations)) >= 0
+                             for j in range(len(columns))))
+            if not exact:
+                raise RuntimeError(f"case {case}: Farkas rationalization failed")
+            results.append((case, pair, "INFEASIBLE_EXACT",
+                            sum(z != 0 for z in y),
+                            max(z.denominator for z in y)))
+            continue
+        candidate = [F(float(x)).limit_denominator(10**9)
+                     for x in result.x]
+        exact = (all(x >= 0 for x in candidate)
+                 and all(sum(a * x for a, x in zip(row, candidate)) == target
+                         for row, target in zip(equations, rhs)))
         if not exact:
-            print("Numerical infeasibility; rational Farkas check failed.")
-            return 3
-        print("exact_farkas_certificate=YES")
-        print("certificate_terms=", sum(z != 0 for z in y))
-        print("max_denominator=", max(z.denominator for z in y))
-        for i, coeff in enumerate(y):
-            if coeff:
-                print("row", i, "coefficient", coeff, "rhs", rhs[i])
-        return 0
-    candidate = [F(float(x)).limit_denominator(10**9) for x in result.x]
-    exact = (all(x >= 0 for x in candidate)
-             and all(sum(a * x for a, x in zip(row, candidate)) == target
-                     for row, target in zip(equations, rhs)))
-    if not exact:
-        print("LP point did not rationalize exactly; no conclusion.")
-        return 3
-    print("exact_rational_extension=YES")
-    print("support=", sum(x > 0 for x in candidate))
-    print("max_denominator=", max(x.denominator for x in candidate))
-    for partition, mass in zip(columns, candidate):
-        if mass:
-            print(partition, mass)
+            raise RuntimeError(f"case {case}: LP point did not rationalize exactly")
+        results.append((case, pair, "FEASIBLE_EXACT",
+                        sum(x > 0 for x in candidate),
+                        max(x.denominator for x in candidate)))
+    assert orbit_count == 41 and contained_count == 20
+    assert len(results) == 21
+    print("unordered_leaf_pairs=32385 stabilizer_orbits=", orbit_count,
+          "centres_checked_per_orbit=257",
+          "contained_in_17_star=", contained_count,
+          "outside_star=", len(results))
+    print("faces_per_case=5 local_masses_per_case=75 variables=52")
+    for result in results:
+        print("case pair status support_or_certificate_terms max_denominator:",
+              *result)
+    print("feasible_exact=", sum(result[2] == "FEASIBLE_EXACT"
+                                for result in results),
+          "infeasible_exact=", sum(result[2] == "INFEASIBLE_EXACT"
+                                    for result in results))
     return 0
 
 
