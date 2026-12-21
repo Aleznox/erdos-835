@@ -407,31 +407,19 @@ def main():
                              max(x[1] for x in six_results)),
           "max_denominator=", max(x[2] for x in six_results))
 
-    edges = [(a, b) for a in range(1, 17)
-             for b in (0, *range(17, 32)) if (a, b) != (16, 0)]
-    sample_indices = [int(i * len(edges) / 8) for i in range(8)]
     seven_columns = list(set_partitions(range(7)))
     assert len(seven_columns) == 877
+    edges = [(a, b) for a in range(1, 17)
+             for b in (0, *range(17, 32)) if (a, b) != (16, 0)]
     seven_results = []
-    for family, pair, blocks5 in five_block_configurations(base):
-        if family != 3:
-            continue
+    for family, triple, blocks6 in six_block_configurations(base):
         if any(all(sum((centre >> point & 1) != (block >> point & 1)
-                       for point in range(32)) // 2 <= 1 for block in blocks5)
+                       for point in range(32)) // 2 <= 1 for block in blocks6)
                for centre in possible_centres):
             continue
-        extras = []
-        for index in sample_indices:
-            edge = edges[index]
-            if edge not in pair and edge not in extras:
-                extras.append(edge)
-            if len(extras) == 2:
-                break
-        assert len(extras) == 2
-        blocks = blocks5 + [
-            base ^ (1 << 0) ^ (1 << 16)
-            ^ (1 << edge[0]) ^ (1 << edge[1]) for edge in extras]
-        assert len(set(blocks)) == 7
+        extra = next(edge for edge in edges if edge not in triple)
+        blocks = blocks6 + [base ^ (1 << 0) ^ (1 << 16)
+                            ^ (1 << extra[0]) ^ (1 << extra[1])]
         equations = [[F(1)] * len(seven_columns)]
         rhs = [F(1)]
         for face in combinations(range(7), 4):
@@ -447,9 +435,24 @@ def main():
         result = linprog(np.zeros(len(seven_columns)), A_eq=A, b_eq=b,
                          bounds=(0, None), method="highs")
         if not result.success:
-            raise RuntimeError(
-                "seven-block LP reported infeasible; derive and verify a "
-                "Farkas certificate before concluding")
+            separator = linprog(
+                np.zeros(len(rhs)), A_ub=-A.T,
+                b_ub=np.zeros(len(seven_columns)), A_eq=np.array([b]),
+                b_eq=np.array([-1.0]), bounds=[(None, None)] * len(rhs),
+                method="highs")
+            if not separator.success:
+                raise RuntimeError("seven-block numerical infeasibility only")
+            y = [F(float(z)).limit_denominator(10**9)
+                 for z in separator.x]
+            exact = (sum(target * coeff for target, coeff in zip(rhs, y)) == -1
+                     and all(sum(row[j] * y[i]
+                                 for i, row in enumerate(equations)) >= 0
+                             for j in range(len(seven_columns))))
+            if not exact:
+                raise RuntimeError("seven-block Farkas rationalization failed")
+            seven_results.append(("INFEASIBLE_EXACT", sum(z != 0 for z in y),
+                                  max(z.denominator for z in y)))
+            continue
         candidate = [F(float(x)).limit_denominator(10**9)
                      for x in result.x]
         exact = (all(x >= 0 for x in candidate)
@@ -457,15 +460,16 @@ def main():
                          for row, target in zip(equations, rhs)))
         if not exact:
             raise RuntimeError("seven-block LP point did not rationalize exactly")
-        seven_results.append((sum(x > 0 for x in candidate),
+        seven_results.append(("FEASIBLE_EXACT", sum(x > 0 for x in candidate),
                               max(x.denominator for x in candidate)))
-    assert len(seven_results) == 21
+    assert len(seven_results) == 145
     print("seven_block_cases=", len(seven_results),
           "faces_per_case=35 local_masses_per_case=525 variables=877",
-          "feasible_exact=", len(seven_results),
-          "support_range=", (min(x[0] for x in seven_results),
-                             max(x[0] for x in seven_results)),
-          "max_denominator=", max(x[1] for x in seven_results))
+          "feasible_exact=", sum(x[0] == "FEASIBLE_EXACT" for x in seven_results),
+          "infeasible_exact=", sum(x[0] == "INFEASIBLE_EXACT" for x in seven_results),
+          "support_range=", (min(x[1] for x in seven_results),
+                             max(x[1] for x in seven_results)),
+          "max_denominator=", max(x[2] for x in seven_results))
     return 0
 
 
