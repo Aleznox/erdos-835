@@ -344,6 +344,63 @@ def main():
           "support_range=", (min(x[0] for x in six_results),
                              max(x[0] for x in six_results)),
           "max_denominator=", max(x[1] for x in six_results))
+
+    seven_columns = list(set_partitions(range(7)))
+    assert len(seven_columns) == 877
+    seven_results = []
+    for family, pair, blocks5 in five_block_configurations(base):
+        if family != 3:
+            continue
+        if any(all(sum((centre >> point & 1) != (block >> point & 1)
+                       for point in range(32)) // 2 <= 1 for block in blocks5)
+               for centre in possible_centres):
+            continue
+        extras = []
+        for index in sample_indices:
+            edge = edges[index]
+            if edge not in pair and edge not in extras:
+                extras.append(edge)
+            if len(extras) == 2:
+                break
+        assert len(extras) == 2
+        blocks = blocks5 + [
+            base ^ (1 << 0) ^ (1 << 16)
+            ^ (1 << edge[0]) ^ (1 << edge[1]) for edge in extras]
+        assert len(set(blocks)) == 7
+        equations = [[F(1)] * len(seven_columns)]
+        rhs = [F(1)]
+        for face in combinations(range(7), 4):
+            law = local_law(membership_type([blocks[i] for i in face]))
+            for face_partition, target in law.items():
+                equations.append([
+                    F(restrict_partition(partition, face) == face_partition)
+                    for partition in seven_columns])
+                rhs.append(target)
+        assert len(rhs) == 526  # normalization and 35 x 15 local masses
+        A = np.array([[float(x) for x in row] for row in equations])
+        b = np.array([float(x) for x in rhs])
+        result = linprog(np.zeros(len(seven_columns)), A_eq=A, b_eq=b,
+                         bounds=(0, None), method="highs")
+        if not result.success:
+            raise RuntimeError(
+                "seven-block LP reported infeasible; derive and verify a "
+                "Farkas certificate before concluding")
+        candidate = [F(float(x)).limit_denominator(10**9)
+                     for x in result.x]
+        exact = (all(x >= 0 for x in candidate)
+                 and all(sum(a * x for a, x in zip(row, candidate)) == target
+                         for row, target in zip(equations, rhs)))
+        if not exact:
+            raise RuntimeError("seven-block LP point did not rationalize exactly")
+        seven_results.append((sum(x > 0 for x in candidate),
+                              max(x.denominator for x in candidate)))
+    assert len(seven_results) == 21
+    print("seven_block_cases=", len(seven_results),
+          "faces_per_case=35 local_masses_per_case=525 variables=877",
+          "feasible_exact=", len(seven_results),
+          "support_range=", (min(x[0] for x in seven_results),
+                             max(x[0] for x in seven_results)),
+          "max_denominator=", max(x[1] for x in seven_results))
     return 0
 
 
