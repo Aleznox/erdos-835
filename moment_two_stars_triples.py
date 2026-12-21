@@ -68,7 +68,13 @@ def canonical_indices(indices):
 
 
 def triple_orbit_tables(left, right):
-    """All G-orbits for 2-left/1-right and 1-left/2-right triples."""
+    """All G-orbits for cross pairs and 2+1 triples."""
+    cross_pairs = {}
+    for i in range(15):
+        for j in range(15):
+            key = canonical_indices((i, j))
+            cross_pairs.setdefault(key, [i, j, 0])[2] += 1
+
     two_left = {}
     for i in range(15):
         for j in range(i + 1, 15):
@@ -96,10 +102,19 @@ def triple_orbit_tables(left, right):
             result.append((key, multiplicity, triple_mono_probability(blocks)))
         return result
 
+    assert len(cross_pairs) == 6
+    assert sum(value[2] for value in cross_pairs.values()) == 225
     assert len(two_left) == len(two_right) == 11
     assert sum(value[1] for value in two_left.values()) == 1575
     assert sum(value[1] for value in two_right.values()) == 1575
-    return values(two_left, 0), values(two_right, 1)
+    pair_values = []
+    for key, (i, j, multiplicity) in sorted(cross_pairs.items()):
+        distance = geometry.distance(left[i], right[j])
+        pair_values.append((key, multiplicity,
+                            geometry.pair_equal_probability(distance)))
+    assert sum((multiplicity * target for _, multiplicity, target in pair_values),
+               F(0)) == F(196, 15)
+    return pair_values, values(two_left, 0), values(two_right, 1)
 
 
 def coupling_triple_probability(aligned):
@@ -202,7 +217,7 @@ def main():
     ]
     aligned, aligned_components = coupling_triple_probability(aligned=True)
     separate, separate_components = coupling_triple_probability(aligned=False)
-    two_left_orbits, two_right_orbits = triple_orbit_tables(left, right)
+    pair_orbits, two_left_orbits, two_right_orbits = triple_orbit_tables(left, right)
     assert required_same_group == F(1, 210)
     assert required_separate_groups == F(22, 5915)
     assert required_same_group != required_separate_groups
@@ -210,6 +225,7 @@ def main():
     assert separate != required_separate_groups
     assert sum(same_group_vector, F(0)) == F(79, 1365)
     assert sum(separate_groups_vector, F(0)) == F(346, 5915)
+    assert len(pair_orbits) == 6
     assert len(two_left_orbits) == len(two_right_orbits) == 11
 
     print("pair-coupling aligned triple prediction", aligned)
@@ -222,6 +238,9 @@ def main():
     print("sum for same-group left pair", sum(same_group_vector, F(0)))
     print("different-group left pair: triple targets over right leaves", separate_groups_vector)
     print("sum for different-group left pair", sum(separate_groups_vector, F(0)))
+    print("cross-pair orbit equations (key, multiplicity, target)")
+    for row in pair_orbits:
+        print(row)
     print("2-left/1-right orbit equations (key, multiplicity, target)")
     for row in two_left_orbits:
         print(row)
