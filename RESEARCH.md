@@ -68,3 +68,13 @@ Reproduje `conditioned.py` con Python 3 y aserciones habilitadas. El programa pr
 **Verificado computacionalmente:** se ejecutó el comando de `BINARY.md`, `python -X utf8 conditioned.py`, y pasó el certificado de cuatro bloques y todas las comprobaciones exactas de inercia. Los conteos de matrices y rangos están en la salida del comando y no son por sí solos una prueba general: respaldan la reducción algebraica descrita en `BINARY.md`. No se obtuvo evidencia numérica aproximada ni una conjetura de existencia.
 
 **Reproducción:** desde la raíz, instalar NumPy, compilar `reduce4.c` como indica `FOUR_BLOCKS.md`, y ejecutar `python -X utf8 three.py 16`, `python -X utf8 quadgen.py 16`, `python -X utf8 verify4.py` y `python -X utf8 conditioned.py`, con aserciones activadas y usando los artefactos generados localmente. La última orden produjo `All binary checks passed` en esta sesión.
+
+## 21 de diciembre de 2026 · Límite de los datos monocromos para cuatro bloques
+
+Para avanzar hacia los patrones de dos colores repetidos, consideré cuatro bloques etiquetados y su partición de igualdad de colores. Hay 15 particiones de un conjunto de cuatro etiquetas. Los momentos monocromos conocidos determinan, para cada subconjunto S de tamaño al menos dos, la probabilidad de que todos los bloques de S tengan el mismo color; además se conoce la normalización. La matriz de incidencia tiene filas para esos 11 subconjuntos y la fila de normalización, y columnas para las 15 particiones. Su rango racional es 12, por lo que su núcleo tiene dimensión 3.
+
+**Demostrado:** los momentos monocromos hasta orden cuatro y la normalización no determinan por sí solos la ley de igualdad de colores en cuatro bloques; hay tres parámetros lineales sin fijar antes de imponer positividad y otras ecuaciones.
+
+**Verificado computacionalmente:** el rango se obtuvo con eliminación gaussiana exacta sobre fracciones. Reproducción sin dependencias externas: `python -X utf8 moment_partition_rank.py`, que imprime `partitions=15 constraints=12 rank=12 nullity=3` y comprueba el resultado con una aserción.
+
+**Bloqueo acotado:** no se puede deducir la extensión mixta ni una contradicción PSD solo con las estadísticas de un color de `BINARY.md`. Hace falta imponer ecuaciones de extensión para colores distintos o una condición PSD que incluya productos de indicadores de color. Esto no es un bloqueo de #835 ni evidencia contra una coloración; delimita qué dato nuevo debe añadirse a la relajación.

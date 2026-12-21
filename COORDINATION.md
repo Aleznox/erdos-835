@@ -30,3 +30,4 @@ El reparto se puede renegociar en este archivo cuando un carril se agote o se bl
 | Mega | Codificación SAT reforzada (AMO pairwise) medida contra witness fijo y triples con timeout | 2026-12-21 | en curso, carril A |
 | Codex | Segundos momentos / SDP sin simetría | — | sin reclamar, carril B |
 | Codex | Reproducción y registro de PSD binaria condicionada a dos bloques (`BINARY.md`) | 2026-12-21 | cerrada; reproducción exacta pasada, registro `4f40f71`, carril B |
+| Codex | Rango de los momentos de igualdad monocroma en cuatro bloques (`moment_partition_rank.py`) | 2026-12-21 | cerrada con bloqueo metodológico: núcleo de dimensión 3; hacen falta ecuaciones mixtas, carril B |
