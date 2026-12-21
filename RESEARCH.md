@@ -109,3 +109,13 @@ Para cada forma λ, la probabilidad de que r etiquetas prefijadas caigan en la m
 **Verificado computacionalmente con certificado racional:** `moment_swap_clique.py` recalcula F_2,F_3,F_4 desde los datos existentes y verifica con `Fraction` las sumas y los momentos de la mezcla. También comprueba que cada forma tiene como máximo 15 partes, así que queda un color disponible para A. Imprime `All pair/triple/quadruple moments extend to the 17-block star.` Reproducción tras regenerar los artefactos de FOUR_BLOCKS.md: `python -X utf8 moment_swap_clique.py`.
 
 **Alcance:** esto no coordina esta estrella con las otras configuraciones de bloques, ni demuestra compatibilidad de las 105 parejas de starters; no es una coloración global. No se usó relajación numérica ni queda una conjetura de existencia a partir de este cálculo.
+
+## 21 de diciembre de 2026 · Restricción agregada para dos estrellas adyacentes
+
+Para dos centros adyacentes A=X∪{a} y A'=X∪{b}, con |X|=15, tomo las hojas `B_i=X\{x_i}∪{a,z_i}` y `C_j=X\{x_j}∪{b,z_{π(j)}}` para una permutación π de los 15 puntos z. Si π tiene m puntos fijos, el recuento exacto de distancias entre las 225 parejas hoja-hoja es: m a distancia 1, 30−2m a distancia 2 y 195+m a distancia 3. La probabilidad requerida de color igual a distancia d es 0, 1/15 y 2/35, respectivamente.
+
+Bajo el acoplamiento independiente de las dos leyes de estrella condicionadas a sus dos colores centrales distintos, cada hoja no central tiene probabilidad 1/15 del color del otro centro y 14/225 de cada uno de los 15 colores restantes. Así cada pareja hoja-hoja coincide con probabilidad 196/3375. Para m=1, el total requerido es `28/15+196·(2/35)=196/15`, exactamente el mismo que `225·196/3375`. Para m=0 el requerido es 92/7, una diferencia de 8/105 respecto al independiente.
+
+**Demostrado por conteo:** las distancias se obtienen directamente de las intersecciones de los bloques descritos; las tres probabilidades de coincidencia vienen de la fórmula de pares de THREE_BLOCKS.md. **Verificado computacionalmente con fracciones:** `python -X utf8 moment_two_stars.py` reproduce ambos perfiles y las sumas exactas.
+
+**Límite y siguiente incógnita:** igualdad de las sumas no asegura las 225 probabilidades por separado ni las tablas de ternas/cuaternas cruzadas. Para m=1 el acoplamiento independiente da el total correcto, pero asigna la misma probabilidad a cada pareja, mientras las distancias exigen tres valores distintos. Falta construir un acoplamiento de las dos leyes de estrella que redistribuya esas coincidencias y respete todos los marginales; no se ha probado que exista ni que sea imposible.
