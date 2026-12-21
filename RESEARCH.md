@@ -91,9 +91,9 @@ Una partición de igualdad de cuatro etiquetas tiene 15 posibilidades. Tres par�
 
 **Reproducción:** usar Python 3.11+, NumPy y el compilador indicado en FOUR_BLOCKS.md. Desde la raíz ejecutar `python -X utf8 three.py 16`, `python -X utf8 quadgen.py 16`, `python -X utf8 verify4.py` y `python -X utf8 moment_partition_feasibility.py`. Se requiere conservar los artefactos locales `quad16.pkl` y `seed16.txt` entre órdenes.
 
-## 21 de diciembre de 2026 · Extensión a una clique de 16 bloques
+## 21 de diciembre de 2026 · Extensión a una estrella de 17 bloques
 
-Tomé un bloque A de un 32-conjunto y, para cada una de sus 16 posiciones a_i, un punto distinto b_i del complemento. Los 16 bloques `B_i=A\{a_i}∪{b_i}` tienen distancia dos entre sí. Para un subconjunto fijo de r bloques, r=2,3,4, la probabilidad prescrita de que tengan algún color común se calcula exactamente como `F_2=1/15`, `F_3=1/210`, `F_4=1/2730` a partir de las tablas de pares, `three.py` y el certificado FOUR_BLOCKS.md.
+Tomé un bloque A de un 32-conjunto y, para cada una de sus 16 posiciones a_i, un punto distinto b_i del complemento. Los 16 bloques `B_i=A\{a_i}∪{b_i}` tienen distancia dos entre sí; A está a distancia uno de cada B_i. Para un subconjunto fijo de r hojas, r=2,3,4, la probabilidad prescrita de que tengan algún color común se calcula exactamente como `F_2=1/15`, `F_3=1/210`, `F_4=1/2730` a partir de las tablas de pares, `three.py` y el certificado FOUR_BLOCKS.md.
 
 Construí una distribución exchangeable de particiones de las 16 etiquetas. Se elige una de estas cuatro formas con los pesos exactos indicados y se permutan uniformemente las etiquetas dentro de sus partes:
 
@@ -104,8 +104,8 @@ Construí una distribución exchangeable de particiones de las 16 etiquetas. Se 
 | (1,1,1,1,2,2,2,2,4) | 9934/16071 |
 | (1,1,1,1,1,1,1,1,1,1,1,1,1,1,2) | 22796/112497 |
 
-Para cada forma λ, la probabilidad de que r etiquetas prefijadas caigan en la misma parte es `sum_i (λ_i)_r/(16)_r`. La mezcla suma uno y reproduce exactamente los tres valores F_r. Cada parte recibe luego un color distinto; hay a lo sumo 15 partes y q=17 colores. Así se obtiene una ley de colores sobre los 16 bloques que extiende simultáneamente los momentos monocromos de todos sus pares, ternas y cuaternas.
+Para cada forma λ, la probabilidad de que r etiquetas prefijadas caigan en la misma parte es `sum_i (λ_i)_r/(16)_r`. La mezcla suma uno y reproduce exactamente los tres valores F_r. Cada parte recibe luego un color distinto; hay a lo sumo 15 partes y q=17 colores. Se asigna a A uno de los colores que no aparece en las hojas. Por tanto A difiere de todas las B_i, como exige su distancia uno, y se obtiene una ley de colores sobre los 17 bloques que extiende simultáneamente los momentos monocromos de todas sus parejas, ternas y cuaternas.
 
-**Verificado computacionalmente con certificado racional:** `moment_swap_clique.py` recalcula F_2,F_3,F_4 desde los datos existentes y verifica con `Fraction` las sumas y los momentos de la mezcla. Imprime `All pair/triple/quadruple equality moments extend to 16 blocks.` Reproducción tras regenerar los artefactos de FOUR_BLOCKS.md: `python -X utf8 moment_swap_clique.py`.
+**Verificado computacionalmente con certificado racional:** `moment_swap_clique.py` recalcula F_2,F_3,F_4 desde los datos existentes y verifica con `Fraction` las sumas y los momentos de la mezcla. También comprueba que cada forma tiene como máximo 15 partes, así que queda un color disponible para A. Imprime `All pair/triple/quadruple moments extend to the 17-block star.` Reproducción tras regenerar los artefactos de FOUR_BLOCKS.md: `python -X utf8 moment_swap_clique.py`.
 
-**Alcance:** esto no coordina esta clique con las otras configuraciones de bloques, ni demuestra compatibilidad de las 105 parejas de starters; no es una coloración global. No se usó relajación numérica ni queda una conjetura de existencia a partir de este cálculo.
+**Alcance:** esto no coordina esta estrella con las otras configuraciones de bloques, ni demuestra compatibilidad de las 105 parejas de starters; no es una coloración global. No se usó relajación numérica ni queda una conjetura de existencia a partir de este cálculo.

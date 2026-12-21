@@ -1,4 +1,4 @@
-"""Exact 16-block extension for a pairwise-distance-two swap clique."""
+"""Exact 17-block extension for a center and its 16 swap neighbors."""
 
 from fractions import Fraction as F
 from itertools import combinations
@@ -65,6 +65,7 @@ def main():
         (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2): F(22796, 112497),
     }
     assert all(sum(shape) == K for shape in weights)
+    assert max(map(len, weights)) <= 15
     assert sum(weights.values()) == 1
     for r in (2, 3, 4):
         got = sum(weight * sum(falling(size, r) for size in shape)
@@ -75,7 +76,9 @@ def main():
     print("exact 16-block partition mixture:")
     for shape, weight in weights.items():
         print(shape, weight)
-    print("All pair/triple/quadruple equality moments extend to 16 blocks.")
+    print("Assign distinct colors to the leaf parts and an unused color to "
+          "the center; at least two colors remain unused.")
+    print("All pair/triple/quadruple moments extend to the 17-block star.")
 
 
 if __name__ == "__main__":
