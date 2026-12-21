@@ -211,10 +211,11 @@ def five_block_configurations(base):
 def six_block_configurations(base):
     """All triples of B-neighbour leaves for the three A,B,C types."""
     centre = base ^ (1 << 0) ^ (1 << 16)
-    family_specs = ((0, 17, 254, 56), (1, 16, 254, 56),
-                    (1, 17, 255, 177))
+    family_specs = ((0, 17, 254, 254, 56), (1, 16, 254, 254, 56),
+                    (1, 17, 255, 255, 177))
     family_counts = []
-    for family, (removed, added, expected_edges, expected_orbits) in enumerate(
+    for family, (removed, added, reduced_edges, full_edges,
+                 expected_orbits) in enumerate(
             family_specs, 1):
         third = base ^ (1 << removed) ^ (1 << added)
         edges = [(a, b) for a in range(1, 17)
@@ -244,7 +245,7 @@ def six_block_configurations(base):
             key = orbit_key((first, second, third_edge))
             representatives.setdefault(key, (first, second, third_edge))
             orbit_sizes[key] = orbit_sizes.get(key, 0) + 1
-        assert len(edges) == expected_edges
+        assert len(edges) == reduced_edges
         assert sum(orbit_sizes.values()) == comb(len(edges), 3)
         assert len(representatives) == expected_orbits
         family_counts.append((len(edges), len(representatives)))
@@ -253,6 +254,78 @@ def six_block_configurations(base):
             yield family, triple, [base, centre, base ^ (1 << removed)
                                    ^ (1 << added), *leaves]
     assert family_counts == [(254, 56), (254, 56), (255, 177)]
+
+
+def seven_block_configurations(base):
+    """All four-leaf sets for the three A,B,C types, modulo stabilizers."""
+    centre = base ^ (1 << 0) ^ (1 << 16)
+    family_specs = ((0, 17, 28, 254, 194), (1, 16, 28, 254, 194),
+                    (1, 17, 35, 255, 706))
+    family_counts = []
+    for family, (removed, added, reduced_edges, full_edges,
+                 expected_orbits) in enumerate(
+            family_specs, 1):
+        third = base ^ (1 << removed) ^ (1 << added)
+        fixed_left = {16} | ({removed} if removed in range(1, 16) else set())
+        fixed_right = {0} | ({added} if added in range(17, 32) else set())
+        free_left = [x for x in range(1, 16) if x not in fixed_left][:4]
+        free_right = [x for x in range(17, 32) if x not in fixed_right][:4]
+        left = sorted(fixed_left | set(free_left))
+        right = sorted(fixed_right | set(free_right))
+        edges = [(a, b) for a in left for b in right
+                 if centre ^ (1 << a) ^ (1 << b) not in (base, third)]
+
+        def orbit_key(four_edges):
+            encodings = []
+            for order in permutations(four_edges):
+                left_labels = {}
+                right_labels = {}
+                encoded = []
+                for a, b in order:
+                    lvalue = (('fixed', a) if a in fixed_left else
+                              ('free', left_labels.setdefault(a, len(left_labels))))
+                    rvalue = (('fixed', b) if b in fixed_right else
+                              ('free', right_labels.setdefault(b, len(right_labels))))
+                    encoded.append((lvalue, rvalue))
+                encodings.append(tuple(encoded))
+            return min(encodings)
+
+        representatives = {}
+        orbit_sizes = {}
+        for four_edges in combinations(edges, 4):
+            key = orbit_key(four_edges)
+            representatives.setdefault(key, four_edges)
+            orbit_sizes[key] = orbit_sizes.get(key, 0) + 1
+
+        def full_orbit_size(four_edges):
+            used_left = sorted({a for a, _ in four_edges if a not in fixed_left})
+            used_right = sorted({b for _, b in four_edges if b not in fixed_right})
+            base_set = set(four_edges)
+            automorphisms = 0
+            for lp in permutations(used_left):
+                left_map = dict(zip(used_left, lp))
+                for rp in permutations(used_right):
+                    right_map = dict(zip(used_right, rp))
+                    moved = {(left_map.get(a, a), right_map.get(b, b))
+                             for a, b in four_edges}
+                    automorphisms += moved == base_set
+            left_capacity = 15 - int(removed in range(1, 16))
+            right_capacity = 15 - int(added in range(17, 32))
+            left_injections = factorial(left_capacity) // factorial(
+                left_capacity - len(used_left))
+            right_injections = factorial(right_capacity) // factorial(
+                right_capacity - len(used_right))
+            return left_injections * right_injections // automorphisms
+
+        assert len(edges) == reduced_edges
+        assert len(representatives) == expected_orbits
+        assert sum(full_orbit_size(rep) for rep in representatives.values()) == comb(
+            full_edges, 4)
+        family_counts.append((len(edges), len(representatives)))
+        for four_edges in representatives.values():
+            leaves = [centre ^ (1 << a) ^ (1 << b) for a, b in four_edges]
+            yield family, four_edges, [base, centre, third, *leaves]
+    assert family_counts == [(28, 194), (28, 194), (35, 706)]
 
 
 def main():
@@ -409,17 +482,18 @@ def main():
 
     seven_columns = list(set_partitions(range(7)))
     assert len(seven_columns) == 877
-    edges = [(a, b) for a in range(1, 17)
-             for b in (0, *range(17, 32)) if (a, b) != (16, 0)]
     seven_results = []
-    for family, triple, blocks6 in six_block_configurations(base):
-        if any(all(sum((centre >> point & 1) != (block >> point & 1)
-                       for point in range(32)) // 2 <= 1 for block in blocks6)
-               for centre in possible_centres):
+    seven_star_count = 0
+    seven_orbit_count = 0
+    for family, four_edges, blocks in seven_block_configurations(base):
+        seven_orbit_count += 1
+        contained_in_star = any(
+            all(sum((centre >> point & 1) != (block >> point & 1)
+                    for point in range(32)) // 2 <= 1 for block in blocks)
+            for centre in possible_centres)
+        if contained_in_star:
+            seven_star_count += 1
             continue
-        extra = next(edge for edge in edges if edge not in triple)
-        blocks = blocks6 + [base ^ (1 << 0) ^ (1 << 16)
-                            ^ (1 << extra[0]) ^ (1 << extra[1])]
         equations = [[F(1)] * len(seven_columns)]
         rhs = [F(1)]
         for face in combinations(range(7), 4):
@@ -429,7 +503,7 @@ def main():
                     F(restrict_partition(partition, face) == face_partition)
                     for partition in seven_columns])
                 rhs.append(target)
-        assert len(rhs) == 526  # normalization and 35 x 15 local masses
+        assert len(rhs) == 526
         A = np.array([[float(x) for x in row] for row in equations])
         b = np.array([float(x) for x in rhs])
         result = linprog(np.zeros(len(seven_columns)), A_eq=A, b_eq=b,
@@ -462,9 +536,13 @@ def main():
             raise RuntimeError("seven-block LP point did not rationalize exactly")
         seven_results.append(("FEASIBLE_EXACT", sum(x > 0 for x in candidate),
                               max(x.denominator for x in candidate)))
-    assert len(seven_results) == 145
-    print("seven_block_cases=", len(seven_results),
-          "faces_per_case=35 local_masses_per_case=525 variables=877",
+    assert seven_orbit_count == 1094 and seven_star_count == 432
+    assert len(seven_results) == 662
+    print("leaf_quadruples=", 2 * comb(254, 4) + comb(255, 4),
+          "seven_block_orbits=", seven_orbit_count,
+          "contained_in_17_star=", seven_star_count,
+          "outside_star=", len(seven_results))
+    print("faces_per_case=35 local_masses_per_case=525 variables=877",
           "feasible_exact=", sum(x[0] == "FEASIBLE_EXACT" for x in seven_results),
           "infeasible_exact=", sum(x[0] == "INFEASIBLE_EXACT" for x in seven_results),
           "support_range=", (min(x[1] for x in seven_results),
