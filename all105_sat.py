@@ -1,7 +1,8 @@
 """Joint SAT model for all 105 pair tables in the fixed order-17 starter."""
 from collections import defaultdict
+import os
 from pysat.card import CardEnc, EncType
-from pysat.solvers import Glucose4
+from pysat.solvers import Cadical195, Glucose4
 from audit import E, M, O, P, T, allowed, edges
 
 var = {}
@@ -56,9 +57,13 @@ for xs in amo_groups:
 
 print(f'variables={len(var)} auxiliary={top_id-len(var)} clauses={len(clauses)} pairs={len(P)}', flush=True)
 print(f'exactly_one_groups={len(amo_groups)} incidence_groups=8400', flush=True)
-with Glucose4(bootstrap_with=clauses, use_timer=True) as solver:
+solver_name = os.environ.get('ERDOS835_SOLVER', 'glucose4').lower()
+solver_class = {'glucose4': Glucose4, 'cadical195': Cadical195}.get(solver_name)
+if solver_class is None:
+    raise ValueError('ERDOS835_SOLVER must be glucose4 or cadical195')
+with solver_class(bootstrap_with=clauses, use_timer=True) as solver:
     sat = solver.solve()
-    print('SAT' if sat else 'UNSAT', 'seconds=', solver.time(), flush=True)
+    print(solver_name, 'SAT' if sat else 'UNSAT', 'seconds=', solver.time(), flush=True)
     if sat:
         model = set(x for x in solver.get_model() if x > 0)
         selected = [(p, t) for (p, t), v in var.items() if v in model]
