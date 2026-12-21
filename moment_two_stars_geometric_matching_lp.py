@@ -26,6 +26,22 @@ SEPARATOR = tuple(map(F, (
     0, 0, 0, -1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0,
 )))
 
+KNOWN_SUPPORTS = {
+    0x00: (F(0), F(2168403, 26811785)),
+    0x01: (F(0), F(5168458, 241306065)),
+    0x02: (F(0), F(35923, 487487)),
+    0x03: (F(0), F(19868, 1462461)),
+    0x04: (F(0), F(19475891, 241306065)),
+    0x05: (F(0), F(569858, 26811785)),
+    0x06: (F(0), F(1145723, 16087071)),
+    0x07: (F(0), F(0)),
+    0x0F: (F(0), F(0)),
+    0x1F: (F(0), F(0)),
+    0x3F: (F(0), F(0)),
+    0x7F: (F(0), F(0)),
+    0x15: (F(0), F(569858, 26811785)),
+}
+
 
 def shape_count(shape):
     count = factorial(16)
@@ -159,6 +175,8 @@ def main(sigma_mask=0x7F):
     target_value = sum((SEPARATOR[i] * rows[i][2] for i in range(28)), F(0))
     assert total_orbit_mass == 1
     assert target_value == F(4, 455)
+    if sigma_mask in KNOWN_SUPPORTS:
+        assert (support_min, support_max) == KNOWN_SUPPORTS[sigma_mask]
     if sigma_mask == 0x7F:
         assert support_min == support_max == 0
     print("partition orbits", len(orbit_records),

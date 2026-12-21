@@ -1,0 +1,36 @@
+name: Exact math checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, codex/lane-b-integrate]
+
+permissions:
+  contents: read
+
+jobs:
+  exact-two-star:
+    name: exact-two-star
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Compile Python sources
+        run: python -m compileall -q .
+
+      - name: Verify partition orbit census
+        run: python -X utf8 moment_two_stars_partition_orbits.py
+
+      - name: Verify exact matching supports
+        run: |
+          python -X utf8 moment_two_stars_geometric_matching_lp.py 0x03
+          python -X utf8 moment_two_stars_geometric_matching_lp.py 0x15
+          python -X utf8 moment_two_stars_geometric_matching_lp.py 0x7f
