@@ -6,7 +6,7 @@ import os
 from pathlib import Path
 
 from pysat.card import CardEnc, EncType
-from pysat.solvers import Cadical195, Glucose4
+from pysat.solvers import Cadical195, Cadical300, Glucose4
 from pairs import E, O, P, T, edges
 
 M_edges = list(combinations(range(1, 17), 2))
@@ -41,9 +41,13 @@ for (p, t), v in x.items():
         x_by_index_triple[i, t].append(v)
 
 solver_name = os.environ.get('ERDOS835_SOLVER', 'cadical195').lower()
-solver_class = {'glucose4': Glucose4, 'cadical195': Cadical195}.get(solver_name)
+solver_class = {
+    'glucose4': Glucose4,
+    'cadical195': Cadical195,
+    'cadical300': Cadical300,
+}.get(solver_name)
 if solver_class is None:
-    raise ValueError('ERDOS835_SOLVER must be glucose4 or cadical195')
+    raise ValueError('ERDOS835_SOLVER must be glucose4, cadical195, or cadical300')
 solver = solver_class(use_timer=True)
 top_id = nvars
 groups = 0
@@ -147,8 +151,9 @@ if sat:
         'matchings': {str(i): [list(e) for e in sorted(matchings[i])] for i in range(15)},
         'tables': {f'{i},{j}': [list(t) for t in tables[i, j]] for i, j in P},
     }
-    Path('lower105_any_starter.json').write_text(json.dumps(out, separators=(',', ':')))
+    out_path = os.environ.get('ERDOS835_OUTPUT', 'lower105_any_starter.json')
+    Path(out_path).write_text(json.dumps(out, separators=(',', ':')))
     print('model verified: 15 starters, 105 tables, 8400 saturated incidences', flush=True)
-    print('wrote lower105_any_starter.json', flush=True)
+    print('wrote', out_path, flush=True)
 solver.delete()
 
