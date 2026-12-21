@@ -204,6 +204,7 @@ def five_block_configurations(base):
             leaves = [centre ^ (1 << a) ^ (1 << b) for a, b in pair]
             yield (family, pair, [base, centre, third, *leaves])
     assert family_counts == [(254, 16), (254, 16), (255, 41)]
+    assert sum(comb(count, 2) for count, _ in family_counts) == 96647
 
 
 def main():
