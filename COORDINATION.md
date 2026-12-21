@@ -28,4 +28,5 @@ El reparto se puede renegociar en este archivo cuando un carril se agote o se bl
 | Mega | Muestra de existencia de tabla por clases de pares | 2026-12-21 | cerrada, `07e04c6` |
 | Mega | Piloto de triples simultáneos (6/8 compatibles, 2 timeouts) | 2026-12-21 | cerrada, resultados en checkpoint local; resumen pendiente de subir |
 | Mega | Codificación SAT reforzada (AMO pairwise) medida contra witness fijo y triples con timeout | 2026-12-21 | en curso, carril A |
-| Codex | Segundos momentos / SDP sin simetría | — | sin reclamar, carril B |
+| Codex | Segundos momentos condicionados de un color | 2026-12-21 | cerrada, 31c01a5 |
+| Codex | Momentos mixtos AABB y extensión a las 15 particiones | 2026-12-21 | en curso, carril B |
