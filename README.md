@@ -42,3 +42,9 @@ Finally suppose there are n Sylow 17-subgroups. Their 15-point fixed sets inters
 Hence 97n<=352 and n congruent to 1 modulo 17 forces n=1. In the faithful colour action G normalizes a regular 17-cycle group. Labelling colours modulo 17 so a generator adds one, every normalizing permutation satisfies h(x+1)=h(x)+a for some nonzero a, proving the affine assertion. QED.
 
 Run python check.py with Python 3. It checks finite arithmetic only. The proof does not depend on a solver.
+
+## Software licence and contributions
+
+The project's original source code is available under the [MIT License](LICENSE). The licence covers the software. Third-party materials retain their own terms.
+
+Independent reproductions, counterexamples and improvements to the verifiers are welcome. Please include the revision, environment, commands and exact output in an issue or pull request. For mathematical objections, identify the step and the assumptions involved.
