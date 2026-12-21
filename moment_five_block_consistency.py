@@ -10,6 +10,7 @@ from math import comb, factorial, prod
 
 import numpy as np
 from scipy.optimize import linprog
+from scipy.sparse import lil_matrix
 
 import quad as Q
 import moment_swap_clique
@@ -494,17 +495,21 @@ def main():
         if contained_in_star:
             seven_star_count += 1
             continue
-        equations = [[F(1)] * len(seven_columns)]
+        equations = [None]
         rhs = [F(1)]
         for face in combinations(range(7), 4):
             law = local_law(membership_type([blocks[i] for i in face]))
             for face_partition, target in law.items():
-                equations.append([
-                    F(restrict_partition(partition, face) == face_partition)
-                    for partition in seven_columns])
+                equations.append(tuple(
+                    j for j, partition in enumerate(seven_columns)
+                    if restrict_partition(partition, face) == face_partition))
                 rhs.append(target)
         assert len(rhs) == 526
-        A = np.array([[float(x) for x in row] for row in equations])
+        A = lil_matrix((len(equations), len(seven_columns)), dtype=float)
+        A[0, :] = 1.0
+        for i, columns in enumerate(equations[1:], 1):
+            A[i, list(columns)] = 1.0
+        A = A.tocsr()
         b = np.array([float(x) for x in rhs])
         result = linprog(np.zeros(len(seven_columns)), A_eq=A, b_eq=b,
                          bounds=(0, None), method="highs")
@@ -519,8 +524,9 @@ def main():
             y = [F(float(z)).limit_denominator(10**9)
                  for z in separator.x]
             exact = (sum(target * coeff for target, coeff in zip(rhs, y)) == -1
-                     and all(sum(row[j] * y[i]
-                                 for i, row in enumerate(equations)) >= 0
+                     and all(y[0] + sum(y[i] for i, columns in
+                                       enumerate(equations[1:], 1)
+                                       if j in columns) >= 0
                              for j in range(len(seven_columns))))
             if not exact:
                 raise RuntimeError("seven-block Farkas rationalization failed")
@@ -530,8 +536,9 @@ def main():
         candidate = [F(float(x)).limit_denominator(10**9)
                      for x in result.x]
         exact = (all(x >= 0 for x in candidate)
-                 and all(sum(a * x for a, x in zip(row, candidate)) == target
-                         for row, target in zip(equations, rhs)))
+                 and sum(candidate) == rhs[0]
+                 and all(sum(candidate[j] for j in columns) == target
+                         for columns, target in zip(equations[1:], rhs[1:])))
         if not exact:
             raise RuntimeError("seven-block LP point did not rationalize exactly")
         seven_results.append(("FEASIBLE_EXACT", sum(x > 0 for x in candidate),
