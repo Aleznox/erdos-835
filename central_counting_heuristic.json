@@ -1,0 +1,664 @@
+[
+ {
+  "tuple": "central_greedy0",
+  "family_sizes": [
+   492,
+   468,
+   447,
+   474,
+   488,
+   493
+  ],
+  "candidate_sizes": [
+   456,
+   456,
+   456,
+   456,
+   456,
+   456
+  ],
+  "candidate_union": 560,
+  "pair_stats": [
+   {
+    "pair": [
+     0,
+     1
+    ],
+    "disjoint": 16834,
+    "total": 230256,
+    "rate": 0.07310992981724689,
+    "mean_intersection": 2.8051516572858035,
+    "candidate_intersection": 366
+   },
+   {
+    "pair": [
+     0,
+     2
+    ],
+    "disjoint": 15990,
+    "total": 219924,
+    "rate": 0.07270693512304251,
+    "mean_intersection": 2.8322238591513433,
+    "candidate_intersection": 364
+   },
+   {
+    "pair": [
+     0,
+     3
+    ],
+    "disjoint": 17278,
+    "total": 233208,
+    "rate": 0.07408836746595314,
+    "mean_intersection": 2.7917910191760145,
+    "candidate_intersection": 368
+   },
+   {
+    "pair": [
+     0,
+     4
+    ],
+    "disjoint": 17672,
+    "total": 240096,
+    "rate": 0.07360389177662269,
+    "mean_intersection": 2.7959607823537254,
+    "candidate_intersection": 368
+   },
+   {
+    "pair": [
+     0,
+     5
+    ],
+    "disjoint": 17645,
+    "total": 242556,
+    "rate": 0.07274608750144297,
+    "mean_intersection": 2.7977910255775984,
+    "candidate_intersection": 367
+   },
+   {
+    "pair": [
+     1,
+     2
+    ],
+    "disjoint": 15341,
+    "total": 209196,
+    "rate": 0.07333314212508843,
+    "mean_intersection": 2.796831679382015,
+    "candidate_intersection": 367
+   },
+   {
+    "pair": [
+     1,
+     3
+    ],
+    "disjoint": 16398,
+    "total": 221832,
+    "rate": 0.07392080493346316,
+    "mean_intersection": 2.793789895055718,
+    "candidate_intersection": 368
+   },
+   {
+    "pair": [
+     1,
+     4
+    ],
+    "disjoint": 16512,
+    "total": 228384,
+    "rate": 0.07229928541403952,
+    "mean_intersection": 2.8299399257391062,
+    "candidate_intersection": 365
+   },
+   {
+    "pair": [
+     1,
+     5
+    ],
+    "disjoint": 17081,
+    "total": 230724,
+    "rate": 0.07403217697335344,
+    "mean_intersection": 2.796423432326069,
+    "candidate_intersection": 368
+   },
+   {
+    "pair": [
+     2,
+     3
+    ],
+    "disjoint": 15359,
+    "total": 211878,
+    "rate": 0.07248982905256798,
+    "mean_intersection": 2.8100841050038228,
+    "candidate_intersection": 366
+   },
+   {
+    "pair": [
+     2,
+     4
+    ],
+    "disjoint": 15977,
+    "total": 218136,
+    "rate": 0.0732432977591961,
+    "mean_intersection": 2.7976537572890305,
+    "candidate_intersection": 367
+   },
+   {
+    "pair": [
+     2,
+     5
+    ],
+    "disjoint": 16257,
+    "total": 220371,
+    "rate": 0.07377104972977389,
+    "mean_intersection": 2.7994155310816757,
+    "candidate_intersection": 368
+   },
+   {
+    "pair": [
+     3,
+     4
+    ],
+    "disjoint": 16764,
+    "total": 231312,
+    "rate": 0.07247354222867815,
+    "mean_intersection": 2.809849899702566,
+    "candidate_intersection": 366
+   },
+   {
+    "pair": [
+     3,
+     5
+    ],
+    "disjoint": 17231,
+    "total": 233682,
+    "rate": 0.07373695877303343,
+    "mean_intersection": 2.803309625901867,
+    "candidate_intersection": 367
+   },
+   {
+    "pair": [
+     4,
+     5
+    ],
+    "disjoint": 17635,
+    "total": 240584,
+    "rate": 0.07330080138330064,
+    "mean_intersection": 2.8022561766368503,
+    "candidate_intersection": 367
+   }
+  ],
+  "compatible_by_size": {
+   "1": {
+    "min": 447,
+    "max": 493,
+    "mean": 477.0,
+    "values": [
+     447,
+     468,
+     474,
+     488,
+     492,
+     493
+    ]
+   },
+   "2": {
+    "min": 15341,
+    "max": 17672,
+    "mean": 16664.933333333334,
+    "values": [
+     15341,
+     15359,
+     15977,
+     15990,
+     16257,
+     16398,
+     16512,
+     16764,
+     16834,
+     17081,
+     17231,
+     17278,
+     17635,
+     17645,
+     17672
+    ]
+   },
+   "3": {
+    "min": 32764,
+    "max": 39157,
+    "mean": 35728.95,
+    "values": [
+     32764,
+     33182,
+     33463,
+     33754,
+     33784,
+     34497,
+     34585,
+     34808,
+     35152,
+     35471,
+     35668,
+     36913,
+     36952,
+     36983,
+     37200,
+     37213,
+     37230,
+     37534,
+     38269,
+     39157
+    ]
+   },
+   "4": {
+    "min": 3454,
+    "max": 4160,
+    "mean": 3842.4666666666667,
+    "values": [
+     3454,
+     3554,
+     3720,
+     3739,
+     3764,
+     3774,
+     3791,
+     3820,
+     3883,
+     3900,
+     3921,
+     3967,
+     4081,
+     4109,
+     4160
+    ]
+   },
+   "5": {
+    "min": 11,
+    "max": 19,
+    "mean": 16.0,
+    "values": [
+     11,
+     14,
+     16,
+     18,
+     18,
+     19
+    ]
+   },
+   "6": {
+    "min": 0,
+    "max": 0,
+    "mean": 0.0,
+    "values": [
+     0
+    ]
+   }
+  },
+  "total_choices": 11737174513888512,
+  "heuristic_H1_random40of680": 0.6104396433613065,
+  "heuristic_H2_exact_pair_rates": 0.11017982510738951,
+  "heuristic_H3_poisson_exact_means": 0.006339630055843737,
+  "random40_disjoint_rate": 0.08211174428517268,
+  "survival": [
+   {
+    "from_size": 1,
+    "mean_extensions_per_choice": 34.944378521632984,
+    "min_extensions": 32.40295358649789,
+    "max_extensions": 36.49786324786325
+   },
+   {
+    "from_size": 2,
+    "mean_extensions_per_choice": 2.1449711540474166,
+    "min_extensions": 1.9535825905776132,
+    "max_extensions": 2.2553360165873886
+   },
+   {
+    "from_size": 3,
+    "mean_extensions_per_choice": 0.10764314820557715,
+    "min_extensions": 0.09617882658584109,
+    "max_extensions": 0.11570626297155415
+   },
+   {
+    "from_size": 4,
+    "mean_extensions_per_choice": 0.004171330109816732,
+    "min_extensions": 0.002677050377220735,
+    "max_extensions": 0.0055008685581933985
+   },
+   {
+    "from_size": 5,
+    "mean_extensions_per_choice": 0.0,
+    "min_extensions": 0.0,
+    "max_extensions": 0.0
+   }
+  ]
+ },
+ {
+  "tuple": "central_seed835",
+  "family_sizes": [
+   491,
+   531,
+   433,
+   487,
+   447,
+   464
+  ],
+  "candidate_sizes": [
+   456,
+   456,
+   456,
+   456,
+   456,
+   456
+  ],
+  "candidate_union": 560,
+  "pair_stats": [
+   {
+    "pair": [
+     0,
+     1
+    ],
+    "disjoint": 19152,
+    "total": 260721,
+    "rate": 0.07345783423659774,
+    "mean_intersection": 2.795428830052048,
+    "candidate_intersection": 368
+   },
+   {
+    "pair": [
+     0,
+     2
+    ],
+    "disjoint": 15319,
+    "total": 212603,
+    "rate": 0.07205448653123427,
+    "mean_intersection": 2.831916765050352,
+    "candidate_intersection": 365
+   },
+   {
+    "pair": [
+     0,
+     3
+    ],
+    "disjoint": 17332,
+    "total": 239117,
+    "rate": 0.07248334497338123,
+    "mean_intersection": 2.7989687056963746,
+    "candidate_intersection": 367
+   },
+   {
+    "pair": [
+     0,
+     4
+    ],
+    "disjoint": 15839,
+    "total": 219477,
+    "rate": 0.0721670152225518,
+    "mean_intersection": 2.806786132487687,
+    "candidate_intersection": 367
+   },
+   {
+    "pair": [
+     0,
+     5
+    ],
+    "disjoint": 17026,
+    "total": 227824,
+    "rate": 0.07473312732635719,
+    "mean_intersection": 2.7900309010464217,
+    "candidate_intersection": 368
+   },
+   {
+    "pair": [
+     1,
+     2
+    ],
+    "disjoint": 16821,
+    "total": 229923,
+    "rate": 0.07315927506165107,
+    "mean_intersection": 2.8059567768339835,
+    "candidate_intersection": 367
+   },
+   {
+    "pair": [
+     1,
+     3
+    ],
+    "disjoint": 18863,
+    "total": 258597,
+    "rate": 0.07294361496846445,
+    "mean_intersection": 2.8136443964933853,
+    "candidate_intersection": 366
+   },
+   {
+    "pair": [
+     1,
+     4
+    ],
+    "disjoint": 17275,
+    "total": 237357,
+    "rate": 0.07278066372594867,
+    "mean_intersection": 2.817308948124555,
+    "candidate_intersection": 366
+   },
+   {
+    "pair": [
+     1,
+     5
+    ],
+    "disjoint": 18135,
+    "total": 246384,
+    "rate": 0.07360461718293396,
+    "mean_intersection": 2.8031203324891227,
+    "candidate_intersection": 367
+   },
+   {
+    "pair": [
+     2,
+     3
+    ],
+    "disjoint": 15491,
+    "total": 210871,
+    "rate": 0.07346197438244234,
+    "mean_intersection": 2.8014710415372432,
+    "candidate_intersection": 367
+   },
+   {
+    "pair": [
+     2,
+     4
+    ],
+    "disjoint": 14151,
+    "total": 193551,
+    "rate": 0.07311251298107475,
+    "mean_intersection": 2.8074357662838216,
+    "candidate_intersection": 367
+   },
+   {
+    "pair": [
+     2,
+     5
+    ],
+    "disjoint": 14930,
+    "total": 200912,
+    "rate": 0.07431114119614558,
+    "mean_intersection": 2.793785338854822,
+    "candidate_intersection": 368
+   },
+   {
+    "pair": [
+     3,
+     4
+    ],
+    "disjoint": 16029,
+    "total": 217689,
+    "rate": 0.07363256756198062,
+    "mean_intersection": 2.798722030052047,
+    "candidate_intersection": 367
+   },
+   {
+    "pair": [
+     3,
+     5
+    ],
+    "disjoint": 16417,
+    "total": 225968,
+    "rate": 0.07265187991219996,
+    "mean_intersection": 2.815133116193443,
+    "candidate_intersection": 366
+   },
+   {
+    "pair": [
+     4,
+     5
+    ],
+    "disjoint": 14906,
+    "total": 207408,
+    "rate": 0.07186800894854586,
+    "mean_intersection": 2.811810537684178,
+    "candidate_intersection": 367
+   }
+  ],
+  "compatible_by_size": {
+   "1": {
+    "min": 433,
+    "max": 531,
+    "mean": 475.5,
+    "values": [
+     433,
+     447,
+     464,
+     487,
+     491,
+     531
+    ]
+   },
+   "2": {
+    "min": 14151,
+    "max": 19152,
+    "mean": 16512.4,
+    "values": [
+     14151,
+     14906,
+     14930,
+     15319,
+     15491,
+     15839,
+     16029,
+     16417,
+     16821,
+     17026,
+     17275,
+     17332,
+     18135,
+     18863,
+     19152
+    ]
+   },
+   "3": {
+    "min": 29253,
+    "max": 41216,
+    "mean": 35002.8,
+    "values": [
+     29253,
+     30273,
+     31000,
+     32160,
+     32588,
+     33050,
+     33162,
+     33185,
+     33255,
+     34467,
+     35511,
+     35848,
+     36454,
+     36533,
+     36786,
+     37527,
+     37660,
+     38977,
+     41151,
+     41216
+    ]
+   },
+   "4": {
+    "min": 3174,
+    "max": 4515,
+    "mean": 3715.8,
+    "values": [
+     3174,
+     3186,
+     3302,
+     3519,
+     3529,
+     3633,
+     3663,
+     3680,
+     3825,
+     3829,
+     3941,
+     3973,
+     3975,
+     3993,
+     4515
+    ]
+   },
+   "5": {
+    "min": 8,
+    "max": 20,
+    "mean": 12.166666666666666,
+    "values": [
+     8,
+     9,
+     9,
+     13,
+     14,
+     20
+    ]
+   },
+   "6": {
+    "min": 0,
+    "max": 0,
+    "mean": 0.0,
+    "values": [
+     0
+    ]
+   }
+  },
+  "total_choices": 11402980311317328,
+  "heuristic_H1_random40of680": 0.5930585104839201,
+  "heuristic_H2_exact_pair_rates": 0.10350135793432348,
+  "heuristic_H3_poisson_exact_means": 0.005982788759890758,
+  "random40_disjoint_rate": 0.08211174428517268,
+  "survival": [
+   {
+    "from_size": 1,
+    "mean_extensions_per_choice": 34.75732061273444,
+    "min_extensions": 31.19959266802444,
+    "max_extensions": 39.08405172413793
+   },
+   {
+    "from_size": 2,
+    "mean_extensions_per_choice": 2.1236027983684767,
+    "min_extensions": 1.911294904981375,
+    "max_extensions": 2.416950546223423
+   },
+   {
+    "from_size": 3,
+    "mean_extensions_per_choice": 0.10644795033522388,
+    "min_extensions": 0.0956456230224499,
+    "max_extensions": 0.12358689404100402
+   },
+   {
+    "from_size": 4,
+    "mean_extensions_per_choice": 0.003291796016506299,
+    "min_extensions": 0.0019933554817275745,
+    "max_extensions": 0.0060569351907934586
+   },
+   {
+    "from_size": 5,
+    "mean_extensions_per_choice": 0.0,
+    "min_extensions": 0.0,
+    "max_extensions": 0.0
+   }
+  ]
+ }
+]

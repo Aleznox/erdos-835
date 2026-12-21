@@ -1,0 +1,104 @@
+{
+ "seed": 836,
+ "chosen": [
+  2515,
+  2208,
+  1411,
+  1836,
+  2850,
+  1095,
+  3852
+ ],
+ "families": [
+  492,
+  520,
+  454,
+  491,
+  456,
+  445
+ ],
+ "prefixes": [
+  {
+   "neighbours_in_order": [
+    5
+   ],
+   "compatible": 445
+  },
+  {
+   "neighbours_in_order": [
+    5,
+    2
+   ],
+   "compatible": 14591
+  },
+  {
+   "neighbours_in_order": [
+    5,
+    2,
+    4
+   ],
+   "compatible": 29479
+  },
+  {
+   "neighbours_in_order": [
+    5,
+    2,
+    4,
+    3
+   ],
+   "compatible": 3218
+  },
+  {
+   "neighbours_in_order": [
+    5,
+    2,
+    4,
+    3,
+    0
+   ],
+   "compatible": 13
+  },
+  {
+   "neighbours_in_order": [
+    5,
+    2,
+    4,
+    3,
+    0,
+    1
+   ],
+   "compatible": 0
+  }
+ ],
+ "subsets": {
+  "0": {
+   "choices5": 17,
+   "alts": 91
+  },
+  "1": {
+   "choices5": 13,
+   "alts": 97
+  },
+  "2": {
+   "choices5": 10,
+   "alts": 80
+  },
+  "3": {
+   "choices5": 20,
+   "alts": 95
+  },
+  "4": {
+   "choices5": 12,
+   "alts": 106
+  },
+  "5": {
+   "choices5": 26,
+   "alts": 97
+  }
+ },
+ "tasks": 9302,
+ "timeouts": 0,
+ "configs": [],
+ "seventh": [],
+ "seconds_total": 294.7
+}

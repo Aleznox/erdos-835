@@ -1,0 +1,1531 @@
+{
+ "config": 1,
+ "central": 0,
+ "neighbours": [
+  218,
+  472,
+  1082,
+  1332,
+  1624,
+  2239
+ ],
+ "tasks": 60,
+ "wall_seconds": 136.3,
+ "all_originals_present": true,
+ "total_alternative_tables": 10,
+ "tasks_with_alternatives": 10,
+ "nodes_median": 4916341,
+ "nodes_max": 5824914,
+ "results": [
+  {
+   "rechoose": 0,
+   "omit": [
+    1,
+    2
+   ],
+   "fixed": [
+    3,
+    4,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5008556,
+   "seconds": 9.419
+  },
+  {
+   "rechoose": 0,
+   "omit": [
+    1,
+    3
+   ],
+   "fixed": [
+    2,
+    4,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4462114,
+   "seconds": 7.935
+  },
+  {
+   "rechoose": 0,
+   "omit": [
+    1,
+    4
+   ],
+   "fixed": [
+    2,
+    3,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4867811,
+   "seconds": 9.112
+  },
+  {
+   "rechoose": 0,
+   "omit": [
+    1,
+    5
+   ],
+   "fixed": [
+    2,
+    3,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4486609,
+   "seconds": 8.125
+  },
+  {
+   "rechoose": 0,
+   "omit": [
+    2,
+    3
+   ],
+   "fixed": [
+    1,
+    4,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5068971,
+   "seconds": 8.986
+  },
+  {
+   "rechoose": 0,
+   "omit": [
+    2,
+    4
+   ],
+   "fixed": [
+    1,
+    3,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5712768,
+   "seconds": 10.383
+  },
+  {
+   "rechoose": 0,
+   "omit": [
+    2,
+    5
+   ],
+   "fixed": [
+    1,
+    3,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5103263,
+   "seconds": 9.915
+  },
+  {
+   "rechoose": 0,
+   "omit": [
+    3,
+    4
+   ],
+   "fixed": [
+    1,
+    2,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 2,
+   "original_present": true,
+   "alternative_tables": [
+    [
+     7,
+     24,
+     41,
+     44,
+     54,
+     85,
+     106,
+     117,
+     158,
+     164,
+     178,
+     185,
+     194,
+     205,
+     230,
+     248,
+     270,
+     273,
+     282,
+     310,
+     324,
+     340,
+     353,
+     377,
+     381,
+     400,
+     412,
+     439,
+     478,
+     485,
+     490,
+     497,
+     518,
+     532,
+     560,
+     614,
+     634,
+     637,
+     674,
+     678
+    ]
+   ],
+   "nodes": 5116860,
+   "seconds": 9.192
+  },
+  {
+   "rechoose": 0,
+   "omit": [
+    3,
+    5
+   ],
+   "fixed": [
+    1,
+    2,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 2,
+   "original_present": true,
+   "alternative_tables": [
+    [
+     4,
+     20,
+     36,
+     49,
+     61,
+     83,
+     97,
+     102,
+     147,
+     185,
+     189,
+     208,
+     214,
+     216,
+     228,
+     248,
+     270,
+     291,
+     296,
+     303,
+     317,
+     364,
+     366,
+     387,
+     388,
+     417,
+     446,
+     458,
+     460,
+     484,
+     493,
+     494,
+     507,
+     525,
+     533,
+     557,
+     562,
+     570,
+     614,
+     678
+    ]
+   ],
+   "nodes": 4972931,
+   "seconds": 9.217
+  },
+  {
+   "rechoose": 0,
+   "omit": [
+    4,
+    5
+   ],
+   "fixed": [
+    1,
+    2,
+    3
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5024107,
+   "seconds": 10.219
+  },
+  {
+   "rechoose": 1,
+   "omit": [
+    0,
+    2
+   ],
+   "fixed": [
+    3,
+    4,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4932979,
+   "seconds": 9.196
+  },
+  {
+   "rechoose": 1,
+   "omit": [
+    0,
+    3
+   ],
+   "fixed": [
+    2,
+    4,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4529161,
+   "seconds": 8.783
+  },
+  {
+   "rechoose": 1,
+   "omit": [
+    0,
+    4
+   ],
+   "fixed": [
+    2,
+    3,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 2,
+   "original_present": true,
+   "alternative_tables": [
+    [
+     12,
+     22,
+     38,
+     49,
+     59,
+     66,
+     82,
+     98,
+     146,
+     168,
+     176,
+     182,
+     191,
+     199,
+     238,
+     269,
+     272,
+     283,
+     302,
+     314,
+     322,
+     341,
+     349,
+     376,
+     386,
+     408,
+     423,
+     428,
+     457,
+     469,
+     474,
+     480,
+     509,
+     518,
+     600,
+     624,
+     640,
+     659,
+     661,
+     672
+    ]
+   ],
+   "nodes": 4297321,
+   "seconds": 7.882
+  },
+  {
+   "rechoose": 1,
+   "omit": [
+    0,
+    5
+   ],
+   "fixed": [
+    2,
+    3,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4634409,
+   "seconds": 8.42
+  },
+  {
+   "rechoose": 1,
+   "omit": [
+    2,
+    3
+   ],
+   "fixed": [
+    0,
+    4,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5304095,
+   "seconds": 9.502
+  },
+  {
+   "rechoose": 1,
+   "omit": [
+    2,
+    4
+   ],
+   "fixed": [
+    0,
+    3,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4755022,
+   "seconds": 8.703
+  },
+  {
+   "rechoose": 1,
+   "omit": [
+    2,
+    5
+   ],
+   "fixed": [
+    0,
+    3,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4639184,
+   "seconds": 8.801
+  },
+  {
+   "rechoose": 1,
+   "omit": [
+    3,
+    4
+   ],
+   "fixed": [
+    0,
+    2,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 2,
+   "original_present": true,
+   "alternative_tables": [
+    [
+     3,
+     19,
+     29,
+     69,
+     85,
+     97,
+     113,
+     114,
+     145,
+     176,
+     180,
+     199,
+     204,
+     223,
+     247,
+     256,
+     262,
+     289,
+     299,
+     312,
+     348,
+     353,
+     360,
+     369,
+     376,
+     404,
+     408,
+     418,
+     427,
+     455,
+     468,
+     472,
+     483,
+     502,
+     516,
+     595,
+     600,
+     629,
+     660,
+     673
+    ]
+   ],
+   "nodes": 4665101,
+   "seconds": 8.905
+  },
+  {
+   "rechoose": 1,
+   "omit": [
+    3,
+    5
+   ],
+   "fixed": [
+    0,
+    2,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5019889,
+   "seconds": 10.209
+  },
+  {
+   "rechoose": 1,
+   "omit": [
+    4,
+    5
+   ],
+   "fixed": [
+    0,
+    2,
+    3
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4499482,
+   "seconds": 9.073
+  },
+  {
+   "rechoose": 2,
+   "omit": [
+    0,
+    1
+   ],
+   "fixed": [
+    3,
+    4,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4533610,
+   "seconds": 8.198
+  },
+  {
+   "rechoose": 2,
+   "omit": [
+    0,
+    3
+   ],
+   "fixed": [
+    1,
+    4,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4129079,
+   "seconds": 7.307
+  },
+  {
+   "rechoose": 2,
+   "omit": [
+    0,
+    4
+   ],
+   "fixed": [
+    1,
+    3,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4507297,
+   "seconds": 8.29
+  },
+  {
+   "rechoose": 2,
+   "omit": [
+    0,
+    5
+   ],
+   "fixed": [
+    1,
+    3,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4970617,
+   "seconds": 9.582
+  },
+  {
+   "rechoose": 2,
+   "omit": [
+    1,
+    3
+   ],
+   "fixed": [
+    0,
+    4,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4269890,
+   "seconds": 7.413
+  },
+  {
+   "rechoose": 2,
+   "omit": [
+    1,
+    4
+   ],
+   "fixed": [
+    0,
+    3,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4653224,
+   "seconds": 8.915
+  },
+  {
+   "rechoose": 2,
+   "omit": [
+    1,
+    5
+   ],
+   "fixed": [
+    0,
+    3,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5534350,
+   "seconds": 10.099
+  },
+  {
+   "rechoose": 2,
+   "omit": [
+    3,
+    4
+   ],
+   "fixed": [
+    0,
+    1,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4759563,
+   "seconds": 9.106
+  },
+  {
+   "rechoose": 2,
+   "omit": [
+    3,
+    5
+   ],
+   "fixed": [
+    0,
+    1,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5465072,
+   "seconds": 9.7
+  },
+  {
+   "rechoose": 2,
+   "omit": [
+    4,
+    5
+   ],
+   "fixed": [
+    0,
+    1,
+    3
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5824914,
+   "seconds": 11.12
+  },
+  {
+   "rechoose": 3,
+   "omit": [
+    0,
+    1
+   ],
+   "fixed": [
+    2,
+    4,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5028803,
+   "seconds": 9.405
+  },
+  {
+   "rechoose": 3,
+   "omit": [
+    0,
+    2
+   ],
+   "fixed": [
+    1,
+    4,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4667988,
+   "seconds": 8.494
+  },
+  {
+   "rechoose": 3,
+   "omit": [
+    0,
+    4
+   ],
+   "fixed": [
+    1,
+    2,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 2,
+   "original_present": true,
+   "alternative_tables": [
+    [
+     3,
+     27,
+     31,
+     51,
+     83,
+     88,
+     93,
+     100,
+     145,
+     158,
+     174,
+     194,
+     197,
+     215,
+     233,
+     238,
+     271,
+     291,
+     298,
+     305,
+     350,
+     359,
+     380,
+     392,
+     413,
+     420,
+     427,
+     439,
+     461,
+     477,
+     489,
+     499,
+     502,
+     517,
+     536,
+     556,
+     581,
+     601,
+     675,
+     676
+    ]
+   ],
+   "nodes": 5151040,
+   "seconds": 9.194
+  },
+  {
+   "rechoose": 3,
+   "omit": [
+    0,
+    5
+   ],
+   "fixed": [
+    1,
+    2,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4937304,
+   "seconds": 9.181
+  },
+  {
+   "rechoose": 3,
+   "omit": [
+    1,
+    2
+   ],
+   "fixed": [
+    0,
+    4,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4591435,
+   "seconds": 8.331
+  },
+  {
+   "rechoose": 3,
+   "omit": [
+    1,
+    4
+   ],
+   "fixed": [
+    0,
+    2,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4799913,
+   "seconds": 8.703
+  },
+  {
+   "rechoose": 3,
+   "omit": [
+    1,
+    5
+   ],
+   "fixed": [
+    0,
+    2,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4668903,
+   "seconds": 8.391
+  },
+  {
+   "rechoose": 3,
+   "omit": [
+    2,
+    4
+   ],
+   "fixed": [
+    0,
+    1,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4769350,
+   "seconds": 8.782
+  },
+  {
+   "rechoose": 3,
+   "omit": [
+    2,
+    5
+   ],
+   "fixed": [
+    0,
+    1,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4316236,
+   "seconds": 8.693
+  },
+  {
+   "rechoose": 3,
+   "omit": [
+    4,
+    5
+   ],
+   "fixed": [
+    0,
+    1,
+    2
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5017849,
+   "seconds": 9.226
+  },
+  {
+   "rechoose": 4,
+   "omit": [
+    0,
+    1
+   ],
+   "fixed": [
+    2,
+    3,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4916341,
+   "seconds": 9.001
+  },
+  {
+   "rechoose": 4,
+   "omit": [
+    0,
+    2
+   ],
+   "fixed": [
+    1,
+    3,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4773151,
+   "seconds": 9.315
+  },
+  {
+   "rechoose": 4,
+   "omit": [
+    0,
+    3
+   ],
+   "fixed": [
+    1,
+    2,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4671756,
+   "seconds": 9.464
+  },
+  {
+   "rechoose": 4,
+   "omit": [
+    0,
+    5
+   ],
+   "fixed": [
+    1,
+    2,
+    3
+   ],
+   "candidate_rows": 360,
+   "tables_found": 2,
+   "original_present": true,
+   "alternative_tables": [
+    [
+     1,
+     27,
+     42,
+     72,
+     76,
+     85,
+     109,
+     110,
+     158,
+     165,
+     178,
+     185,
+     201,
+     204,
+     232,
+     243,
+     252,
+     270,
+     290,
+     310,
+     325,
+     340,
+     351,
+     372,
+     389,
+     405,
+     428,
+     445,
+     478,
+     490,
+     498,
+     502,
+     532,
+     546,
+     562,
+     588,
+     601,
+     615,
+     653,
+     679
+    ]
+   ],
+   "nodes": 4855364,
+   "seconds": 8.579
+  },
+  {
+   "rechoose": 4,
+   "omit": [
+    1,
+    2
+   ],
+   "fixed": [
+    0,
+    3,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 2,
+   "original_present": true,
+   "alternative_tables": [
+    [
+     2,
+     27,
+     31,
+     61,
+     77,
+     89,
+     94,
+     109,
+     145,
+     160,
+     173,
+     203,
+     211,
+     216,
+     229,
+     243,
+     255,
+     267,
+     292,
+     309,
+     322,
+     357,
+     366,
+     388,
+     402,
+     414,
+     415,
+     450,
+     482,
+     492,
+     499,
+     516,
+     530,
+     547,
+     581,
+     591,
+     599,
+     603,
+     652,
+     679
+    ]
+   ],
+   "nodes": 5362486,
+   "seconds": 10.497
+  },
+  {
+   "rechoose": 4,
+   "omit": [
+    1,
+    3
+   ],
+   "fixed": [
+    0,
+    2,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 2,
+   "original_present": true,
+   "alternative_tables": [
+    [
+     1,
+     22,
+     53,
+     60,
+     65,
+     84,
+     107,
+     115,
+     155,
+     168,
+     177,
+     181,
+     205,
+     214,
+     236,
+     238,
+     267,
+     282,
+     290,
+     314,
+     318,
+     340,
+     372,
+     373,
+     388,
+     409,
+     425,
+     451,
+     473,
+     484,
+     490,
+     499,
+     532,
+     559,
+     564,
+     579,
+     589,
+     616,
+     642,
+     660
+    ]
+   ],
+   "nodes": 5111090,
+   "seconds": 9.397
+  },
+  {
+   "rechoose": 4,
+   "omit": [
+    1,
+    5
+   ],
+   "fixed": [
+    0,
+    2,
+    3
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5496982,
+   "seconds": 10.503
+  },
+  {
+   "rechoose": 4,
+   "omit": [
+    2,
+    3
+   ],
+   "fixed": [
+    0,
+    1,
+    5
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5051371,
+   "seconds": 9.193
+  },
+  {
+   "rechoose": 4,
+   "omit": [
+    2,
+    5
+   ],
+   "fixed": [
+    0,
+    1,
+    3
+   ],
+   "candidate_rows": 360,
+   "tables_found": 2,
+   "original_present": true,
+   "alternative_tables": [
+    [
+     4,
+     28,
+     35,
+     50,
+     59,
+     75,
+     96,
+     112,
+     137,
+     156,
+     168,
+     200,
+     205,
+     214,
+     230,
+     245,
+     252,
+     267,
+     299,
+     303,
+     322,
+     346,
+     362,
+     393,
+     404,
+     405,
+     425,
+     474,
+     487,
+     509,
+     526,
+     537,
+     544,
+     574,
+     575,
+     591,
+     598,
+     621,
+     660,
+     674
+    ]
+   ],
+   "nodes": 5048557,
+   "seconds": 9.479
+  },
+  {
+   "rechoose": 4,
+   "omit": [
+    3,
+    5
+   ],
+   "fixed": [
+    0,
+    1,
+    2
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5171136,
+   "seconds": 9.58
+  },
+  {
+   "rechoose": 5,
+   "omit": [
+    0,
+    1
+   ],
+   "fixed": [
+    2,
+    3,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4728367,
+   "seconds": 8.317
+  },
+  {
+   "rechoose": 5,
+   "omit": [
+    0,
+    2
+   ],
+   "fixed": [
+    1,
+    3,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4959962,
+   "seconds": 9.322
+  },
+  {
+   "rechoose": 5,
+   "omit": [
+    0,
+    3
+   ],
+   "fixed": [
+    1,
+    2,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 2,
+   "original_present": true,
+   "alternative_tables": [
+    [
+     4,
+     24,
+     38,
+     52,
+     57,
+     77,
+     86,
+     118,
+     142,
+     155,
+     167,
+     183,
+     189,
+     224,
+     237,
+     243,
+     251,
+     265,
+     285,
+     291,
+     322,
+     342,
+     350,
+     364,
+     396,
+     412,
+     419,
+     469,
+     494,
+     510,
+     522,
+     528,
+     592,
+     604,
+     629,
+     632,
+     637,
+     657,
+     663,
+     670
+    ]
+   ],
+   "nodes": 4786769,
+   "seconds": 8.797
+  },
+  {
+   "rechoose": 5,
+   "omit": [
+    0,
+    4
+   ],
+   "fixed": [
+    1,
+    2,
+    3
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5012928,
+   "seconds": 9.292
+  },
+  {
+   "rechoose": 5,
+   "omit": [
+    1,
+    2
+   ],
+   "fixed": [
+    0,
+    3,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4670280,
+   "seconds": 8.32
+  },
+  {
+   "rechoose": 5,
+   "omit": [
+    1,
+    3
+   ],
+   "fixed": [
+    0,
+    2,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5101663,
+   "seconds": 9.705
+  },
+  {
+   "rechoose": 5,
+   "omit": [
+    1,
+    4
+   ],
+   "fixed": [
+    0,
+    2,
+    3
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4754108,
+   "seconds": 8.099
+  },
+  {
+   "rechoose": 5,
+   "omit": [
+    2,
+    3
+   ],
+   "fixed": [
+    0,
+    1,
+    4
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4949668,
+   "seconds": 7.503
+  },
+  {
+   "rechoose": 5,
+   "omit": [
+    2,
+    4
+   ],
+   "fixed": [
+    0,
+    1,
+    3
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 4643368,
+   "seconds": 7.173
+  },
+  {
+   "rechoose": 5,
+   "omit": [
+    3,
+    4
+   ],
+   "fixed": [
+    0,
+    1,
+    2
+   ],
+   "candidate_rows": 360,
+   "tables_found": 1,
+   "original_present": true,
+   "alternative_tables": [],
+   "nodes": 5179563,
+   "seconds": 5.896
+  }
+ ]
+}
