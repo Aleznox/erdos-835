@@ -1,4 +1,4 @@
-"""Exact rational extension test for one explicit five-block configuration.
+"""Exact rational extensions for a classified five-block family and probes.
 
 Needs the local four-block artifacts documented in FOUR_BLOCKS.md, NumPy,
 SciPy and the repository's quad.py. A floating LP proposes a basic solution;
@@ -288,6 +288,56 @@ def main():
                                 for result in results),
           "infeasible_exact=", sum(result[3] == "INFEASIBLE_EXACT"
                                     for result in results))
+
+    # Add one deterministic unused B-neighbour to each outside-star five-set.
+    six_columns = list(set_partitions(range(6)))
+    assert len(six_columns) == 203
+    edges = [(a, b) for a in range(1, 17)
+             for b in (0, *range(17, 32)) if (a, b) != (16, 0)]
+    six_results = []
+    for family, pair, blocks5 in five_block_configurations(base):
+        if family != 3:
+            continue
+        if any(all(sum((centre >> point & 1) != (block >> point & 1)
+                       for point in range(32)) // 2 <= 1 for block in blocks5)
+               for centre in possible_centres):
+            continue
+        extra = next(edge for edge in edges if edge not in pair)
+        blocks = blocks5 + [base ^ (1 << 0) ^ (1 << 16)
+                            ^ (1 << extra[0]) ^ (1 << extra[1])]
+        equations = [[F(1)] * len(six_columns)]
+        rhs = [F(1)]
+        for face in combinations(range(6), 4):
+            law = local_law(membership_type([blocks[i] for i in face]))
+            for face_partition, target in law.items():
+                equations.append([
+                    F(restrict_partition(partition, face) == face_partition)
+                    for partition in six_columns])
+                rhs.append(target)
+        assert len(rhs) == 226  # normalization and 15 x 15 local masses
+        A = np.array([[float(x) for x in row] for row in equations])
+        b = np.array([float(x) for x in rhs])
+        result = linprog(np.zeros(len(six_columns)), A_eq=A, b_eq=b,
+                         bounds=(0, None), method="highs")
+        if not result.success:
+            raise RuntimeError("six-block LP reported infeasible; derive and "
+                               "verify a Farkas certificate before concluding")
+        candidate = [F(float(x)).limit_denominator(10**9)
+                     for x in result.x]
+        exact = (all(x >= 0 for x in candidate)
+                 and all(sum(a * x for a, x in zip(row, candidate)) == target
+                         for row, target in zip(equations, rhs)))
+        if not exact:
+            raise RuntimeError("six-block LP point did not rationalize exactly")
+        six_results.append((sum(x > 0 for x in candidate),
+                            max(x.denominator for x in candidate)))
+    assert len(six_results) == 21
+    print("six_block_cases=", len(six_results),
+          "faces_per_case=15 local_masses_per_case=225 variables=203",
+          "feasible_exact=", len(six_results),
+          "support_range=", (min(x[0] for x in six_results),
+                             max(x[0] for x in six_results)),
+          "max_denominator=", max(x[1] for x in six_results))
     return 0
 
 
