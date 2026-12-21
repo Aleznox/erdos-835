@@ -32,6 +32,7 @@ for i, matching in enumerate(S):
         available[i, q] = mask
 
 minimum = np.full((len(S), len(S)), 255, dtype=np.uint8)
+maximum = np.zeros((len(S), len(S)), dtype=np.uint8)
 total = np.zeros((len(S), len(S)), dtype=np.uint16)
 for q in range(len(ORBIT_TRIPLES)):
     common = np.bitwise_and(available[:, q, None], available[None, :, q])
@@ -39,6 +40,7 @@ for q in range(len(ORBIT_TRIPLES)):
         common.view(np.uint8).reshape(len(S), len(S), 4), axis=-1
     ).sum(axis=-1)
     minimum = np.minimum(minimum, counts)
+    maximum = np.maximum(maximum, counts)
     total += counts.astype(np.uint16)
 
 upper = np.triu_indices(len(S), 1)
@@ -55,6 +57,7 @@ disjoint = ((matching_masks[:, 0, None] & matching_masks[None, :, 0]) == 0) & (
 )
 disjoint_pairs = disjoint[upper]
 disjoint_min_counts = min_counts[disjoint_pairs]
+disjoint_max_counts = maximum[upper][disjoint_pairs]
 disjoint_totals = totals[disjoint_pairs]
 assert len(min_counts) == 7_436_296
 assert int(min_counts.min()) == 11
@@ -65,15 +68,17 @@ assert int(totals.min()) == 456
 assert int(np.median(totals)) == 456
 assert int(totals.max()) == 521
 assert set(map(int, np.unique(disjoint_totals))) == {456}
+assert set(map(int, np.unique(disjoint_min_counts))) == {11}
+max_orbit_histogram = {
+    int(v): int(n) for v, n in zip(*np.unique(disjoint_max_counts, return_counts=True))
+}
+assert max_orbit_histogram == {12: 806_184, 13: 3_540_200, 14: 111_024}
 
 print("distinct_starter_pairs=7436296")
 print("minimum_per_orbit_options_histogram={11: 7430472, 12: 5824}")
 print("total_allowed_representatives_min_median_max=456 456 521")
 print(f"edge_disjoint_starter_pairs={len(disjoint_min_counts)}")
 print("edge_disjoint_pair_total_allowed_representatives=456")
-print(
-    "edge_disjoint_minimum_per_orbit_histogram="
-    + str({int(v): int((disjoint_min_counts == v).sum()) for v in np.unique(disjoint_min_counts)})
-)
+print(f"edge_disjoint_pair_max_orbit_options_histogram={max_orbit_histogram}")
 print("orbit_availability_obstructions=0")
 
