@@ -413,3 +413,11 @@ The previous seven-block stage extended one selected seventh leaf from each of t
 **Scope:** this closes only the seven-block local family with fixed adjacent A,B, third block C a neighbour of A, and four distinct leaves neighbours of B. It does not check all seven-block configurations, larger families, or simultaneous compatibility of all 105 pairs. Problem #835 remains open.
 
 La representación dispersa de las 525 ecuaciones de siete bloques se reprodujo además en una segunda corrida completa tras el cambio: el comando terminó con código 0 y devolvió los mismos 1.094/432/662 y 662 leyes exactas; la verificación racional ahora recorre solo las entradas que pertenecen a cada cara. Esto valida que la optimización conserva el resultado. No se afirma una cota de tiempo de reproducción nueva.
+
+## 2026-12-21 · Reducción de órbitas de seis bloques
+
+Se cambió `six_block_configurations` para construir representantes en un grafo bipartito reducido con hasta tres extremos libres por lado, en lugar de recorrer las 8.129.143 ternas completas. Para cada representante se calcula el tamaño de su órbita con inyecciones de etiquetas libres divididas por el grupo de automorfismos del grafo etiquetado, y se exige que las sumas sean `C(254,3)`, `C(254,3)` y `C(255,3)`. La comprobación de componente reprodujo 56, 56 y 177 representantes (289 en total) y pasó los tres asertos de suma de órbitas.
+
+**Reproducción de esta comprobación de componente:** `python -X utf8 -c "import moment_five_block_consistency as m; b=sum(1<<p for p in range(16)); cs=list(m.six_block_configurations(b)); print(len(cs), [sum(1 for x in cs if x[0]==i) for i in (1,2,3)])"`. Resultado final: `289 [56, 56, 177]`, código de salida 0. La importación también ejecuta los chequeos indicados por el módulo.
+
+**Estado:** verificado computacionalmente para el generador y el recuento de órbitas. La reproducción integral de `python -X utf8 moment_five_block_consistency.py` se inició después de este cambio y fue detenida antes de llegar al resumen, así que no se afirma que la suite completa se haya vuelto a ejecutar con la nueva reducción. La corrida integral previa del commit `86a0d4f` sí pasó con la enumeración anterior de seis bloques y con las 662 comprobaciones dispersas exactas de siete bloques. No se cambia el resultado matemático ni se afirma compatibilidad global de los 105 pares.

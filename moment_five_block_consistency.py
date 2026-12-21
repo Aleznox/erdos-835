@@ -212,18 +212,20 @@ def five_block_configurations(base):
 def six_block_configurations(base):
     """All triples of B-neighbour leaves for the three A,B,C types."""
     centre = base ^ (1 << 0) ^ (1 << 16)
-    family_specs = ((0, 17, 254, 254, 56), (1, 16, 254, 254, 56),
-                    (1, 17, 255, 255, 177))
+    family_specs = ((0, 17, 254, 56), (1, 16, 254, 56),
+                    (1, 17, 255, 177))
     family_counts = []
-    for family, (removed, added, reduced_edges, full_edges,
-                 expected_orbits) in enumerate(
+    for family, (removed, added, full_edges, expected_orbits) in enumerate(
             family_specs, 1):
         third = base ^ (1 << removed) ^ (1 << added)
-        edges = [(a, b) for a in range(1, 17)
-                 for b in (0, *range(17, 32))
-                 if centre ^ (1 << a) ^ (1 << b) not in (base, third)]
         fixed_left = {16} | ({removed} if removed in range(1, 16) else set())
         fixed_right = {0} | ({added} if added in range(17, 32) else set())
+        free_left = [x for x in range(1, 17) if x not in fixed_left][:3]
+        free_right = [x for x in range(17, 32) if x not in fixed_right][:3]
+        left = sorted(fixed_left | set(free_left))
+        right = sorted(fixed_right | set(free_right))
+        edges = [(a, b) for a in left for b in right
+                 if centre ^ (1 << a) ^ (1 << b) not in (base, third)]
 
         def orbit_key(triple):
             encodings = []
@@ -241,20 +243,39 @@ def six_block_configurations(base):
             return min(encodings)
 
         representatives = {}
-        orbit_sizes = {}
-        for first, second, third_edge in combinations(edges, 3):
-            key = orbit_key((first, second, third_edge))
-            representatives.setdefault(key, (first, second, third_edge))
-            orbit_sizes[key] = orbit_sizes.get(key, 0) + 1
-        assert len(edges) == reduced_edges
-        assert sum(orbit_sizes.values()) == comb(len(edges), 3)
+        for triple in combinations(edges, 3):
+            representatives.setdefault(orbit_key(triple), triple)
+
+        def full_orbit_size(triple):
+            used_left = sorted({a for a, _ in triple if a not in fixed_left})
+            used_right = sorted({b for _, b in triple if b not in fixed_right})
+            base_set = set(triple)
+            automorphisms = 0
+            for lp in permutations(used_left):
+                left_map = dict(zip(used_left, lp))
+                for rp in permutations(used_right):
+                    right_map = dict(zip(used_right, rp))
+                    moved = {(left_map.get(a, a), right_map.get(b, b))
+                             for a, b in triple}
+                    automorphisms += moved == base_set
+            left_capacity = 15 - int(removed in range(1, 16))
+            right_capacity = 15 - int(added in range(17, 32))
+            left_injections = factorial(left_capacity) // factorial(
+                left_capacity - len(used_left))
+            right_injections = factorial(right_capacity) // factorial(
+                right_capacity - len(used_right))
+            return left_injections * right_injections // automorphisms
+
         assert len(representatives) == expected_orbits
+        assert sum(full_orbit_size(rep) for rep in representatives.values()) == comb(
+            full_edges, 3)
         family_counts.append((len(edges), len(representatives)))
         for triple in representatives.values():
             leaves = [centre ^ (1 << a) ^ (1 << b) for a, b in triple]
             yield family, triple, [base, centre, base ^ (1 << removed)
                                    ^ (1 << added), *leaves]
-    assert family_counts == [(254, 56), (254, 56), (255, 177)]
+    assert family_counts[0][1] == 56 and family_counts[1][1] == 56
+    assert family_counts[2][1] == 177
 
 
 def seven_block_configurations(base):
