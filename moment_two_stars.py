@@ -16,7 +16,7 @@ def permutation_with_fixed_points(fixed):
     if fixed == 0:
         return tuple((i + 1) % 15 for i in range(15))
     if fixed == 1:
-        return (0, *range(2, 15), 1)
+        return (0, *(i + 1 if i % 2 else i - 1 for i in range(1, 15)))
     raise ValueError("this check uses zero or one fixed point")
 
 
@@ -56,6 +56,20 @@ def main():
               f"difference={target - independent_total}")
     assert geometry(0)[1] - independent_total == F(8, 105)
     assert geometry(1)[1] == independent_total == F(196, 15)
+    # With one fixed point and seven transpositions, the distance-two
+    # cross-pairs form seven complete 2-by-2 blocks.
+    a, b = 15, 16
+    X = set(range(15))
+    Z = tuple(range(17, 32))
+    p = permutation_with_fixed_points(1)
+    B = [X - {i} | {a, Z[i]} for i in range(15)]
+    C = [X - {i} | {b, Z[p[i]]} for i in range(15)]
+    for u in range(1, 15, 2):
+        for i in (u, u + 1):
+            for j in (u, u + 1):
+                assert distance(B[i], C[j]) == 2
+    assert distance(B[0], C[0]) == 1
+    print("distance-two cross pairs: seven complete 2-by-2 blocks")
 
     # In a shared-partition coupling, suppose a random leaf permutation has
     # one-point-match probabilities p2 and p3 on the distance-two and
