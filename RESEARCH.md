@@ -313,3 +313,13 @@ Una auditoría del barrido encontró que `moment_two_stars_geometric_matching_lp
 La conjugación por permutaciones de los siete pares lleva una máscara a cualquier otra del mismo peso; el objetivo por órbitas y la familia de matchings por órbita se transportan bajo esa acción. Por ello, para **esta familia concreta** basta un representante por peso. La versión anterior de este apartado que afirmaba que `0x07` y `0x15` daban intervalos distintos queda reemplazada por esta corrección.
 
 **Alcance:** para cada geometría de peso positivo, el separador excluye la familia de matchings fraccionarios dependientes de la órbita de partición especificada por el script. Para `0x00`, el intervalo contiene el objetivo y no acredita factibilidad. No se cubren acoplamientos generales de formas ni se decide la compatibilidad completa de los 105 pares; #835 sigue abierto.
+
+## 21 de diciembre de 2026 · Extensión exacta a cinco bloques, un caso fuera de estrella
+
+Se eligieron cinco 16-subconjuntos de `[32]`, codificados por el script como `0x0000ffff`, `0x0001fffe`, `0x0002fffd`, `0x0005fffa` y `0x0009fff6`. Ninguno de los cinco es centro a distancia de intercambio uno de los otros cuatro. Para cada una de sus cinco caras de cuatro bloques, `moment_five_block_consistency.py` reconstruye la ley exacta de 15 particiones mediante los momentos monocromos ya verificados y las reglas locales de `moment_partition_feasibility.py`.
+
+**Verificado computacionalmente con aritmética exacta:** el LP sobre las 52 particiones de las cinco etiquetas encontró una distribución racional con soporte 9 y denominador máximo 5915. El script comprueba con `Fraction` la normalización, no negatividad y las 75 igualdades de masa (15 para cada cara); por tanto, las cinco leyes locales concretas de este ejemplo sí se extienden a una ley conjunta de cinco bloques. HiGHS se usa solo para proponer un punto básico; la conclusión del ejemplo descansa en la verificación racional posterior.
+
+**Reproducción:** con `quad16.pkl`, `reduce4.dll` y `seed16.txt` preparados según `FOUR_BLOCKS.md`, y Python con NumPy y SciPy, ejecutar `python -X utf8 moment_five_block_consistency.py`. La salida incluye `exact_rational_extension=YES`, `support=9` y `max_denominator=5915`.
+
+**Alcance:** es un certificado positivo para una configuración de cinco bloques y para la elección determinista de leyes locales que hace el script. No prueba coherencia para otras configuraciones, no produce una coloración de los 105 pares y no resuelve #835. La búsqueda de incompatibilidad global continúa abierta.
