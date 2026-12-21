@@ -140,6 +140,14 @@ def main():
 
     required_same_group = triple_mono_probability((left[1], left[2], right[1]))
     required_separate_groups = triple_mono_probability((left[1], left[2], right[3]))
+    same_group_vector = [
+        triple_mono_probability((left[1], left[2], right[index]))
+        for index in range(15)
+    ]
+    separate_groups_vector = [
+        triple_mono_probability((left[1], left[3], right[index]))
+        for index in range(15)
+    ]
     aligned, aligned_components = coupling_triple_probability(aligned=True)
     separate, separate_components = coupling_triple_probability(aligned=False)
     assert required_same_group == F(1, 210)
@@ -147,6 +155,8 @@ def main():
     assert required_same_group != required_separate_groups
     assert aligned != required_same_group
     assert separate != required_separate_groups
+    assert sum(same_group_vector, F(0)) == F(79, 1365)
+    assert sum(separate_groups_vector, F(0)) == F(346, 5915)
 
     print("pair-coupling aligned triple prediction", aligned)
     print("aligned A1/A2/B components", *aligned_components)
@@ -154,6 +164,10 @@ def main():
     print("separate A1/A2/B components", *separate_components)
     print("required all-equal, all pair distances 2", required_same_group)
     print("required all-equal, pair distances 2,3,3", required_separate_groups)
+    print("same-group left pair: triple targets over right leaves", same_group_vector)
+    print("sum for same-group left pair", sum(same_group_vector, F(0)))
+    print("different-group left pair: triple targets over right leaves", separate_groups_vector)
+    print("sum for different-group left pair", sum(separate_groups_vector, F(0)))
     print("The exchangeable pair coupling does not extend to the three-block tables.")
 
 
