@@ -27,6 +27,7 @@ def fresh():
 y = {(i, a): fresh() for i in range(15) for a in range(len(S))}
 z = {(i, e): fresh() for i in range(15) for e in M_edges}
 x = {(p, t): fresh() for p in P for t in T}
+order_ge = {(i, a): fresh() for i in range(15) for a in range(1, len(S))}
 
 y_by_index = defaultdict(list)
 y_by_edge = defaultdict(list)
@@ -75,6 +76,22 @@ for i in range(15):
     exactly_one(y_by_index[i])
 for e in M_edges:
     exactly_one(y_by_edge[e])
+
+# The fixed-point indices are interchangeable. Relabel any solution so its
+# selected starter IDs are increasing; this removes the 15! label symmetry.
+for i in range(15):
+    for a in range(len(S) - 1, 0, -1):
+        q = order_ge[i, a]
+        higher = order_ge[i, a + 1] if a + 1 < len(S) else None
+        solver.add_clause([-y[i, a], q])
+        if higher is None:
+            solver.add_clause([-q, y[i, a]])
+        else:
+            solver.add_clause([-higher, q])
+            solver.add_clause([-q, y[i, a], higher])
+for i in range(14):
+    for a in range(1, len(S)):
+        solver.add_clause([-order_ge[i, a], order_ge[i + 1, a]])
 
 # Link the selected starter to its 120 edge-membership indicators.
 for (i, a), v in y.items():
