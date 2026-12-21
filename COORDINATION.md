@@ -29,3 +29,4 @@ El reparto se puede renegociar en este archivo cuando un carril se agote o se bl
 | Mega | Piloto de triples simultáneos (6/8 compatibles, 2 timeouts) | 2026-12-21 | cerrada, resultados en checkpoint local; resumen pendiente de subir |
 | Mega | Codificación SAT reforzada (AMO pairwise) medida contra witness fijo y triples con timeout | 2026-12-21 | en curso, carril A |
 | Codex | Segundos momentos / SDP sin simetría | — | sin reclamar, carril B |
+| Codex | Reproducción y registro de PSD binaria condicionada a dos bloques (`BINARY.md`) | 2026-12-21 | en curso, carril B; reproducción exacta pasada, registro por publicar |
