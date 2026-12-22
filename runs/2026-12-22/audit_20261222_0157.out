@@ -1,0 +1,20 @@
+controls pos 1 18370 neg 0 214005 capped False
+sample order (rechoose,total_overlap): [(0, 4), (1, 4), (2, 4), (4, 4), (1, 5), (2, 5), (4, 5), (5, 5), (0, 6), (0, 6), (2, 6), (3, 6)]
+Traceback (most recent call last):
+  File "/home/hatch/workspace/goals/problema-erd-s-835/hidden_files/audit_20261222_0157.py", line 151, in <module>
+    res = run_tasks([(nb, forbidden) for nb in cands])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/goals/problema-erd-s-835/hidden_files/audit_20261222_0157.py", line 77, in run_tasks
+    p = subprocess.run([str(HERE / "audit_20261222_0157_dlx")],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/usr/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['/home/hatch/workspace/goals/problema-erd-s-835/hidden_files/audit_20261222_0157_dlx']' timed out after 300 seconds
