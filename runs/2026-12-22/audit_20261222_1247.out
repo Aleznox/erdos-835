@@ -1,0 +1,23 @@
+sample2 rechoose_idx 2 neighbour 3592 overlap {0: 1, 1: 0, 3: 1, 4: 2, 5: 0} kept [3592, 926, 678] omitted [2283, 2877, 3176]
+candidates_total 379 first32 [2283, 2877, 3176, 7, 9, 11, 15, 36, 40, 41, 42, 88, 104, 105, 135, 137, 138, 145, 149, 150, 159, 161, 178, 179, 207, 210, 213, 214, 217, 223, 233, 239]
+control sample0 cand7: 1 table, nodes 4351301
+sample3 rechoose_idx 4 neighbour 3176 overlap {0: 1, 1: 0, 2: 1, 3: 2, 5: 0} kept [3176, 926, 678] omitted [2283, 3592, 2877]
+sample3-pending branch 2988: 1 tables capped=False nodes=5201528
+sample3-pending via 2988 2nd slot (202) with_table [] proved_empty_n 202 capped [] nodes 169035746 wall 77.93
+saved after pending branch 2988 elapsed 84.6
+sample3 indices320-351 [3047, 3052, 3055, 3056, 3062, 3066, 3070, 3073, 3350, 3351, 3352, 3353, 3355, 3362, 3367, 3368, 3378, 3381, 3384, 3391, 3400, 3403, 3404, 3449, 3450, 3452, 3466, 3470, 3500, 3501, 3513, 3516]
+sample3 indices320-351 cap5M with_table [3073, 3400, 3450] proved_empty_n 16 capped [3056, 3066, 3352, 3355, 3367, 3368, 3381, 3384, 3452, 3500, 3501, 3513, 3516] nodes 152115740 wall 69.38
+sample3 branch 3073: 1 tables capped=False nodes=5207926
+sample3 via 3073 2nd slot (196) with_table [] proved_empty_n 196 capped [] nodes 161771299 wall 74.91
+saved after branch 3073 pending [3400, 3450] elapsed 232.2
+sample3 branch 3400: 1 tables capped=False nodes=4621851
+sample3 via 3400 2nd slot (197) with_table [2706] proved_empty_n 196 capped [] nodes 162439220 wall 75.5
+sample3 via 3400+2706: 1 tables capped=False nodes=841432
+sample3 via 3400+2706 3rd slot (89) with_table [] proved_empty_n 89 capped [] nodes 11240590 wall 5.2
+saved after branch 3400 pending [3450] elapsed 316.3
+sample3 branch 3450: 1 tables capped=False nodes=5403445
+sample3 via 3450 2nd slot (205) with_table [1763] proved_empty_n 204 capped [] nodes 165023679 wall 77.82
+sample3 via 3450+1763: 1 tables capped=False nodes=748234
+sample3 via 3450+1763 3rd slot (102) with_table [] proved_empty_n 102 capped [] nodes 12803351 wall 6.17
+saved after branch 3450 pending [] elapsed 404.2
+configs 0 pending [] runtime 404.24 DONE

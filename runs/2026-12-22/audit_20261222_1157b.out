@@ -1,0 +1,18 @@
+sample2 rechoose_idx 2 neighbour 3592 overlap {0: 1, 1: 0, 3: 1, 4: 2, 5: 0} kept [3592, 926, 678] omitted [2283, 2877, 3176]
+candidates_total 379 first32 [2283, 2877, 3176, 7, 9, 11, 15, 36, 40, 41, 42, 88, 104, 105, 135, 137, 138, 145, 149, 150, 159, 161, 178, 179, 207, 210, 213, 214, 217, 223, 233, 239]
+control sample0 cand7: 1 table, nodes 4351301
+resume pending [2019, 2026, 2028] already_completed [1823]
+sample3 branch 2019: 1 tables capped=False nodes=5027568
+sample3 via 2019 2nd slot (204) with_table [1700] proved_empty_n 203 capped [] nodes 165252818 wall 76.59
+sample3 via 2019+1700: 1 tables capped=False nodes=863817
+sample3 via 2019+1700 3rd slot (90) with_table [] proved_empty_n 90 capped [] nodes 11205075 wall 5.25
+saved after branch 2019 pending [2026, 2028] elapsed 88.7
+sample3 branch 2026: 1 tables capped=False nodes=4980597
+sample3 via 2026 2nd slot (208) with_table [] proved_empty_n 208 capped [] nodes 168880102 wall 78.32
+saved after branch 2026 pending [2028] elapsed 170.2
+sample3 branch 2028: 1 tables capped=False nodes=5052915
+sample3 via 2028 2nd slot (192) with_table [128] proved_empty_n 191 capped [] nodes 152985808 wall 70.04
+sample3 via 2028+128: 1 tables capped=False nodes=778900
+sample3 via 2028+128 3rd slot (85) with_table [] proved_empty_n 85 capped [] nodes 10689805 wall 4.97
+saved after branch 2028 pending [] elapsed 248.9
+configs 0 pending [] runtime 401.57 DONE
