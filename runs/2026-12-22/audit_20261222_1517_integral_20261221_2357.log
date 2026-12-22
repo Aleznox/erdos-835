@@ -1,0 +1,38 @@
+start 2026-12-21T22:58:20Z
+107193 778071 85526451216
+16 triples 200 positive 184 stars 1741704
+moments F2=1/15 F3=1/210 F4=1/2730
+exact 16-block partition mixture:
+(16,) 1/37499
+(1, 2, 2, 2, 2, 2, 2, 3) 960/5357
+(1, 1, 1, 1, 2, 2, 2, 2, 4) 9934/16071
+(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2) 22796/112497
+Assign distinct colors to the leaf parts and an unused color to the center; at least two colors remain unused.
+All pair/triple/quadruple moments extend to the 17-block star.
+leaf_pairs=96647 stabilizer_orbits= 73 centres_checked_per_orbit=257 contained_in_17_star= 52 outside_star= 21
+faces_per_case=5 local_masses_per_case=75 variables=52
+case family pair status support_or_certificate_terms max_denominator: 36 3 ((1, 0), (2, 17)) FEASIBLE_EXACT 5 15
+case family pair status support_or_certificate_terms max_denominator: 37 3 ((1, 0), (2, 18)) FEASIBLE_EXACT 5 35
+case family pair status support_or_certificate_terms max_denominator: 43 3 ((1, 17), (2, 18)) FEASIBLE_EXACT 7 210
+case family pair status support_or_certificate_terms max_denominator: 48 3 ((1, 18), (2, 17)) FEASIBLE_EXACT 9 210
+case family pair status support_or_certificate_terms max_denominator: 49 3 ((1, 18), (2, 18)) FEASIBLE_EXACT 6 105
+case family pair status support_or_certificate_terms max_denominator: 50 3 ((1, 18), (2, 19)) FEASIBLE_EXACT 9 2730
+case family pair status support_or_certificate_terms max_denominator: 51 3 ((1, 18), (16, 17)) FEASIBLE_EXACT 5 15
+case family pair status support_or_certificate_terms max_denominator: 52 3 ((1, 18), (16, 18)) FEASIBLE_EXACT 5 15
+case family pair status support_or_certificate_terms max_denominator: 53 3 ((1, 18), (16, 19)) FEASIBLE_EXACT 7 195
+case family pair status support_or_certificate_terms max_denominator: 54 3 ((2, 0), (2, 17)) FEASIBLE_EXACT 5 15
+case family pair status support_or_certificate_terms max_denominator: 55 3 ((2, 0), (2, 18)) FEASIBLE_EXACT 5 35
+case family pair status support_or_certificate_terms max_denominator: 57 3 ((2, 0), (3, 17)) FEASIBLE_EXACT 7 195
+case family pair status support_or_certificate_terms max_denominator: 58 3 ((2, 0), (3, 18)) FEASIBLE_EXACT 7 455
+case family pair status support_or_certificate_terms max_denominator: 61 3 ((2, 17), (2, 18)) FEASIBLE_EXACT 6 105
+case family pair status support_or_certificate_terms max_denominator: 63 3 ((2, 17), (3, 18)) FEASIBLE_EXACT 9 2730
+case family pair status support_or_certificate_terms max_denominator: 66 3 ((2, 18), (2, 19)) FEASIBLE_EXACT 6 35
+case family pair status support_or_certificate_terms max_denominator: 67 3 ((2, 18), (3, 18)) FEASIBLE_EXACT 6 35
+case family pair status support_or_certificate_terms max_denominator: 68 3 ((2, 18), (3, 19)) FEASIBLE_EXACT 9 5915
+case family pair status support_or_certificate_terms max_denominator: 69 3 ((2, 18), (16, 17)) FEASIBLE_EXACT 5 35
+case family pair status support_or_certificate_terms max_denominator: 70 3 ((2, 18), (16, 18)) FEASIBLE_EXACT 5 35
+case family pair status support_or_certificate_terms max_denominator: 71 3 ((2, 18), (16, 19)) FEASIBLE_EXACT 7 455
+feasible_exact= 21 infeasible_exact= 0
+leaf_triples=8129143 six_block_orbits= 289 contained_in_17_star= 144 outside_star= 145
+faces_per_case=15 local_masses_per_case=225 variables=203 feasible_exact= 145 infeasible_exact= 0 support_range= (4, 20) max_denominator= 212940
+exit=124 end 2026-12-21T23:13:20Z

@@ -1,0 +1,19 @@
+sample2 rechoose_idx 2 neighbour 3592 overlap {0: 1, 1: 0, 3: 1, 4: 2, 5: 0} kept [3592, 926, 678] omitted [2283, 2877, 3176]
+candidates_total 379 first32 [2283, 2877, 3176, 7, 9, 11, 15, 36, 40, 41, 42, 88, 104, 105, 135, 137, 138, 145, 149, 150, 159, 161, 178, 179, 207, 210, 213, 214, 217, 223, 233, 239]
+control sample0 cand7: 1 table, nodes 4351301
+sample12 rechoose_idx 4 neighbour 3176 overlap {0: 2, 1: 2, 2: 2, 3: 0, 5: 0} kept [3176, 2877, 678] omitted [2283, 926, 3592]
+candidates_total 361 first128 [926, 2283, 3592, 0, 1, 2, 4, 9, 15, 43, 89, 94, 95, 107, 108, 113, 114, 119, 127, 128, 137, 141, 145, 150, 151, 158, 159, 166, 179, 188, 189, 193, 194, 195, 198, 239, 252, 275, 276, 278, 280, 306, 311, 312, 315, 322, 325, 345, 347, 354, 356, 358, 383, 385, 412, 416, 419, 427, 428, 429, 437, 442, 443, 445, 446, 452, 454, 460, 462, 465, 468, 745, 759, 764, 775, 777, 788, 792, 794, 795, 797, 800, 837, 838, 840, 844, 876, 891, 892, 896, 905, 906, 921, 922, 925, 964, 970, 975, 995, 1002, 1274, 1280, 1289, 1290, 1292, 1294, 1340, 1341, 1345, 1346, 1353, 1357, 1368, 1402, 1409, 1417, 1430, 1441, 1444, 1449, 1453, 1462, 1470, 1471, 1483, 1487, 1488, 1498]
+sample12 indices 128-159 with_table [1555, 1651] proved_empty_n 30 capped [] nodes 157064715 wall 71.01
+saved after chunk 128 elapsed 74.1
+sample12 branch 1555: 1 tables capped=False nodes=5432509
+sample12 via 1555 2nd slot (179) with_table [795] proved_empty_n 178 capped [] nodes 145809456 wall 66.66
+sample12 via 1555+795: 1 tables capped=False nodes=748915
+sample12 via 1555+795 3rd slot (74) with_table [] proved_empty_n 74 capped [] nodes 9277617 wall 4.3
+saved after branch 1555 pending [1651] elapsed 149.0
+sample12 branch 1651: 2 tables capped=False nodes=5435516
+sample12 via 1651 2nd slot (190) with_table [] proved_empty_n 190 capped [] nodes 157286137 wall 72.16
+sample12 via 1651 2nd slot (190) with_table [2329] proved_empty_n 189 capped [] nodes 158649647 wall 75.43
+sample12 via 1651+2329: 1 tables capped=False nodes=753147
+sample12 via 1651+2329 3rd slot (105) with_table [] proved_empty_n 105 capped [] nodes 13094289 wall 6.52
+saved after branch 1651 pending [] elapsed 307.0
+configs 0 pending [] chunks [[128, 159]] runtime 307.01 DONE

@@ -1,0 +1,348 @@
+{
+ "cap": 6000000,
+ "modes": [
+  {
+   "mode": 0,
+   "wall_s": 16.42,
+   "results": [
+    {
+     "case": "sample4",
+     "neighbour": 1643,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4982487,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1645,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4442658,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1651,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4748895,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1655,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4873718,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1672,
+     "truth": "table",
+     "found": 1,
+     "nodes": 94066,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1757,
+     "truth": "table",
+     "found": 1,
+     "nodes": 2672460,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 2877,
+     "truth": "table",
+     "found": 1,
+     "nodes": 2351491,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 3176,
+     "truth": "table",
+     "found": 1,
+     "nodes": 724916,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    },
+    {
+     "case": "sample0",
+     "neighbour": 7,
+     "truth": "table",
+     "found": 1,
+     "nodes": 374382,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    }
+   ]
+  },
+  {
+   "mode": 1,
+   "wall_s": 19.69,
+   "results": [
+    {
+     "case": "sample4",
+     "neighbour": 1643,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4982487,
+     "capped": false,
+     "distinct": 4982487,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 1
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1645,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4442658,
+     "capped": false,
+     "distinct": 4442658,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 1
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1651,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4748895,
+     "capped": false,
+     "distinct": 4748895,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 1
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1655,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4873718,
+     "capped": false,
+     "distinct": 4873718,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 1
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1672,
+     "truth": "table",
+     "found": 1,
+     "nodes": 94066,
+     "capped": false,
+     "distinct": 94066,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1757,
+     "truth": "table",
+     "found": 1,
+     "nodes": 2672460,
+     "capped": false,
+     "distinct": 2672460,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 2877,
+     "truth": "table",
+     "found": 1,
+     "nodes": 2351491,
+     "capped": false,
+     "distinct": 2351491,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 3176,
+     "truth": "table",
+     "found": 1,
+     "nodes": 724916,
+     "capped": false,
+     "distinct": 724916,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    },
+    {
+     "case": "sample0",
+     "neighbour": 7,
+     "truth": "table",
+     "found": 1,
+     "nodes": 374382,
+     "capped": false,
+     "distinct": 374382,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    }
+   ]
+  },
+  {
+   "mode": 2,
+   "wall_s": 20.98,
+   "results": [
+    {
+     "case": "sample4",
+     "neighbour": 1643,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4982487,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 1
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1645,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4442658,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 1
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1651,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4748895,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 1
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1655,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4873718,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 1
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1672,
+     "truth": "table",
+     "found": 1,
+     "nodes": 94066,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1757,
+     "truth": "table",
+     "found": 1,
+     "nodes": 2672460,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 2877,
+     "truth": "table",
+     "found": 1,
+     "nodes": 2351491,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 3176,
+     "truth": "table",
+     "found": 1,
+     "nodes": 724916,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    },
+    {
+     "case": "sample0",
+     "neighbour": 7,
+     "truth": "table",
+     "found": 1,
+     "nodes": 374382,
+     "capped": false,
+     "distinct": 0,
+     "dup": 0,
+     "pruned": 0,
+     "table_full": 0
+    }
+   ]
+  }
+ ],
+ "runtime_s": 57.45
+}

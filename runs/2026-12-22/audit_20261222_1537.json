@@ -1,0 +1,480 @@
+{
+ "results": [
+  {
+   "case": "sample0",
+   "kept": [
+    2283,
+    3176,
+    678
+   ],
+   "candidates": 375,
+   "x_vars": 135000,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "wall_s": 46.85,
+   "y_top": [
+    [
+     306,
+     1.0
+    ],
+    [
+     2168,
+     1.0
+    ],
+    [
+     755,
+     1.0
+    ],
+    [
+     3636,
+     -0.0
+    ],
+    [
+     3637,
+     -0.0
+    ],
+    [
+     3639,
+     -0.0
+    ],
+    [
+     3652,
+     -0.0
+    ],
+    [
+     3654,
+     -0.0
+    ]
+   ],
+   "perc4_max_violation": 0.362173,
+   "perc4_argmax": {
+    "V": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "candidate": 755,
+    "lhs": 1.362173,
+    "y": 1.0,
+    "bound": 1
+   },
+   "perc4_n_violated_gt_1e-6": 46,
+   "perc4_n_violated_gt_0.01": 43,
+   "perc5_max_violation": 0.526807,
+   "perc5_argmax": {
+    "V": [
+     0,
+     3,
+     4,
+     8,
+     16
+    ],
+    "candidate": 755,
+    "lhs": 2.526807,
+    "y": 1.0,
+    "bound": 2
+   },
+   "perc5_n_violated_gt_1e-6": 4,
+   "perc5_n_violated_gt_0.01": 4,
+   "perc6_max_violation": 0.0,
+   "perc6_argmax": {
+    "V": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "candidate": 0,
+    "lhs": 0.0,
+    "y": -0.0,
+    "bound": 4
+   },
+   "perc6_n_violated_gt_1e-6": 0,
+   "perc6_n_violated_gt_0.01": 0
+  },
+  {
+   "case": "sample1",
+   "kept": [
+    926,
+    2283,
+    3176
+   ],
+   "candidates": 390,
+   "x_vars": 140400,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "wall_s": 50.14,
+   "y_top": [
+    [
+     2761,
+     0.962
+    ],
+    [
+     2820,
+     0.962
+    ],
+    [
+     2089,
+     0.962
+    ],
+    [
+     3075,
+     0.038
+    ],
+    [
+     1942,
+     0.038
+    ],
+    [
+     2650,
+     0.038
+    ],
+    [
+     3770,
+     -0.0
+    ],
+    [
+     3774,
+     -0.0
+    ]
+   ],
+   "perc4_max_violation": 0.351501,
+   "perc4_argmax": {
+    "V": [
+     1,
+     5,
+     9,
+     11
+    ],
+    "candidate": 2820,
+    "lhs": 1.313516,
+    "y": 0.962014,
+    "bound": 1
+   },
+   "perc4_n_violated_gt_1e-6": 75,
+   "perc4_n_violated_gt_0.01": 37,
+   "perc5_max_violation": 0.057087,
+   "perc5_argmax": {
+    "V": [
+     5,
+     6,
+     8,
+     11,
+     14
+    ],
+    "candidate": 2761,
+    "lhs": 1.981116,
+    "y": 0.962014,
+    "bound": 2
+   },
+   "perc5_n_violated_gt_1e-6": 11,
+   "perc5_n_violated_gt_0.01": 4,
+   "perc6_max_violation": 0.0,
+   "perc6_argmax": {
+    "V": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "candidate": 7,
+    "lhs": 0.0,
+    "y": -0.0,
+    "bound": 4
+   },
+   "perc6_n_violated_gt_1e-6": 0,
+   "perc6_n_violated_gt_0.01": 0
+  },
+  {
+   "case": "sample2",
+   "kept": [
+    3592,
+    926,
+    678
+   ],
+   "candidates": 379,
+   "x_vars": 136440,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "wall_s": 47.66,
+   "y_top": [
+    [
+     3679,
+     1.0
+    ],
+    [
+     161,
+     1.0
+    ],
+    [
+     3171,
+     1.0
+    ],
+    [
+     3614,
+     -0.0
+    ],
+    [
+     3617,
+     -0.0
+    ],
+    [
+     3626,
+     -0.0
+    ],
+    [
+     3627,
+     -0.0
+    ],
+    [
+     3635,
+     -0.0
+    ]
+   ],
+   "perc4_max_violation": 0.443455,
+   "perc4_argmax": {
+    "V": [
+     6,
+     9,
+     11,
+     12
+    ],
+    "candidate": 161,
+    "lhs": 1.443455,
+    "y": 1.0,
+    "bound": 1
+   },
+   "perc4_n_violated_gt_1e-6": 34,
+   "perc4_n_violated_gt_0.01": 28,
+   "perc5_max_violation": 0.053894,
+   "perc5_argmax": {
+    "V": [
+     5,
+     11,
+     13,
+     14,
+     15
+    ],
+    "candidate": 3679,
+    "lhs": 2.053894,
+    "y": 1.0,
+    "bound": 2
+   },
+   "perc5_n_violated_gt_1e-6": 2,
+   "perc5_n_violated_gt_0.01": 2,
+   "perc6_max_violation": 0.0,
+   "perc6_argmax": {
+    "V": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "candidate": 7,
+    "lhs": 0.0,
+    "y": -0.0,
+    "bound": 4
+   },
+   "perc6_n_violated_gt_1e-6": 0,
+   "perc6_n_violated_gt_0.01": 0
+  },
+  {
+   "case": "sample3",
+   "kept": [
+    3176,
+    926,
+    678
+   ],
+   "candidates": 390,
+   "x_vars": 140400,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "wall_s": 28.52,
+   "y_top": [
+    [
+     345,
+     1.0
+    ],
+    [
+     2061,
+     1.0
+    ],
+    [
+     1459,
+     1.0
+    ],
+    [
+     3689,
+     -0.0
+    ],
+    [
+     3721,
+     -0.0
+    ],
+    [
+     3724,
+     -0.0
+    ],
+    [
+     3731,
+     -0.0
+    ],
+    [
+     3763,
+     -0.0
+    ]
+   ],
+   "perc4_max_violation": 0.280069,
+   "perc4_argmax": {
+    "V": [
+     2,
+     3,
+     8,
+     16
+    ],
+    "candidate": 345,
+    "lhs": 1.280069,
+    "y": 1.0,
+    "bound": 1
+   },
+   "perc4_n_violated_gt_1e-6": 34,
+   "perc4_n_violated_gt_0.01": 33,
+   "perc5_max_violation": 0.231454,
+   "perc5_argmax": {
+    "V": [
+     4,
+     6,
+     7,
+     12,
+     13
+    ],
+    "candidate": 1459,
+    "lhs": 2.231454,
+    "y": 1.0,
+    "bound": 2
+   },
+   "perc5_n_violated_gt_1e-6": 1,
+   "perc5_n_violated_gt_0.01": 1,
+   "perc6_max_violation": 0.0,
+   "perc6_argmax": {
+    "V": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "candidate": 4,
+    "lhs": 0.0,
+    "y": -0.0,
+    "bound": 4
+   },
+   "perc6_n_violated_gt_1e-6": 0,
+   "perc6_n_violated_gt_0.01": 0
+  },
+  {
+   "case": "positive_cfg3",
+   "kept": [
+    2283,
+    926,
+    3592
+   ],
+   "candidates": 372,
+   "x_vars": 133920,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "wall_s": 26.83,
+   "y_top": [
+    [
+     3039,
+     1.0
+    ],
+    [
+     2037,
+     1.0
+    ],
+    [
+     301,
+     1.0
+    ],
+    [
+     3650,
+     -0.0
+    ],
+    [
+     3661,
+     -0.0
+    ],
+    [
+     3675,
+     -0.0
+    ],
+    [
+     3676,
+     -0.0
+    ],
+    [
+     3677,
+     -0.0
+    ]
+   ],
+   "perc4_max_violation": 0.443864,
+   "perc4_argmax": {
+    "V": [
+     2,
+     3,
+     12,
+     15
+    ],
+    "candidate": 301,
+    "lhs": 1.443864,
+    "y": 1.0,
+    "bound": 1
+   },
+   "perc4_n_violated_gt_1e-6": 41,
+   "perc4_n_violated_gt_0.01": 38,
+   "perc5_max_violation": 0.113352,
+   "perc5_argmax": {
+    "V": [
+     1,
+     2,
+     3,
+     15,
+     16
+    ],
+    "candidate": 2037,
+    "lhs": 2.113352,
+    "y": 1.0,
+    "bound": 2
+   },
+   "perc5_n_violated_gt_1e-6": 5,
+   "perc5_n_violated_gt_0.01": 5,
+   "perc6_max_violation": 0.0,
+   "perc6_argmax": {
+    "V": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "candidate": 7,
+    "lhs": 0.0,
+    "y": -0.0,
+    "bound": 4
+   },
+   "perc6_n_violated_gt_1e-6": 0,
+   "perc6_n_violated_gt_0.01": 0
+  }
+ ],
+ "runtime_s": 90.36
+}

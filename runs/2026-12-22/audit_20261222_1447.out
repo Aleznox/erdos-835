@@ -1,0 +1,20 @@
+sample2 rechoose_idx 2 neighbour 3592 overlap {0: 1, 1: 0, 3: 1, 4: 2, 5: 0} kept [3592, 926, 678] omitted [2283, 2877, 3176]
+candidates_total 379 first32 [2283, 2877, 3176, 7, 9, 11, 15, 36, 40, 41, 42, 88, 104, 105, 135, 137, 138, 145, 149, 150, 159, 161, 178, 179, 207, 210, 213, 214, 217, 223, 233, 239]
+control sample0 cand7: 1 table, nodes 4351301
+sample4 rechoose_idx 1 neighbour 926 overlap {0: 1, 2: 1, 3: 0, 4: 0, 5: 3} kept [926, 2877, 3176] omitted [2283, 3592, 678]
+candidates_total 388 first96 [678, 2283, 3592, 4, 9, 15, 35, 43, 44, 59, 60, 61, 63, 64, 89, 103, 113, 114, 119, 120, 127, 128, 136, 137, 141, 144, 145, 150, 151, 156, 159, 162, 165, 166, 168, 170, 171, 179, 235, 239, 240, 252, 268, 275, 276, 307, 310, 312, 321, 322, 325, 345, 347, 350, 351, 354, 356, 394, 398, 400, 416, 419, 428, 429, 445, 446, 452, 460, 465, 474, 477, 484, 486, 493, 497, 518, 519, 522, 523, 524, 525, 566, 567, 572, 575, 580, 587, 620, 627, 628, 630, 634, 636, 637, 672, 683]
+sample4 indices 192-223 with_table [1929, 2019] proved_empty_n 23 capped [1838, 1840, 1894, 1930, 1967, 2006, 2007] nodes 148953585 wall 68.59
+saved after chunk 192 elapsed 71.7
+sample4 branch 1929: 1 tables capped=False nodes=4453481
+sample4 via 1929 2nd slot (185) with_table [347] proved_empty_n 184 capped [] nodes 146002376 wall 67.88
+sample4 via 1929+347: 1 tables capped=False nodes=824745
+sample4 via 1929+347 3rd slot (91) with_table [] proved_empty_n 91 capped [] nodes 11399283 wall 5.59
+saved after branch 1929 pending [2019] elapsed 148.6
+sample4 branch 2019: 1 tables capped=False nodes=4900269
+sample4 via 2019 2nd slot (201) with_table [4, 445] proved_empty_n 199 capped [] nodes 157291677 wall 73.65
+sample4 via 2019+4: 1 tables capped=False nodes=860604
+sample4 via 2019+4 3rd slot (99) with_table [] proved_empty_n 99 capped [] nodes 12526455 wall 6.03
+sample4 via 2019+445: 1 tables capped=False nodes=811866
+sample4 via 2019+445 3rd slot (96) with_table [] proved_empty_n 96 capped [] nodes 12174442 wall 6.06
+saved after branch 2019 pending [] elapsed 238.6
+configs 0 pending [] chunks [[192, 223]] runtime 238.59 DONE

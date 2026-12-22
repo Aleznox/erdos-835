@@ -1,0 +1,960 @@
+{
+ "control_nodes_maxsol1": 374382,
+ "alternatives": {
+  "26": {
+   "kept": [
+    3176,
+    2877,
+    678
+   ],
+   "omitted": [
+    2283,
+    926,
+    3592
+   ],
+   "pool": 361,
+   "probe_indices": [
+    0,
+    24,
+    48,
+    72,
+    96,
+    120,
+    144,
+    168,
+    192,
+    216,
+    240,
+    264,
+    288,
+    312,
+    336,
+    360
+   ],
+   "results": [
+    {
+     "neighbour": 926,
+     "found": 0,
+     "nodes": 4925540,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 0
+    },
+    {
+     "neighbour": 151,
+     "found": 0,
+     "nodes": 4989319,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 24
+    },
+    {
+     "neighbour": 347,
+     "found": 0,
+     "nodes": 4864127,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 48
+    },
+    {
+     "neighbour": 759,
+     "found": 0,
+     "nodes": 4877825,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 72
+    },
+    {
+     "neighbour": 970,
+     "found": 0,
+     "nodes": 5058467,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 96
+    },
+    {
+     "neighbour": 1453,
+     "found": 0,
+     "nodes": 4861292,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 120
+    },
+    {
+     "neighbour": 1614,
+     "found": 0,
+     "nodes": 4865598,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 144
+    },
+    {
+     "neighbour": 1778,
+     "found": 0,
+     "nodes": 5444508,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 168
+    },
+    {
+     "neighbour": 1986,
+     "found": 0,
+     "nodes": 4932354,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 192
+    },
+    {
+     "neighbour": 2143,
+     "found": 1,
+     "nodes": 1224884,
+     "capped": false,
+     "tables": [
+      [
+       10,
+       27,
+       33,
+       46,
+       59,
+       72,
+       80,
+       104,
+       122,
+       141,
+       149,
+       196,
+       201,
+       220,
+       225,
+       270,
+       277,
+       282,
+       306,
+       337,
+       345,
+       376,
+       387,
+       413,
+       425,
+       445,
+       454,
+       470,
+       489,
+       496,
+       513,
+       516,
+       527,
+       539,
+       576,
+       595,
+       599,
+       628,
+       634,
+       667
+      ]
+     ],
+     "candidate_index": 216
+    },
+    {
+     "neighbour": 2353,
+     "found": 0,
+     "nodes": 5105136,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 240
+    },
+    {
+     "neighbour": 2547,
+     "found": 0,
+     "nodes": 4686845,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 264
+    },
+    {
+     "neighbour": 2741,
+     "found": 1,
+     "nodes": 1289535,
+     "capped": false,
+     "tables": [
+      [
+       3,
+       15,
+       46,
+       73,
+       83,
+       86,
+       100,
+       114,
+       130,
+       137,
+       153,
+       196,
+       201,
+       208,
+       239,
+       251,
+       283,
+       289,
+       314,
+       336,
+       348,
+       362,
+       373,
+       386,
+       422,
+       429,
+       444,
+       450,
+       461,
+       487,
+       500,
+       514,
+       519,
+       542,
+       546,
+       560,
+       577,
+       638,
+       640,
+       667
+      ]
+     ],
+     "candidate_index": 288
+    },
+    {
+     "neighbour": 3400,
+     "found": 0,
+     "nodes": 4959435,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 312
+    },
+    {
+     "neighbour": 3689,
+     "found": 0,
+     "nodes": 4935341,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 336
+    },
+    {
+     "neighbour": 3854,
+     "found": 0,
+     "nodes": 4529264,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 360
+    }
+   ],
+   "with_table": [
+    2143,
+    2741
+   ],
+   "proved_empty": [
+    926,
+    151,
+    347,
+    759,
+    970,
+    1453,
+    1614,
+    1778,
+    1986,
+    2353,
+    2547,
+    3400,
+    3689,
+    3854
+   ],
+   "capped_unknown": [],
+   "nodes": 71549470,
+   "wall_s": 32.93,
+   "est_first_slot_mnodes": 1614.3
+  },
+  "46": {
+   "kept": [
+    678,
+    2877,
+    3176
+   ],
+   "omitted": [
+    2283,
+    926,
+    3592
+   ],
+   "pool": 361,
+   "probe_indices": [
+    0,
+    24,
+    48,
+    72,
+    96,
+    120,
+    144,
+    168,
+    192,
+    216,
+    240,
+    264,
+    288,
+    312,
+    336,
+    360
+   ],
+   "results": [
+    {
+     "neighbour": 926,
+     "found": 0,
+     "nodes": 4643786,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 0
+    },
+    {
+     "neighbour": 151,
+     "found": 0,
+     "nodes": 4523207,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 24
+    },
+    {
+     "neighbour": 347,
+     "found": 0,
+     "nodes": 4830308,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 48
+    },
+    {
+     "neighbour": 759,
+     "found": 0,
+     "nodes": 4359113,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 72
+    },
+    {
+     "neighbour": 970,
+     "found": 0,
+     "nodes": 4496791,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 96
+    },
+    {
+     "neighbour": 1453,
+     "found": 0,
+     "nodes": 4041658,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 120
+    },
+    {
+     "neighbour": 1614,
+     "found": 0,
+     "nodes": 4847974,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 144
+    },
+    {
+     "neighbour": 1778,
+     "found": 0,
+     "nodes": 4729984,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 168
+    },
+    {
+     "neighbour": 1986,
+     "found": 0,
+     "nodes": 4500487,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 192
+    },
+    {
+     "neighbour": 2143,
+     "found": 0,
+     "nodes": 4819802,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 216
+    },
+    {
+     "neighbour": 2353,
+     "found": 0,
+     "nodes": 4919410,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 240
+    },
+    {
+     "neighbour": 2547,
+     "found": 0,
+     "nodes": 4394137,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 264
+    },
+    {
+     "neighbour": 2741,
+     "found": 0,
+     "nodes": 4469929,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 288
+    },
+    {
+     "neighbour": 3400,
+     "found": 0,
+     "nodes": 4640751,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 312
+    },
+    {
+     "neighbour": 3689,
+     "found": 0,
+     "nodes": 4749222,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 336
+    },
+    {
+     "neighbour": 3854,
+     "found": 0,
+     "nodes": 4665878,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 360
+    }
+   ],
+   "with_table": [],
+   "proved_empty": [
+    926,
+    151,
+    347,
+    759,
+    970,
+    1453,
+    1614,
+    1778,
+    1986,
+    2143,
+    2353,
+    2547,
+    2741,
+    3400,
+    3689,
+    3854
+   ],
+   "capped_unknown": [],
+   "nodes": 73632437,
+   "wall_s": 33.54,
+   "est_first_slot_mnodes": 1661.3
+  },
+  "65": {
+   "kept": [
+    2877,
+    3176,
+    678
+   ],
+   "omitted": [
+    2283,
+    926,
+    3592
+   ],
+   "pool": 361,
+   "probe_indices": [
+    0,
+    24,
+    48,
+    72,
+    96,
+    120,
+    144,
+    168,
+    192,
+    216,
+    240,
+    264,
+    288,
+    312,
+    336,
+    360
+   ],
+   "results": [
+    {
+     "neighbour": 926,
+     "found": 0,
+     "nodes": 4768463,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 0
+    },
+    {
+     "neighbour": 151,
+     "found": 0,
+     "nodes": 4962205,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 24
+    },
+    {
+     "neighbour": 347,
+     "found": 0,
+     "nodes": 4489768,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 48
+    },
+    {
+     "neighbour": 759,
+     "found": 1,
+     "nodes": 4500385,
+     "capped": false,
+     "tables": [
+      [
+       5,
+       20,
+       38,
+       48,
+       62,
+       70,
+       92,
+       119,
+       130,
+       142,
+       152,
+       191,
+       203,
+       222,
+       242,
+       260,
+       268,
+       275,
+       304,
+       319,
+       337,
+       339,
+       373,
+       392,
+       411,
+       422,
+       453,
+       461,
+       471,
+       496,
+       500,
+       533,
+       544,
+       567,
+       578,
+       600,
+       614,
+       640,
+       652,
+       664
+      ]
+     ],
+     "candidate_index": 72
+    },
+    {
+     "neighbour": 970,
+     "found": 1,
+     "nodes": 3793552,
+     "capped": false,
+     "tables": [
+      [
+       0,
+       41,
+       50,
+       63,
+       70,
+       75,
+       92,
+       107,
+       145,
+       150,
+       182,
+       200,
+       210,
+       223,
+       228,
+       248,
+       256,
+       263,
+       287,
+       302,
+       325,
+       335,
+       343,
+       359,
+       405,
+       434,
+       449,
+       461,
+       476,
+       493,
+       494,
+       544,
+       557,
+       589,
+       591,
+       600,
+       614,
+       633,
+       652,
+       654
+      ]
+     ],
+     "candidate_index": 96
+    },
+    {
+     "neighbour": 1453,
+     "found": 0,
+     "nodes": 4444394,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 120
+    },
+    {
+     "neighbour": 1614,
+     "found": 0,
+     "nodes": 4360353,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 144
+    },
+    {
+     "neighbour": 1778,
+     "found": 0,
+     "nodes": 4953885,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 168
+    },
+    {
+     "neighbour": 1986,
+     "found": 0,
+     "nodes": 4814937,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 192
+    },
+    {
+     "neighbour": 2143,
+     "found": 0,
+     "nodes": 5107534,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 216
+    },
+    {
+     "neighbour": 2353,
+     "found": 0,
+     "nodes": 4640449,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 240
+    },
+    {
+     "neighbour": 2547,
+     "found": 0,
+     "nodes": 4730392,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 264
+    },
+    {
+     "neighbour": 2741,
+     "found": 0,
+     "nodes": 4732372,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 288
+    },
+    {
+     "neighbour": 3400,
+     "found": 0,
+     "nodes": 4279797,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 312
+    },
+    {
+     "neighbour": 3689,
+     "found": 0,
+     "nodes": 4536137,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 336
+    },
+    {
+     "neighbour": 3854,
+     "found": 0,
+     "nodes": 4390660,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 360
+    }
+   ],
+   "with_table": [
+    759,
+    970
+   ],
+   "proved_empty": [
+    926,
+    151,
+    347,
+    1453,
+    1614,
+    1778,
+    1986,
+    2143,
+    2353,
+    2547,
+    2741,
+    3400,
+    3689,
+    3854
+   ],
+   "capped_unknown": [],
+   "nodes": 73505283,
+   "wall_s": 33.7,
+   "est_first_slot_mnodes": 1658.5
+  },
+  "99": {
+   "kept": [
+    2877,
+    3176,
+    678
+   ],
+   "omitted": [
+    2283,
+    926,
+    3592
+   ],
+   "pool": 361,
+   "probe_indices": [
+    0,
+    24,
+    48,
+    72,
+    96,
+    120,
+    144,
+    168,
+    192,
+    216,
+    240,
+    264,
+    288,
+    312,
+    336,
+    360
+   ],
+   "results": [
+    {
+     "neighbour": 926,
+     "found": 0,
+     "nodes": 4776937,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 0
+    },
+    {
+     "neighbour": 151,
+     "found": 0,
+     "nodes": 5249842,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 24
+    },
+    {
+     "neighbour": 347,
+     "found": 1,
+     "nodes": 2865768,
+     "capped": false,
+     "tables": [
+      [
+       5,
+       26,
+       35,
+       48,
+       60,
+       66,
+       98,
+       115,
+       121,
+       164,
+       196,
+       199,
+       208,
+       219,
+       234,
+       252,
+       263,
+       279,
+       308,
+       323,
+       328,
+       349,
+       383,
+       391,
+       412,
+       422,
+       428,
+       444,
+       472,
+       490,
+       513,
+       540,
+       546,
+       559,
+       572,
+       586,
+       596,
+       609,
+       633,
+       647
+      ]
+     ],
+     "candidate_index": 48
+    },
+    {
+     "neighbour": 759,
+     "found": 0,
+     "nodes": 4683365,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 72
+    },
+    {
+     "neighbour": 970,
+     "found": 0,
+     "nodes": 4262402,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 96
+    },
+    {
+     "neighbour": 1453,
+     "found": 0,
+     "nodes": 4993458,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 120
+    },
+    {
+     "neighbour": 1614,
+     "found": 0,
+     "nodes": 4527161,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 144
+    },
+    {
+     "neighbour": 1778,
+     "found": 0,
+     "nodes": 4886452,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 168
+    },
+    {
+     "neighbour": 1986,
+     "found": 0,
+     "nodes": 4613895,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 192
+    },
+    {
+     "neighbour": 2143,
+     "found": 0,
+     "nodes": 5235754,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 216
+    },
+    {
+     "neighbour": 2353,
+     "found": 0,
+     "nodes": 5030511,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 240
+    },
+    {
+     "neighbour": 2547,
+     "found": 0,
+     "nodes": 4750825,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 264
+    },
+    {
+     "neighbour": 2741,
+     "found": 0,
+     "nodes": 4389948,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 288
+    },
+    {
+     "neighbour": 3400,
+     "found": 0,
+     "nodes": 4688210,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 312
+    },
+    {
+     "neighbour": 3689,
+     "found": 0,
+     "nodes": 4496993,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 336
+    },
+    {
+     "neighbour": 3854,
+     "found": 0,
+     "nodes": 4363028,
+     "capped": false,
+     "tables": [],
+     "candidate_index": 360
+    }
+   ],
+   "with_table": [
+    347
+   ],
+   "proved_empty": [
+    926,
+    151,
+    759,
+    970,
+    1453,
+    1614,
+    1778,
+    1986,
+    2143,
+    2353,
+    2547,
+    2741,
+    3400,
+    3689,
+    3854
+   ],
+   "capped_unknown": [],
+   "nodes": 73814549,
+   "wall_s": 33.85,
+   "est_first_slot_mnodes": 1665.4
+  }
+ },
+ "runtime_s": 134.27
+}

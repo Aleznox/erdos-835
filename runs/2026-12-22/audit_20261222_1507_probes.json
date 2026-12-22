@@ -1,0 +1,304 @@
+{
+ "modp": [
+  {
+   "case": "sample4",
+   "neighbour": 1643,
+   "truth": "empty",
+   "rank_consistent": {
+    "2": [
+     136,
+     true
+    ],
+    "3": [
+     152,
+     true
+    ],
+    "5": [
+     152,
+     true
+    ],
+    "7": [
+     152,
+     true
+    ],
+    "11": [
+     152,
+     true
+    ],
+    "13": [
+     152,
+     true
+    ]
+   }
+  },
+  {
+   "case": "sample4",
+   "neighbour": 1645,
+   "truth": "empty",
+   "rank_consistent": {
+    "2": [
+     136,
+     true
+    ],
+    "3": [
+     152,
+     true
+    ],
+    "5": [
+     152,
+     true
+    ],
+    "7": [
+     152,
+     true
+    ],
+    "11": [
+     152,
+     true
+    ],
+    "13": [
+     152,
+     true
+    ]
+   }
+  },
+  {
+   "case": "sample4",
+   "neighbour": 1651,
+   "truth": "empty",
+   "rank_consistent": {
+    "2": [
+     136,
+     true
+    ],
+    "3": [
+     152,
+     true
+    ],
+    "5": [
+     152,
+     true
+    ],
+    "7": [
+     152,
+     true
+    ],
+    "11": [
+     152,
+     true
+    ],
+    "13": [
+     152,
+     true
+    ]
+   }
+  },
+  {
+   "case": "sample4",
+   "neighbour": 1655,
+   "truth": "empty",
+   "rank_consistent": {
+    "2": [
+     136,
+     true
+    ],
+    "3": [
+     152,
+     true
+    ],
+    "5": [
+     152,
+     true
+    ],
+    "7": [
+     152,
+     true
+    ],
+    "11": [
+     152,
+     true
+    ],
+    "13": [
+     152,
+     true
+    ]
+   }
+  },
+  {
+   "case": "sample4",
+   "neighbour": 1672,
+   "truth": "table",
+   "rank_consistent": {
+    "2": [
+     136,
+     true
+    ],
+    "3": [
+     152,
+     true
+    ],
+    "5": [
+     152,
+     true
+    ],
+    "7": [
+     152,
+     true
+    ],
+    "11": [
+     152,
+     true
+    ],
+    "13": [
+     152,
+     true
+    ]
+   }
+  },
+  {
+   "case": "sample4",
+   "neighbour": 1757,
+   "truth": "table",
+   "rank_consistent": {
+    "2": [
+     136,
+     true
+    ],
+    "3": [
+     152,
+     true
+    ],
+    "5": [
+     152,
+     true
+    ],
+    "7": [
+     152,
+     true
+    ],
+    "11": [
+     152,
+     true
+    ],
+    "13": [
+     152,
+     true
+    ]
+   }
+  },
+  {
+   "case": "positive_cfg3",
+   "neighbour": 2877,
+   "truth": "table",
+   "rank_consistent": {
+    "2": [
+     136,
+     true
+    ],
+    "3": [
+     152,
+     true
+    ],
+    "5": [
+     152,
+     true
+    ],
+    "7": [
+     152,
+     true
+    ],
+    "11": [
+     152,
+     true
+    ],
+    "13": [
+     152,
+     true
+    ]
+   }
+  },
+  {
+   "case": "positive_cfg3",
+   "neighbour": 3176,
+   "truth": "table",
+   "rank_consistent": {
+    "2": [
+     136,
+     true
+    ],
+    "3": [
+     152,
+     true
+    ],
+    "5": [
+     152,
+     true
+    ],
+    "7": [
+     152,
+     true
+    ],
+    "11": [
+     152,
+     true
+    ],
+    "13": [
+     152,
+     true
+    ]
+   }
+  },
+  {
+   "case": "sample0",
+   "neighbour": 7,
+   "truth": "table",
+   "rank_consistent": {
+    "2": [
+     136,
+     true
+    ],
+    "3": [
+     152,
+     true
+    ],
+    "5": [
+     152,
+     true
+    ],
+    "7": [
+     152,
+     true
+    ],
+    "11": [
+     152,
+     true
+    ],
+    "13": [
+     152,
+     true
+    ]
+   }
+  }
+ ],
+ "milp": [
+  {
+   "case": "sample4",
+   "neighbour": 1643,
+   "truth": "empty",
+   "rows": 360,
+   "status": 1,
+   "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is At lower/fixed bound)",
+   "wall_s": 30.0
+  },
+  {
+   "case": "sample4",
+   "neighbour": 1672,
+   "truth": "table",
+   "rows": 360,
+   "status": 1,
+   "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is At lower/fixed bound)",
+   "wall_s": 30.02
+  }
+ ],
+ "runtime_s": 62.69
+}

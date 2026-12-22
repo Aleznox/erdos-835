@@ -1,0 +1,31 @@
+mode0 sample4 1643 empty found=0 nodes=4982487 distinct=0 dup=0 pruned=0 tfull=0
+mode0 sample4 1645 empty found=0 nodes=4442658 distinct=0 dup=0 pruned=0 tfull=0
+mode0 sample4 1651 empty found=0 nodes=4748895 distinct=0 dup=0 pruned=0 tfull=0
+mode0 sample4 1655 empty found=0 nodes=4873718 distinct=0 dup=0 pruned=0 tfull=0
+mode0 sample4 1672 table found=1 nodes=94066 distinct=0 dup=0 pruned=0 tfull=0
+mode0 sample4 1757 table found=1 nodes=2672460 distinct=0 dup=0 pruned=0 tfull=0
+mode0 positive_cfg3 2877 table found=1 nodes=2351491 distinct=0 dup=0 pruned=0 tfull=0
+mode0 positive_cfg3 3176 table found=1 nodes=724916 distinct=0 dup=0 pruned=0 tfull=0
+mode0 sample0 7 table found=1 nodes=374382 distinct=0 dup=0 pruned=0 tfull=0
+mode0 wall=16.42
+mode1 sample4 1643 empty found=0 nodes=4982487 distinct=4982487 dup=0 pruned=0 tfull=1
+mode1 sample4 1645 empty found=0 nodes=4442658 distinct=4442658 dup=0 pruned=0 tfull=1
+mode1 sample4 1651 empty found=0 nodes=4748895 distinct=4748895 dup=0 pruned=0 tfull=1
+mode1 sample4 1655 empty found=0 nodes=4873718 distinct=4873718 dup=0 pruned=0 tfull=1
+mode1 sample4 1672 table found=1 nodes=94066 distinct=94066 dup=0 pruned=0 tfull=0
+mode1 sample4 1757 table found=1 nodes=2672460 distinct=2672460 dup=0 pruned=0 tfull=0
+mode1 positive_cfg3 2877 table found=1 nodes=2351491 distinct=2351491 dup=0 pruned=0 tfull=0
+mode1 positive_cfg3 3176 table found=1 nodes=724916 distinct=724916 dup=0 pruned=0 tfull=0
+mode1 sample0 7 table found=1 nodes=374382 distinct=374382 dup=0 pruned=0 tfull=0
+mode1 wall=19.69
+mode2 sample4 1643 empty found=0 nodes=4982487 distinct=0 dup=0 pruned=0 tfull=1
+mode2 sample4 1645 empty found=0 nodes=4442658 distinct=0 dup=0 pruned=0 tfull=1
+mode2 sample4 1651 empty found=0 nodes=4748895 distinct=0 dup=0 pruned=0 tfull=1
+mode2 sample4 1655 empty found=0 nodes=4873718 distinct=0 dup=0 pruned=0 tfull=1
+mode2 sample4 1672 table found=1 nodes=94066 distinct=0 dup=0 pruned=0 tfull=0
+mode2 sample4 1757 table found=1 nodes=2672460 distinct=0 dup=0 pruned=0 tfull=0
+mode2 positive_cfg3 2877 table found=1 nodes=2351491 distinct=0 dup=0 pruned=0 tfull=0
+mode2 positive_cfg3 3176 table found=1 nodes=724916 distinct=0 dup=0 pruned=0 tfull=0
+mode2 sample0 7 table found=1 nodes=374382 distinct=0 dup=0 pruned=0 tfull=0
+mode2 wall=20.98
+runtime 57.45 DONE
