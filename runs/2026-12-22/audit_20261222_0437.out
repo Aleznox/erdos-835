@@ -1,0 +1,4 @@
+capped_total 79 batch16 [217, 220, 227, 239, 252, 278, 306, 342, 358, 362, 369, 385, 411, 412, 437, 441]
+control 7: 1 table, nodes 4351301
+retry20M batch16 with_table [] proved_empty [217, 220, 227, 239, 252, 278, 306, 342, 358, 362, 369, 385, 411, 412, 437, 441] capped [] nodes 79243613 wall 40.05
+configs 0 runtime 43.43 DONE
