@@ -1,0 +1,57 @@
+{
+ "results": [
+  {
+   "case": "sample0",
+   "kept": [
+    2283,
+    3176,
+    678
+   ],
+   "candidates": 375,
+   "triples": 440,
+   "vars": 2445,
+   "aux_vars": 25440,
+   "clauses": 75417,
+   "timeout": true,
+   "returncode": null,
+   "wall_s": 90.8,
+   "result": "UNKNOWN"
+  },
+  {
+   "case": "sample12",
+   "kept": [
+    3176,
+    2877,
+    678
+   ],
+   "candidates": 361,
+   "triples": 440,
+   "vars": 2403,
+   "aux_vars": 24698,
+   "clauses": 73205,
+   "timeout": true,
+   "returncode": null,
+   "wall_s": 90.72,
+   "result": "UNKNOWN"
+  },
+  {
+   "case": "positive",
+   "kept": [
+    2283,
+    926,
+    3592
+   ],
+   "candidates": 372,
+   "triples": 440,
+   "vars": 2436,
+   "aux_vars": 25281,
+   "clauses": 74943,
+   "known_solution_satisfies_original_clauses": true,
+   "timeout": true,
+   "returncode": null,
+   "wall_s": 90.73,
+   "result": "UNKNOWN"
+  }
+ ],
+ "runtime_s": 91.74
+}
