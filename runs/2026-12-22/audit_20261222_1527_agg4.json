@@ -1,0 +1,372 @@
+{
+ "mode": "agg4",
+ "results": [
+  {
+   "mode": "agg4",
+   "case": "sample0",
+   "kept": [
+    2283,
+    3176,
+    678
+   ],
+   "candidates": 375,
+   "x_vars": 135000,
+   "eq": 60001,
+   "ub_base": 568,
+   "ub_total": 2891,
+   "ub_nnz": 2028000,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "build_s": 4.86,
+   "wall_s": 65.25,
+   "y_positive": 5,
+   "y_top": [
+    [
+     3802,
+     1.0
+    ],
+    [
+     2756,
+     0.8457
+    ],
+    [
+     159,
+     0.8457
+    ],
+    [
+     1409,
+     0.1543
+    ],
+    [
+     98,
+     0.1543
+    ],
+    [
+     3637,
+     -0.0
+    ],
+    [
+     3639,
+     -0.0
+    ],
+    [
+     3652,
+     -0.0
+    ]
+   ],
+   "agg4_max_lhs": 2.329,
+   "agg4_bound": 3,
+   "agg5_max_lhs": 4.3937,
+   "agg5_bound": 6,
+   "agg6_max_lhs": 7.4821,
+   "agg6_bound": 12,
+   "perc4_max_violation": 0.3659
+  },
+  {
+   "mode": "agg4",
+   "case": "sample1",
+   "kept": [
+    926,
+    2283,
+    3176
+   ],
+   "candidates": 390,
+   "x_vars": 140400,
+   "eq": 62401,
+   "ub_base": 568,
+   "ub_total": 2902,
+   "ub_nnz": 2109120,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "build_s": 5.09,
+   "wall_s": 75.87,
+   "y_positive": 8,
+   "y_top": [
+    [
+     2828,
+     0.75
+    ],
+    [
+     1916,
+     0.5
+    ],
+    [
+     3728,
+     0.5
+    ],
+    [
+     2741,
+     0.25
+    ],
+    [
+     3004,
+     0.25
+    ],
+    [
+     707,
+     0.25
+    ],
+    [
+     470,
+     0.25
+    ],
+    [
+     207,
+     0.25
+    ]
+   ],
+   "agg4_max_lhs": 2.2467,
+   "agg4_bound": 3,
+   "agg5_max_lhs": 3.9353,
+   "agg5_bound": 6,
+   "agg6_max_lhs": 6.4396,
+   "agg6_bound": 12,
+   "perc4_max_violation": 0.2226
+  },
+  {
+   "mode": "agg4",
+   "case": "sample2",
+   "kept": [
+    3592,
+    926,
+    678
+   ],
+   "candidates": 379,
+   "x_vars": 136440,
+   "eq": 60641,
+   "ub_base": 568,
+   "ub_total": 2891,
+   "ub_nnz": 2049632,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "build_s": 4.59,
+   "wall_s": 67.26,
+   "y_positive": 3,
+   "y_top": [
+    [
+     2055,
+     1.0
+    ],
+    [
+     1973,
+     1.0
+    ],
+    [
+     3204,
+     1.0
+    ],
+    [
+     3612,
+     -0.0
+    ],
+    [
+     3614,
+     -0.0
+    ],
+    [
+     3617,
+     -0.0
+    ],
+    [
+     3626,
+     -0.0
+    ],
+    [
+     3627,
+     -0.0
+    ]
+   ],
+   "agg4_max_lhs": 2.744,
+   "agg4_bound": 3,
+   "agg5_max_lhs": 4.627,
+   "agg5_bound": 6,
+   "agg6_max_lhs": 6.9298,
+   "agg6_bound": 12,
+   "perc4_max_violation": 0.2889
+  },
+  {
+   "mode": "agg4",
+   "case": "sample3",
+   "kept": [
+    3176,
+    926,
+    678
+   ],
+   "candidates": 390,
+   "x_vars": 140400,
+   "eq": 62401,
+   "ub_base": 568,
+   "ub_total": 2898,
+   "ub_nnz": 2109120,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "build_s": 4.51,
+   "wall_s": 68.68,
+   "y_positive": 7,
+   "y_top": [
+    [
+     3689,
+     0.75
+    ],
+    [
+     428,
+     0.5
+    ],
+    [
+     1558,
+     0.5
+    ],
+    [
+     1831,
+     0.5
+    ],
+    [
+     2728,
+     0.25
+    ],
+    [
+     3833,
+     0.25
+    ],
+    [
+     43,
+     0.25
+    ],
+    [
+     3721,
+     -0.0
+    ]
+   ],
+   "agg4_max_lhs": 2.1598,
+   "agg4_bound": 3,
+   "agg5_max_lhs": 3.8921,
+   "agg5_bound": 6,
+   "agg6_max_lhs": 6.4917,
+   "agg6_bound": 12,
+   "perc4_max_violation": 0.1658
+  },
+  {
+   "mode": "agg4",
+   "case": "sample4",
+   "kept": [
+    926,
+    2877,
+    3176
+   ],
+   "candidates": 388,
+   "x_vars": 139680,
+   "eq": 62081,
+   "ub_base": 568,
+   "ub_total": 2888,
+   "ub_nnz": 2098304,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "build_s": 4.33,
+   "wall_s": 59.38,
+   "y_positive": 3,
+   "y_top": [
+    [
+     2741,
+     1.0
+    ],
+    [
+     2209,
+     1.0
+    ],
+    [
+     59,
+     1.0
+    ],
+    [
+     3774,
+     -0.0
+    ],
+    [
+     3776,
+     -0.0
+    ],
+    [
+     3777,
+     -0.0
+    ],
+    [
+     3805,
+     -0.0
+    ],
+    [
+     3813,
+     -0.0
+    ]
+   ],
+   "agg4_max_lhs": 2.2765,
+   "agg4_bound": 3,
+   "agg5_max_lhs": 4.3869,
+   "agg5_bound": 6,
+   "agg6_max_lhs": 7.1276,
+   "agg6_bound": 12,
+   "perc4_max_violation": 0.3397
+  },
+  {
+   "mode": "agg4",
+   "case": "positive_cfg3",
+   "kept": [
+    2283,
+    926,
+    3592
+   ],
+   "candidates": 372,
+   "x_vars": 133920,
+   "eq": 59521,
+   "ub_base": 568,
+   "ub_total": 2895,
+   "ub_nnz": 2011776,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "build_s": 4.47,
+   "wall_s": 54.73,
+   "y_positive": 3,
+   "y_top": [
+    [
+     3124,
+     1.0
+    ],
+    [
+     2988,
+     1.0
+    ],
+    [
+     2630,
+     1.0
+    ],
+    [
+     3650,
+     -0.0
+    ],
+    [
+     3661,
+     -0.0
+    ],
+    [
+     3675,
+     -0.0
+    ],
+    [
+     3676,
+     -0.0
+    ],
+    [
+     3677,
+     -0.0
+    ]
+   ],
+   "agg4_max_lhs": 2.4117,
+   "agg4_bound": 3,
+   "agg5_max_lhs": 4.5502,
+   "agg5_bound": 6,
+   "agg6_max_lhs": 7.273,
+   "agg6_bound": 12,
+   "perc4_max_violation": 0.3462
+  }
+ ],
+ "runtime_s": 135.82
+}

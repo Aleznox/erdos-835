@@ -1,0 +1,12 @@
+modp sample4 1643 empty {'2': (136, True), '3': (152, True), '5': (152, True), '7': (152, True), '11': (152, True), '13': (152, True)}
+modp sample4 1645 empty {'2': (136, True), '3': (152, True), '5': (152, True), '7': (152, True), '11': (152, True), '13': (152, True)}
+modp sample4 1651 empty {'2': (136, True), '3': (152, True), '5': (152, True), '7': (152, True), '11': (152, True), '13': (152, True)}
+modp sample4 1655 empty {'2': (136, True), '3': (152, True), '5': (152, True), '7': (152, True), '11': (152, True), '13': (152, True)}
+modp sample4 1672 table {'2': (136, True), '3': (152, True), '5': (152, True), '7': (152, True), '11': (152, True), '13': (152, True)}
+modp sample4 1757 table {'2': (136, True), '3': (152, True), '5': (152, True), '7': (152, True), '11': (152, True), '13': (152, True)}
+modp positive_cfg3 2877 table {'2': (136, True), '3': (152, True), '5': (152, True), '7': (152, True), '11': (152, True), '13': (152, True)}
+modp positive_cfg3 3176 table {'2': (136, True), '3': (152, True), '5': (152, True), '7': (152, True), '11': (152, True), '13': (152, True)}
+modp sample0 7 table {'2': (136, True), '3': (152, True), '5': (152, True), '7': (152, True), '11': (152, True), '13': (152, True)}
+milp sample4 1643 empty status 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is At lower/fixed bound) wall 30.0
+milp sample4 1672 table status 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is At lower/fixed bound) wall 30.02
+runtime 62.69 DONE

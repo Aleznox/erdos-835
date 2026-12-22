@@ -1,0 +1,1051 @@
+{
+ "cap": 6000000,
+ "variants": [
+  {
+   "mode": 0,
+   "order": "base",
+   "wall_s": 56.5,
+   "results": [
+    {
+     "case": "sample4",
+     "neighbour": 1643,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4982487,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1645,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4442658,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1651,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4748895,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1655,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4873718,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1672,
+     "truth": "table",
+     "found": 1,
+     "nodes": 94066,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1757,
+     "truth": "table",
+     "found": 1,
+     "nodes": 2672460,
+     "capped": false
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 2877,
+     "truth": "table",
+     "found": 1,
+     "nodes": 2351491,
+     "capped": false
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 3176,
+     "truth": "table",
+     "found": 1,
+     "nodes": 724916,
+     "capped": false
+    },
+    {
+     "case": "sample0",
+     "neighbour": 7,
+     "truth": "table",
+     "found": 1,
+     "nodes": 374382,
+     "capped": false
+    }
+   ],
+   "empty_nodes": [
+    4982487,
+    4442658,
+    4748895,
+    4873718
+   ],
+   "empty_capped": 0,
+   "empty_median": 4873718,
+   "table_nodes": [
+    94066,
+    2672460,
+    2351491,
+    724916,
+    374382
+   ],
+   "table_capped": 0
+  },
+  {
+   "mode": 1,
+   "order": "base",
+   "wall_s": 90.67,
+   "results": [
+    {
+     "case": "sample4",
+     "neighbour": 1643,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1645,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1651,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1655,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1672,
+     "truth": "table",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1757,
+     "truth": "table",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 2877,
+     "truth": "table",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 3176,
+     "truth": "table",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample0",
+     "neighbour": 7,
+     "truth": "table",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    }
+   ],
+   "empty_nodes": [
+    6000001,
+    6000001,
+    6000001,
+    6000001
+   ],
+   "empty_capped": 4,
+   "empty_median": 6000001,
+   "table_nodes": [
+    6000001,
+    6000001,
+    6000001,
+    6000001,
+    6000001
+   ],
+   "table_capped": 5
+  },
+  {
+   "mode": 2,
+   "order": "base",
+   "wall_s": 58.59,
+   "results": [
+    {
+     "case": "sample4",
+     "neighbour": 1643,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1645,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1651,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1655,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1672,
+     "truth": "table",
+     "found": 1,
+     "nodes": 138637,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1757,
+     "truth": "table",
+     "found": 1,
+     "nodes": 3911248,
+     "capped": false
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 2877,
+     "truth": "table",
+     "found": 1,
+     "nodes": 3234586,
+     "capped": false
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 3176,
+     "truth": "table",
+     "found": 1,
+     "nodes": 1020844,
+     "capped": false
+    },
+    {
+     "case": "sample0",
+     "neighbour": 7,
+     "truth": "table",
+     "found": 1,
+     "nodes": 577267,
+     "capped": false
+    }
+   ],
+   "empty_nodes": [
+    6000001,
+    6000001,
+    6000001,
+    6000001
+   ],
+   "empty_capped": 4,
+   "empty_median": 6000001,
+   "table_nodes": [
+    138637,
+    3911248,
+    3234586,
+    1020844,
+    577267
+   ],
+   "table_capped": 0
+  },
+  {
+   "mode": 3,
+   "order": "base",
+   "wall_s": 78.17,
+   "results": [
+    {
+     "case": "sample4",
+     "neighbour": 1643,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 5252350,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1645,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 5503724,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1651,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 5129833,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1655,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 5420218,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1672,
+     "truth": "table",
+     "found": 1,
+     "nodes": 2041886,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1757,
+     "truth": "table",
+     "found": 1,
+     "nodes": 1836588,
+     "capped": false
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 2877,
+     "truth": "table",
+     "found": 1,
+     "nodes": 4551373,
+     "capped": false
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 3176,
+     "truth": "table",
+     "found": 1,
+     "nodes": 1949923,
+     "capped": false
+    },
+    {
+     "case": "sample0",
+     "neighbour": 7,
+     "truth": "table",
+     "found": 1,
+     "nodes": 1610410,
+     "capped": false
+    }
+   ],
+   "empty_nodes": [
+    5252350,
+    5503724,
+    5129833,
+    5420218
+   ],
+   "empty_capped": 0,
+   "empty_median": 5420218,
+   "table_nodes": [
+    2041886,
+    1836588,
+    4551373,
+    1949923,
+    1610410
+   ],
+   "table_capped": 0
+  },
+  {
+   "mode": 0,
+   "order": "rev",
+   "wall_s": 76.51,
+   "results": [
+    {
+     "case": "sample4",
+     "neighbour": 1643,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4982487,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1645,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4442658,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1651,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4748895,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1655,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4873718,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1672,
+     "truth": "table",
+     "found": 1,
+     "nodes": 4513366,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1757,
+     "truth": "table",
+     "found": 1,
+     "nodes": 1912402,
+     "capped": false
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 2877,
+     "truth": "table",
+     "found": 1,
+     "nodes": 1955463,
+     "capped": false
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 3176,
+     "truth": "table",
+     "found": 1,
+     "nodes": 3949548,
+     "capped": false
+    },
+    {
+     "case": "sample0",
+     "neighbour": 7,
+     "truth": "table",
+     "found": 1,
+     "nodes": 3976960,
+     "capped": false
+    }
+   ],
+   "empty_nodes": [
+    4982487,
+    4442658,
+    4748895,
+    4873718
+   ],
+   "empty_capped": 0,
+   "empty_median": 4873718,
+   "table_nodes": [
+    4513366,
+    1912402,
+    1955463,
+    3949548,
+    3976960
+   ],
+   "table_capped": 0
+  },
+  {
+   "mode": 0,
+   "order": "rarity_asc",
+   "wall_s": 63.51,
+   "results": [
+    {
+     "case": "sample4",
+     "neighbour": 1643,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4982487,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1645,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4442658,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1651,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4748895,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1655,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4873718,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1672,
+     "truth": "table",
+     "found": 1,
+     "nodes": 296075,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1757,
+     "truth": "table",
+     "found": 1,
+     "nodes": 4527898,
+     "capped": false
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 2877,
+     "truth": "table",
+     "found": 1,
+     "nodes": 1486270,
+     "capped": false
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 3176,
+     "truth": "table",
+     "found": 1,
+     "nodes": 3503600,
+     "capped": false
+    },
+    {
+     "case": "sample0",
+     "neighbour": 7,
+     "truth": "table",
+     "found": 1,
+     "nodes": 224391,
+     "capped": false
+    }
+   ],
+   "empty_nodes": [
+    4982487,
+    4442658,
+    4748895,
+    4873718
+   ],
+   "empty_capped": 0,
+   "empty_median": 4873718,
+   "table_nodes": [
+    296075,
+    4527898,
+    1486270,
+    3503600,
+    224391
+   ],
+   "table_capped": 0
+  },
+  {
+   "mode": 0,
+   "order": "rarity_desc",
+   "wall_s": 69.09,
+   "results": [
+    {
+     "case": "sample4",
+     "neighbour": 1643,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4982487,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1645,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4442658,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1651,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4748895,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1655,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4873718,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1672,
+     "truth": "table",
+     "found": 1,
+     "nodes": 4311357,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1757,
+     "truth": "table",
+     "found": 1,
+     "nodes": 56964,
+     "capped": false
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 2877,
+     "truth": "table",
+     "found": 1,
+     "nodes": 2820684,
+     "capped": false
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 3176,
+     "truth": "table",
+     "found": 1,
+     "nodes": 1170864,
+     "capped": false
+    },
+    {
+     "case": "sample0",
+     "neighbour": 7,
+     "truth": "table",
+     "found": 1,
+     "nodes": 4126951,
+     "capped": false
+    }
+   ],
+   "empty_nodes": [
+    4982487,
+    4442658,
+    4748895,
+    4873718
+   ],
+   "empty_capped": 0,
+   "empty_median": 4873718,
+   "table_nodes": [
+    4311357,
+    56964,
+    2820684,
+    1170864,
+    4126951
+   ],
+   "table_capped": 0
+  },
+  {
+   "mode": 0,
+   "order": "shuffle835",
+   "wall_s": 75.51,
+   "results": [
+    {
+     "case": "sample4",
+     "neighbour": 1643,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4982487,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1645,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4442658,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1651,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4748895,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1655,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 4873718,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1672,
+     "truth": "table",
+     "found": 1,
+     "nodes": 4586046,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1757,
+     "truth": "table",
+     "found": 1,
+     "nodes": 4184112,
+     "capped": false
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 2877,
+     "truth": "table",
+     "found": 1,
+     "nodes": 1206515,
+     "capped": false
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 3176,
+     "truth": "table",
+     "found": 1,
+     "nodes": 2508243,
+     "capped": false
+    },
+    {
+     "case": "sample0",
+     "neighbour": 7,
+     "truth": "table",
+     "found": 1,
+     "nodes": 2318437,
+     "capped": false
+    }
+   ],
+   "empty_nodes": [
+    4982487,
+    4442658,
+    4748895,
+    4873718
+   ],
+   "empty_capped": 0,
+   "empty_median": 4873718,
+   "table_nodes": [
+    4586046,
+    4184112,
+    1206515,
+    2508243,
+    2318437
+   ],
+   "table_capped": 0
+  },
+  {
+   "mode": 1,
+   "order": "rarity_asc",
+   "wall_s": 78.38,
+   "results": [
+    {
+     "case": "sample4",
+     "neighbour": 1643,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1645,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1651,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1655,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1672,
+     "truth": "table",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1757,
+     "truth": "table",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 2877,
+     "truth": "table",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 3176,
+     "truth": "table",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample0",
+     "neighbour": 7,
+     "truth": "table",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    }
+   ],
+   "empty_nodes": [
+    6000001,
+    6000001,
+    6000001,
+    6000001
+   ],
+   "empty_capped": 4,
+   "empty_median": 6000001,
+   "table_nodes": [
+    6000001,
+    6000001,
+    6000001,
+    6000001,
+    6000001
+   ],
+   "table_capped": 5
+  },
+  {
+   "mode": 1,
+   "order": "rarity_desc",
+   "wall_s": 69.82,
+   "results": [
+    {
+     "case": "sample4",
+     "neighbour": 1643,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1645,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1651,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1655,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1672,
+     "truth": "table",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1757,
+     "truth": "table",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 2877,
+     "truth": "table",
+     "found": 1,
+     "nodes": 3096709,
+     "capped": false
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 3176,
+     "truth": "table",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample0",
+     "neighbour": 7,
+     "truth": "table",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    }
+   ],
+   "empty_nodes": [
+    6000001,
+    6000001,
+    6000001,
+    6000001
+   ],
+   "empty_capped": 4,
+   "empty_median": 6000001,
+   "table_nodes": [
+    6000001,
+    6000001,
+    3096709,
+    6000001,
+    6000001
+   ],
+   "table_capped": 4
+  },
+  {
+   "mode": 2,
+   "order": "rarity_asc",
+   "wall_s": 54.51,
+   "results": [
+    {
+     "case": "sample4",
+     "neighbour": 1643,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1645,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1651,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1655,
+     "truth": "empty",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1672,
+     "truth": "table",
+     "found": 1,
+     "nodes": 412227,
+     "capped": false
+    },
+    {
+     "case": "sample4",
+     "neighbour": 1757,
+     "truth": "table",
+     "found": 0,
+     "nodes": 6000001,
+     "capped": true
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 2877,
+     "truth": "table",
+     "found": 1,
+     "nodes": 2073085,
+     "capped": false
+    },
+    {
+     "case": "positive_cfg3",
+     "neighbour": 3176,
+     "truth": "table",
+     "found": 1,
+     "nodes": 5042196,
+     "capped": false
+    },
+    {
+     "case": "sample0",
+     "neighbour": 7,
+     "truth": "table",
+     "found": 1,
+     "nodes": 354112,
+     "capped": false
+    }
+   ],
+   "empty_nodes": [
+    6000001,
+    6000001,
+    6000001,
+    6000001
+   ],
+   "empty_capped": 4,
+   "empty_median": 6000001,
+   "table_nodes": [
+    412227,
+    6000001,
+    2073085,
+    5042196,
+    354112
+   ],
+   "table_capped": 1
+  }
+ ],
+ "runtime_s": 203.25
+}

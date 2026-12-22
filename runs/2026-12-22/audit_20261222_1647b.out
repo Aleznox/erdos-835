@@ -1,0 +1,11 @@
+sample0 kept [2283, 3176, 678] sample4 kept [926, 2877, 3176]
+sample4-empty-1643 round 0 cuts 0 support 152 frac 152 violated 18 maxviol 0.3287 elapsed 0.4
+sample4-empty-1643 round 50 cuts 746 support 165 frac 165 violated 9 maxviol 0.2984 elapsed 2.5
+sample4-empty-1643 round 100 cuts 1197 support 172 frac 172 violated 6 maxviol 0.2472 elapsed 5.0
+sample4-empty-1643 RESULT LP feasible, no violated clique found (heuristic) expect proved_empty rows 360 cuts_total 1340
+sample4-withtable-1672 round 0 cuts 0 support 152 frac 152 violated 21 maxviol 0.3474 elapsed 6.3
+sample4-withtable-1672 round 50 cuts 744 support 171 frac 171 violated 13 maxviol 0.2029 elapsed 8.4
+sample4-withtable-1672 round 100 cuts 1194 support 172 frac 172 violated 5 maxviol 0.1561 elapsed 10.9
+sample4-withtable-1672 round 150 cuts 1486 support 179 frac 179 violated 5 maxviol 0.0903 elapsed 13.7
+sample4-withtable-1672 RESULT LP feasible, no violated clique found (heuristic) expect with_table rows 360 cuts_total 1516
+runtime 14.04 DONE

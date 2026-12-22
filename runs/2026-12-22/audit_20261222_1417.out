@@ -1,0 +1,13 @@
+tasks 10
+control_sample0_cand7 7 truth with_table sat TIMEOUT wall 10.086 vars 360 clauses 5974
+positive_cfg3 2877 truth with_table sat TIMEOUT wall 10.081 vars 360 clauses 5974
+positive_cfg3 3176 truth with_table sat TIMEOUT wall 10.06 vars 360 clauses 5967
+positive_cfg3 678 truth with_table sat TIMEOUT wall 10.073 vars 360 clauses 5971
+sample4_160_191 1672 truth with_table sat SATISFIABLE wall 5.3 vars 360 clauses 5966
+sample4_160_191 1757 truth with_table sat TIMEOUT wall 10.036 vars 360 clauses 5978
+sample4_160_191 1643 truth proved_empty sat TIMEOUT wall 10.019 vars 360 clauses 5965
+sample4_160_191 1645 truth proved_empty sat TIMEOUT wall 10.02 vars 360 clauses 5971
+sample4_160_191 1706 truth capped_unknown sat TIMEOUT wall 10.013 vars 360 clauses 5966
+sample4_160_191 1736 truth capped_unknown sat TIMEOUT wall 10.012 vars 360 clauses 5970
+SUMMARY {"tasks": 10, "agree_with_ground_truth": 1, "disagree": [], "capped_unknown_resolved_by_sat": [{"neighbour": 1706, "status": "TIMEOUT", "wall_s": 10.013}, {"neighbour": 1736, "status": "TIMEOUT", "wall_s": 10.012}], "sat_n": 1, "unsat_n": 0, "timeout_n": 9, "wall_total_s": 95.7, "wall_median_s": 10.036, "wall_max_s": 10.086, "runtime_s": 30.49}
+DONE runtime 30.49

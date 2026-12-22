@@ -1,0 +1,21 @@
+sample2 rechoose_idx 2 neighbour 3592 overlap {0: 1, 1: 0, 3: 1, 4: 2, 5: 0} kept [3592, 926, 678] omitted [2283, 2877, 3176]
+candidates_total 379 first32 [2283, 2877, 3176, 7, 9, 11, 15, 36, 40, 41, 42, 88, 104, 105, 135, 137, 138, 145, 149, 150, 159, 161, 178, 179, 207, 210, 213, 214, 217, 223, 233, 239]
+control sample0 cand7: 1 table, nodes 4351301
+sample12 rechoose_idx 4 neighbour 3176 overlap {0: 2, 1: 2, 2: 2, 3: 0, 5: 0} kept [3176, 2877, 678] omitted [2283, 926, 3592]
+candidates_total 361 first96 [926, 2283, 3592, 0, 1, 2, 4, 9, 15, 43, 89, 94, 95, 107, 108, 113, 114, 119, 127, 128, 137, 141, 145, 150, 151, 158, 159, 166, 179, 188, 189, 193, 194, 195, 198, 239, 252, 275, 276, 278, 280, 306, 311, 312, 315, 322, 325, 345, 347, 354, 356, 358, 383, 385, 412, 416, 419, 427, 428, 429, 437, 442, 443, 445, 446, 452, 454, 460, 462, 465, 468, 745, 759, 764, 775, 777, 788, 792, 794, 795, 797, 800, 837, 838, 840, 844, 876, 891, 892, 896, 905, 906, 921, 922, 925, 964]
+sample12 indices 0-31 with_table [0, 141] proved_empty_n 30 capped [] nodes 159948767 wall 73.42
+saved after chunk 0 elapsed 76.6
+sample12 branch 0: 1 tables capped=False nodes=4848953
+sample12 via 0 2nd slot (181) with_table [892, 2523] proved_empty_n 179 capped [] nodes 146233779 wall 68.33
+sample12 via 0+892: 1 tables capped=False nodes=824072
+sample12 via 0+892 3rd slot (90) with_table [] proved_empty_n 90 capped [] nodes 11741559 wall 5.74
+sample12 via 0+2523: 1 tables capped=False nodes=979656
+sample12 via 0+2523 3rd slot (99) with_table [] proved_empty_n 99 capped [] nodes 12903597 wall 6.29
+saved after branch 0 pending [141] elapsed 161.3
+sample12 branch 141: 2 tables capped=False nodes=4983394
+sample12 via 141 2nd slot (178) with_table [] proved_empty_n 178 capped [] nodes 147985848 wall 68.63
+sample12 via 141 2nd slot (178) with_table [347] proved_empty_n 177 capped [] nodes 144186330 wall 67.18
+sample12 via 141+347: 1 tables capped=False nodes=855853
+sample12 via 141+347 3rd slot (88) with_table [] proved_empty_n 88 capped [] nodes 10919346 wall 5.07
+saved after branch 141 pending [] elapsed 305.9
+configs 0 pending [] chunks [[0, 31]] runtime 305.92 DONE
