@@ -1,0 +1,192 @@
+[
+ {
+  "tuple": "central_greedy0",
+  "family_sizes": [
+   492,
+   468,
+   447,
+   474,
+   488,
+   493
+  ],
+  "depletion": {
+   "1": {
+    "choice_family_pairs": 14310,
+    "mean_actual_extensions": 34.93696715583508,
+    "mean_predicted_extensions_random40of456": 22.635375357261637,
+    "ratio_actual_over_predicted": 1.5434675415986412,
+    "mean_used_triples_in_candidate_set": 32.0
+   },
+   "2": {
+    "choice_family_pairs": 999896,
+    "mean_actual_extensions": 2.143959971837071,
+    "mean_predicted_extensions_random40of456": 0.8350666876897699,
+    "ratio_actual_over_predicted": 2.567411685129463,
+    "mean_used_triples_in_candidate_set": 64.0
+   },
+   "3": {
+    "choice_family_pairs": 2143737,
+    "mean_actual_extensions": 0.1075449087271433,
+    "mean_predicted_extensions_random40of456": 0.022887400970218276,
+    "ratio_actual_over_predicted": 4.6988694289528,
+    "mean_used_triples_in_candidate_set": 96.0
+   },
+   "4": {
+    "choice_family_pairs": 115274,
+    "mean_actual_extensions": 0.004163991880215834,
+    "mean_predicted_extensions_random40of456": 0.00043937941187533776,
+    "ratio_actual_over_predicted": 9.47698450968216,
+    "mean_used_triples_in_candidate_set": 128.0
+   },
+   "5": {
+    "choice_family_pairs": 96,
+    "mean_actual_extensions": 0.0,
+    "mean_predicted_extensions_random40of456": 5.470906623027355e-06,
+    "ratio_actual_over_predicted": 0.0,
+    "mean_used_triples_in_candidate_set": 160.0
+   }
+  },
+  "rarity": [
+   {
+    "family": 0,
+    "tables": 492,
+    "participants_in_5choices": 68,
+    "mean_triple_freq_all_tables": 44.64939024390244,
+    "mean_triple_freq_participants": 44.56470588235294
+   },
+   {
+    "family": 1,
+    "tables": 468,
+    "participants_in_5choices": 76,
+    "mean_triple_freq_all_tables": 42.58258547008547,
+    "mean_triple_freq_participants": 42.70296052631579
+   },
+   {
+    "family": 2,
+    "tables": 447,
+    "participants_in_5choices": 72,
+    "mean_triple_freq_all_tables": 40.94776286353468,
+    "mean_triple_freq_participants": 40.71284722222222
+   },
+   {
+    "family": 3,
+    "tables": 474,
+    "participants_in_5choices": 75,
+    "mean_triple_freq_all_tables": 43.027320675105486,
+    "mean_triple_freq_participants": 43.001333333333335
+   },
+   {
+    "family": 4,
+    "tables": 488,
+    "participants_in_5choices": 72,
+    "mean_triple_freq_all_tables": 44.33452868852459,
+    "mean_triple_freq_participants": 44.140625
+   },
+   {
+    "family": 5,
+    "tables": 493,
+    "participants_in_5choices": 72,
+    "mean_triple_freq_all_tables": 44.70882352941177,
+    "mean_triple_freq_participants": 45.043055555555554
+   }
+  ],
+  "table_candidate_overlap_distribution": {
+   "32": 14310
+  }
+ },
+ {
+  "tuple": "central_seed835",
+  "family_sizes": [
+   491,
+   531,
+   433,
+   487,
+   447,
+   464
+  ],
+  "depletion": {
+   "1": {
+    "choice_family_pairs": 14265,
+    "mean_actual_extensions": 34.72639327024185,
+    "mean_predicted_extensions_random40of456": 22.548817581295854,
+    "ratio_actual_over_predicted": 1.5400538473931886,
+    "mean_used_triples_in_candidate_set": 32.0
+   },
+   "2": {
+    "choice_family_pairs": 990744,
+    "mean_actual_extensions": 2.119788764807054,
+    "mean_predicted_extensions_random40of456": 0.8313138794193001,
+    "ratio_actual_over_predicted": 2.5499258670958262,
+    "mean_used_triples_in_candidate_set": 64.0
+   },
+   "3": {
+    "choice_family_pairs": 2100168,
+    "mean_actual_extensions": 0.10615722170797764,
+    "mean_predicted_extensions_random40of456": 0.022769036077213665,
+    "ratio_actual_over_predicted": 4.662350279035989,
+    "mean_used_triples_in_candidate_set": 96.0
+   },
+   "4": {
+    "choice_family_pairs": 111474,
+    "mean_actual_extensions": 0.003274306116224411,
+    "mean_predicted_extensions_random40of456": 0.0004367472676405146,
+    "ratio_actual_over_predicted": 7.497027134052921,
+    "mean_used_triples_in_candidate_set": 128.0
+   },
+   "5": {
+    "choice_family_pairs": 73,
+    "mean_actual_extensions": 0.0,
+    "mean_predicted_extensions_random40of456": 5.415122376797308e-06,
+    "ratio_actual_over_predicted": 0.0,
+    "mean_used_triples_in_candidate_set": 160.0
+   }
+  },
+  "rarity": [
+   {
+    "family": 0,
+    "tables": 491,
+    "participants_in_5choices": 52,
+    "mean_triple_freq_all_tables": 44.63095723014256,
+    "mean_triple_freq_participants": 44.46153846153846
+   },
+   {
+    "family": 1,
+    "tables": 531,
+    "participants_in_5choices": 58,
+    "mean_triple_freq_all_tables": 48.01478342749529,
+    "mean_triple_freq_participants": 47.90689655172414
+   },
+   {
+    "family": 2,
+    "tables": 433,
+    "participants_in_5choices": 51,
+    "mean_triple_freq_all_tables": 39.455658198614316,
+    "mean_triple_freq_participants": 39.627941176470586
+   },
+   {
+    "family": 3,
+    "tables": 487,
+    "participants_in_5choices": 57,
+    "mean_triple_freq_all_tables": 44.22032854209446,
+    "mean_triple_freq_participants": 44.07061403508772
+   },
+   {
+    "family": 4,
+    "tables": 447,
+    "participants_in_5choices": 53,
+    "mean_triple_freq_all_tables": 40.66767337807606,
+    "mean_triple_freq_participants": 40.7933962264151
+   },
+   {
+    "family": 5,
+    "tables": 464,
+    "participants_in_5choices": 46,
+    "mean_triple_freq_all_tables": 42.310775862068965,
+    "mean_triple_freq_participants": 42.12119565217391
+   }
+  ],
+  "table_candidate_overlap_distribution": {
+   "32": 14265
+  }
+ }
+]

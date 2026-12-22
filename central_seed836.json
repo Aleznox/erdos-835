@@ -1,0 +1,102 @@
+{
+ "name": "seed836",
+ "pairs": [
+  {
+   "neighbour": 0,
+   "tables": 492,
+   "nodes": 762133927,
+   "seconds": 127.59
+  },
+  {
+   "neighbour": 1,
+   "tables": 520,
+   "nodes": 817100125,
+   "seconds": 139.29
+  },
+  {
+   "neighbour": 2,
+   "tables": 454,
+   "nodes": 751250955,
+   "seconds": 126.06
+  },
+  {
+   "neighbour": 3,
+   "tables": 491,
+   "nodes": 815595462,
+   "seconds": 139.97
+  },
+  {
+   "neighbour": 4,
+   "tables": 456,
+   "nodes": 755375685,
+   "seconds": 68.8
+  },
+  {
+   "neighbour": 5,
+   "tables": 445,
+   "nodes": 749007947,
+   "seconds": 67.01
+  }
+ ],
+ "order_by_family_size": [
+  5,
+  2,
+  4,
+  3,
+  0,
+  1
+ ],
+ "prefixes": [
+  {
+   "neighbours_in_order": [
+    5
+   ],
+   "compatible": 445
+  },
+  {
+   "neighbours_in_order": [
+    5,
+    2
+   ],
+   "compatible": 14591
+  },
+  {
+   "neighbours_in_order": [
+    5,
+    2,
+    4
+   ],
+   "compatible": 29479
+  },
+  {
+   "neighbours_in_order": [
+    5,
+    2,
+    4,
+    3
+   ],
+   "compatible": 3218
+  },
+  {
+   "neighbours_in_order": [
+    5,
+    2,
+    4,
+    3,
+    0
+   ],
+   "compatible": 13
+  },
+  {
+   "neighbours_in_order": [
+    5,
+    2,
+    4,
+    3,
+    0,
+    1
+   ],
+   "compatible": 0
+  }
+ ]
+}
