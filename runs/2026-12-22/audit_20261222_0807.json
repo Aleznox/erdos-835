@@ -1,0 +1,3441 @@
+{
+ "alt_sample_index": 2,
+ "rechoose_idx": 2,
+ "neighbour": 3592,
+ "overlap": {
+  "0": 1,
+  "1": 0,
+  "3": 1,
+  "4": 2,
+  "5": 0
+ },
+ "kept_neighbours": [
+  3592,
+  926,
+  678
+ ],
+ "omitted": [
+  2283,
+  2877,
+  3176
+ ],
+ "candidates_total": 379,
+ "candidates": [
+  2283,
+  2877,
+  3176,
+  7,
+  9,
+  11,
+  15,
+  36,
+  40,
+  41,
+  42,
+  88,
+  104,
+  105,
+  135,
+  137,
+  138,
+  145,
+  149,
+  150,
+  159,
+  161,
+  178,
+  179,
+  207,
+  210,
+  213,
+  214,
+  217,
+  223,
+  233,
+  239,
+  241,
+  243,
+  254,
+  258,
+  266,
+  269,
+  271,
+  274,
+  275,
+  276,
+  283,
+  284,
+  286,
+  288,
+  289,
+  290,
+  291,
+  292,
+  295,
+  296,
+  299,
+  301,
+  312,
+  322,
+  323,
+  325,
+  326,
+  341,
+  342,
+  347,
+  353,
+  354,
+  356,
+  362,
+  435,
+  440,
+  444,
+  451,
+  452,
+  459,
+  461,
+  463,
+  1263,
+  1264,
+  1267,
+  1269,
+  1270,
+  1275,
+  1282,
+  1298,
+  1299,
+  1309,
+  1325,
+  1329,
+  1334,
+  1340,
+  1341,
+  1345,
+  1347,
+  1351,
+  1352,
+  1353,
+  1357,
+  1360,
+  1402,
+  1410,
+  1411,
+  1412,
+  1417,
+  1469,
+  1473,
+  1479,
+  1489,
+  1498,
+  1499,
+  1500,
+  1508,
+  1515,
+  1518,
+  1519,
+  1521,
+  1523,
+  1549,
+  1558,
+  1560,
+  1564,
+  1570,
+  1586,
+  1588,
+  1597,
+  1598,
+  1610,
+  1614,
+  1623,
+  1627,
+  1643,
+  1647,
+  1651,
+  1655,
+  1716,
+  1724,
+  1745,
+  1763,
+  1764,
+  1774,
+  1779,
+  1792,
+  1793,
+  1797,
+  1799,
+  1809,
+  1818,
+  1819,
+  1823,
+  1831,
+  1840,
+  1857,
+  1866,
+  1867,
+  1941,
+  1942,
+  1945,
+  1946,
+  1957,
+  1959,
+  1960,
+  1966,
+  1973,
+  1981,
+  1989,
+  2006,
+  2007,
+  2008,
+  2012,
+  2019,
+  2026,
+  2031,
+  2032,
+  2033,
+  2045,
+  2048,
+  2054,
+  2055,
+  2060,
+  2061,
+  2072,
+  2078,
+  2079,
+  2084,
+  2085,
+  2086,
+  2089,
+  2091,
+  2108,
+  2110,
+  2112,
+  2113,
+  2116,
+  2117,
+  2122,
+  2136,
+  2140,
+  2141,
+  2142,
+  2143,
+  2145,
+  2149,
+  2219,
+  2234,
+  2237,
+  2254,
+  2267,
+  2271,
+  2272,
+  2276,
+  2277,
+  2298,
+  2302,
+  2304,
+  2307,
+  2308,
+  2309,
+  2321,
+  2325,
+  2326,
+  2327,
+  2332,
+  2353,
+  2354,
+  2355,
+  2362,
+  2364,
+  2367,
+  2380,
+  2383,
+  2384,
+  2385,
+  2387,
+  2388,
+  2389,
+  2393,
+  2395,
+  2406,
+  2407,
+  2481,
+  2489,
+  2503,
+  2504,
+  2505,
+  2507,
+  2508,
+  2511,
+  2532,
+  2534,
+  2539,
+  2542,
+  2546,
+  2553,
+  2555,
+  2558,
+  2577,
+  2590,
+  2607,
+  2612,
+  2615,
+  2620,
+  2629,
+  2630,
+  2637,
+  2646,
+  2658,
+  2660,
+  2662,
+  2671,
+  2711,
+  2720,
+  2721,
+  2741,
+  2756,
+  2757,
+  2758,
+  2760,
+  2772,
+  2775,
+  2777,
+  2795,
+  2804,
+  2817,
+  2819,
+  2822,
+  2842,
+  2856,
+  2865,
+  2875,
+  2892,
+  2893,
+  2905,
+  2912,
+  2918,
+  2929,
+  2941,
+  2945,
+  2955,
+  2956,
+  2985,
+  2988,
+  2989,
+  2998,
+  3003,
+  3004,
+  3029,
+  3037,
+  3039,
+  3055,
+  3056,
+  3073,
+  3076,
+  3081,
+  3083,
+  3090,
+  3108,
+  3124,
+  3125,
+  3126,
+  3133,
+  3134,
+  3139,
+  3141,
+  3145,
+  3148,
+  3153,
+  3165,
+  3167,
+  3171,
+  3183,
+  3184,
+  3200,
+  3204,
+  3205,
+  3208,
+  3209,
+  3210,
+  3252,
+  3253,
+  3268,
+  3337,
+  3344,
+  3600,
+  3605,
+  3606,
+  3609,
+  3610,
+  3612,
+  3614,
+  3617,
+  3626,
+  3627,
+  3635,
+  3636,
+  3650,
+  3651,
+  3653,
+  3657,
+  3661,
+  3675,
+  3678,
+  3679,
+  3680,
+  3681,
+  3688,
+  3695,
+  3696,
+  3699,
+  3700,
+  3701,
+  3702,
+  3707,
+  3712,
+  3713,
+  3721,
+  3724,
+  3731,
+  3762,
+  3776,
+  3777,
+  3853,
+  3855
+ ],
+ "chunk_indices": [
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125,
+  126,
+  127
+ ],
+ "chunk": [
+  1402,
+  1410,
+  1411,
+  1412,
+  1417,
+  1469,
+  1473,
+  1479,
+  1489,
+  1498,
+  1499,
+  1500,
+  1508,
+  1515,
+  1518,
+  1519,
+  1521,
+  1523,
+  1549,
+  1558,
+  1560,
+  1564,
+  1570,
+  1586,
+  1588,
+  1597,
+  1598,
+  1610,
+  1614,
+  1623,
+  1627,
+  1643
+ ],
+ "nodecap": 5000000,
+ "results": [
+  {
+   "neighbour": 1402,
+   "found": 0,
+   "nodes": 4875278,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1410,
+   "found": 0,
+   "nodes": 5000001,
+   "capped": true,
+   "tables": []
+  },
+  {
+   "neighbour": 1411,
+   "found": 0,
+   "nodes": 4411560,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1412,
+   "found": 0,
+   "nodes": 5000001,
+   "capped": true,
+   "tables": []
+  },
+  {
+   "neighbour": 1417,
+   "found": 0,
+   "nodes": 4664069,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1469,
+   "found": 0,
+   "nodes": 5000001,
+   "capped": true,
+   "tables": []
+  },
+  {
+   "neighbour": 1473,
+   "found": 0,
+   "nodes": 4858952,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1479,
+   "found": 0,
+   "nodes": 4803421,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1489,
+   "found": 0,
+   "nodes": 5000001,
+   "capped": true,
+   "tables": []
+  },
+  {
+   "neighbour": 1498,
+   "found": 0,
+   "nodes": 5000001,
+   "capped": true,
+   "tables": []
+  },
+  {
+   "neighbour": 1499,
+   "found": 0,
+   "nodes": 4975065,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1500,
+   "found": 0,
+   "nodes": 4761503,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1508,
+   "found": 0,
+   "nodes": 5000001,
+   "capped": true,
+   "tables": []
+  },
+  {
+   "neighbour": 1515,
+   "found": 0,
+   "nodes": 5000001,
+   "capped": true,
+   "tables": []
+  },
+  {
+   "neighbour": 1518,
+   "found": 0,
+   "nodes": 4841026,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1519,
+   "found": 0,
+   "nodes": 4576758,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1521,
+   "found": 0,
+   "nodes": 5000001,
+   "capped": true,
+   "tables": []
+  },
+  {
+   "neighbour": 1523,
+   "found": 0,
+   "nodes": 5000001,
+   "capped": true,
+   "tables": []
+  },
+  {
+   "neighbour": 1549,
+   "found": 0,
+   "nodes": 4976923,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1558,
+   "found": 0,
+   "nodes": 4952346,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1560,
+   "found": 0,
+   "nodes": 4576722,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1564,
+   "found": 0,
+   "nodes": 4583417,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1570,
+   "found": 0,
+   "nodes": 4755690,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1586,
+   "found": 0,
+   "nodes": 4680527,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1588,
+   "found": 0,
+   "nodes": 4622010,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1597,
+   "found": 0,
+   "nodes": 4777662,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1598,
+   "found": 1,
+   "nodes": 1993063,
+   "capped": false,
+   "tables": [
+    [
+     11,
+     27,
+     35,
+     51,
+     54,
+     79,
+     91,
+     93,
+     122,
+     137,
+     157,
+     203,
+     207,
+     210,
+     237,
+     240,
+     283,
+     291,
+     303,
+     319,
+     337,
+     346,
+     384,
+     411,
+     439,
+     453,
+     484,
+     489,
+     496,
+     504,
+     523,
+     524,
+     540,
+     548,
+     561,
+     572,
+     591,
+     610,
+     628,
+     679
+    ]
+   ]
+  },
+  {
+   "neighbour": 1610,
+   "found": 0,
+   "nodes": 4706231,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1614,
+   "found": 0,
+   "nodes": 4202825,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1623,
+   "found": 0,
+   "nodes": 4373874,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1627,
+   "found": 0,
+   "nodes": 4186982,
+   "capped": false,
+   "tables": []
+  },
+  {
+   "neighbour": 1643,
+   "found": 0,
+   "nodes": 4760574,
+   "capped": false,
+   "tables": []
+  }
+ ],
+ "with_table": [
+  1598
+ ],
+ "proved_empty": [
+  1402,
+  1411,
+  1417,
+  1473,
+  1479,
+  1499,
+  1500,
+  1518,
+  1519,
+  1549,
+  1558,
+  1560,
+  1564,
+  1570,
+  1586,
+  1588,
+  1597,
+  1610,
+  1614,
+  1623,
+  1627,
+  1643
+ ],
+ "capped_unknown": [
+  1410,
+  1412,
+  1469,
+  1489,
+  1498,
+  1508,
+  1515,
+  1521,
+  1523
+ ],
+ "wall_s": 67.86,
+ "branches_completed": [
+  {
+   "first_neighbour": 444,
+   "tables_total_found": 1,
+   "tables_enum_capped": false,
+   "tables_enum_nodes": 5736949,
+   "tables": [
+    [
+     7,
+     20,
+     36,
+     50,
+     63,
+     72,
+     77,
+     113,
+     124,
+     157,
+     165,
+     196,
+     204,
+     219,
+     237,
+     247,
+     253,
+     265,
+     306,
+     317,
+     336,
+     354,
+     361,
+     377,
+     423,
+     426,
+     432,
+     460,
+     483,
+     499,
+     524,
+     540,
+     555,
+     570,
+     593,
+     606,
+     631,
+     644,
+     662,
+     668
+    ]
+   ],
+   "per_table": [
+    {
+     "second_slot": {
+      "candidates": 179,
+      "with_tables": [],
+      "capped": [],
+      "nodes": 136754167,
+      "wall_s": 64.09,
+      "results": [
+       {
+        "neighbour": 7,
+        "found": 0,
+        "nodes": 787517,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 15,
+        "found": 0,
+        "nodes": 835036,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 41,
+        "found": 0,
+        "nodes": 795877,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 88,
+        "found": 0,
+        "nodes": 710632,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 135,
+        "found": 0,
+        "nodes": 830722,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 138,
+        "found": 0,
+        "nodes": 758482,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 150,
+        "found": 0,
+        "nodes": 784113,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 161,
+        "found": 0,
+        "nodes": 825384,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 210,
+        "found": 0,
+        "nodes": 781145,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 217,
+        "found": 0,
+        "nodes": 669261,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1263,
+        "found": 0,
+        "nodes": 722545,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1269,
+        "found": 0,
+        "nodes": 708088,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1270,
+        "found": 0,
+        "nodes": 751522,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1275,
+        "found": 0,
+        "nodes": 784141,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1282,
+        "found": 0,
+        "nodes": 747537,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1298,
+        "found": 0,
+        "nodes": 764956,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1299,
+        "found": 0,
+        "nodes": 723398,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1309,
+        "found": 0,
+        "nodes": 823881,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1325,
+        "found": 0,
+        "nodes": 720878,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1341,
+        "found": 0,
+        "nodes": 861098,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1345,
+        "found": 0,
+        "nodes": 670160,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1347,
+        "found": 0,
+        "nodes": 822128,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1351,
+        "found": 0,
+        "nodes": 846979,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1352,
+        "found": 0,
+        "nodes": 843549,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1353,
+        "found": 0,
+        "nodes": 868426,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1357,
+        "found": 0,
+        "nodes": 839835,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1360,
+        "found": 0,
+        "nodes": 878839,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1410,
+        "found": 0,
+        "nodes": 742679,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1411,
+        "found": 0,
+        "nodes": 733141,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1412,
+        "found": 0,
+        "nodes": 752163,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1417,
+        "found": 0,
+        "nodes": 856244,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1498,
+        "found": 0,
+        "nodes": 791210,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1499,
+        "found": 0,
+        "nodes": 708979,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1500,
+        "found": 0,
+        "nodes": 671110,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1515,
+        "found": 0,
+        "nodes": 796241,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1519,
+        "found": 0,
+        "nodes": 709007,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1521,
+        "found": 0,
+        "nodes": 775338,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1523,
+        "found": 0,
+        "nodes": 845942,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1549,
+        "found": 0,
+        "nodes": 759527,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1560,
+        "found": 0,
+        "nodes": 651135,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1564,
+        "found": 0,
+        "nodes": 666972,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1586,
+        "found": 0,
+        "nodes": 697963,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1597,
+        "found": 0,
+        "nodes": 623358,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1598,
+        "found": 0,
+        "nodes": 638822,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1610,
+        "found": 0,
+        "nodes": 722637,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1623,
+        "found": 0,
+        "nodes": 693291,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1627,
+        "found": 0,
+        "nodes": 658408,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1647,
+        "found": 0,
+        "nodes": 699278,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1651,
+        "found": 0,
+        "nodes": 652358,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1655,
+        "found": 0,
+        "nodes": 687225,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1763,
+        "found": 0,
+        "nodes": 643953,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1774,
+        "found": 0,
+        "nodes": 832295,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1797,
+        "found": 0,
+        "nodes": 750596,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1799,
+        "found": 0,
+        "nodes": 762703,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1809,
+        "found": 0,
+        "nodes": 773564,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1819,
+        "found": 0,
+        "nodes": 806854,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1831,
+        "found": 0,
+        "nodes": 836678,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1857,
+        "found": 0,
+        "nodes": 743837,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1866,
+        "found": 0,
+        "nodes": 808635,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1867,
+        "found": 0,
+        "nodes": 844190,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1973,
+        "found": 0,
+        "nodes": 800817,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1981,
+        "found": 0,
+        "nodes": 809534,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2006,
+        "found": 0,
+        "nodes": 770034,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2012,
+        "found": 0,
+        "nodes": 806940,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2019,
+        "found": 0,
+        "nodes": 888928,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2026,
+        "found": 0,
+        "nodes": 732707,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2032,
+        "found": 0,
+        "nodes": 721660,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2033,
+        "found": 0,
+        "nodes": 751029,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2048,
+        "found": 0,
+        "nodes": 811150,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2054,
+        "found": 0,
+        "nodes": 880570,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2060,
+        "found": 0,
+        "nodes": 902189,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2061,
+        "found": 0,
+        "nodes": 732655,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2078,
+        "found": 0,
+        "nodes": 748252,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2085,
+        "found": 0,
+        "nodes": 759373,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2086,
+        "found": 0,
+        "nodes": 691648,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2089,
+        "found": 0,
+        "nodes": 735567,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2108,
+        "found": 0,
+        "nodes": 776735,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2112,
+        "found": 0,
+        "nodes": 773341,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2113,
+        "found": 0,
+        "nodes": 721185,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2116,
+        "found": 0,
+        "nodes": 753903,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2117,
+        "found": 0,
+        "nodes": 736892,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2122,
+        "found": 0,
+        "nodes": 660117,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2136,
+        "found": 0,
+        "nodes": 723479,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2140,
+        "found": 0,
+        "nodes": 815402,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2141,
+        "found": 0,
+        "nodes": 801268,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2142,
+        "found": 0,
+        "nodes": 719391,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2143,
+        "found": 0,
+        "nodes": 846481,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2149,
+        "found": 0,
+        "nodes": 830128,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2254,
+        "found": 0,
+        "nodes": 767629,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2271,
+        "found": 0,
+        "nodes": 849657,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2272,
+        "found": 0,
+        "nodes": 748864,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2302,
+        "found": 0,
+        "nodes": 852128,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2304,
+        "found": 0,
+        "nodes": 652799,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2307,
+        "found": 0,
+        "nodes": 698392,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2309,
+        "found": 0,
+        "nodes": 868119,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2325,
+        "found": 0,
+        "nodes": 869264,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2327,
+        "found": 0,
+        "nodes": 834815,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2353,
+        "found": 0,
+        "nodes": 751784,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2355,
+        "found": 0,
+        "nodes": 802396,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2364,
+        "found": 0,
+        "nodes": 777882,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2367,
+        "found": 0,
+        "nodes": 775173,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2383,
+        "found": 0,
+        "nodes": 730859,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2387,
+        "found": 0,
+        "nodes": 750891,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2388,
+        "found": 0,
+        "nodes": 855751,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2389,
+        "found": 0,
+        "nodes": 773261,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2393,
+        "found": 0,
+        "nodes": 786801,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2395,
+        "found": 0,
+        "nodes": 631632,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2505,
+        "found": 0,
+        "nodes": 808155,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2534,
+        "found": 0,
+        "nodes": 775473,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2542,
+        "found": 0,
+        "nodes": 709946,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2553,
+        "found": 0,
+        "nodes": 885509,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2555,
+        "found": 0,
+        "nodes": 823794,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2577,
+        "found": 0,
+        "nodes": 788215,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2612,
+        "found": 0,
+        "nodes": 813206,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2629,
+        "found": 0,
+        "nodes": 828068,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2637,
+        "found": 0,
+        "nodes": 698724,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2662,
+        "found": 0,
+        "nodes": 720076,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2671,
+        "found": 0,
+        "nodes": 790747,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2711,
+        "found": 0,
+        "nodes": 824527,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2720,
+        "found": 0,
+        "nodes": 698191,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2775,
+        "found": 0,
+        "nodes": 772546,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2777,
+        "found": 0,
+        "nodes": 828823,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2795,
+        "found": 0,
+        "nodes": 718980,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2804,
+        "found": 0,
+        "nodes": 810616,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2817,
+        "found": 0,
+        "nodes": 755527,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2842,
+        "found": 0,
+        "nodes": 813787,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2856,
+        "found": 0,
+        "nodes": 773217,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2865,
+        "found": 0,
+        "nodes": 804043,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2893,
+        "found": 0,
+        "nodes": 699251,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2905,
+        "found": 0,
+        "nodes": 711705,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2912,
+        "found": 0,
+        "nodes": 704227,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2918,
+        "found": 0,
+        "nodes": 711230,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2941,
+        "found": 0,
+        "nodes": 760993,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2945,
+        "found": 0,
+        "nodes": 691872,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2955,
+        "found": 0,
+        "nodes": 754968,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2956,
+        "found": 0,
+        "nodes": 757995,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2985,
+        "found": 0,
+        "nodes": 728116,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2988,
+        "found": 0,
+        "nodes": 712271,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2998,
+        "found": 0,
+        "nodes": 714728,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3003,
+        "found": 0,
+        "nodes": 730268,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3004,
+        "found": 0,
+        "nodes": 692801,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3055,
+        "found": 0,
+        "nodes": 823739,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3081,
+        "found": 0,
+        "nodes": 824674,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3083,
+        "found": 0,
+        "nodes": 760527,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3090,
+        "found": 0,
+        "nodes": 778439,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3108,
+        "found": 0,
+        "nodes": 680267,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3124,
+        "found": 0,
+        "nodes": 797767,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3126,
+        "found": 0,
+        "nodes": 750715,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3133,
+        "found": 0,
+        "nodes": 739313,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3141,
+        "found": 0,
+        "nodes": 763929,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3148,
+        "found": 0,
+        "nodes": 768715,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3176,
+        "found": 0,
+        "nodes": 769368,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3183,
+        "found": 0,
+        "nodes": 760894,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3184,
+        "found": 0,
+        "nodes": 741514,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3200,
+        "found": 0,
+        "nodes": 759144,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3204,
+        "found": 0,
+        "nodes": 776193,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3252,
+        "found": 0,
+        "nodes": 856622,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3268,
+        "found": 0,
+        "nodes": 830886,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3605,
+        "found": 0,
+        "nodes": 805192,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3610,
+        "found": 0,
+        "nodes": 733678,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3614,
+        "found": 0,
+        "nodes": 738647,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3617,
+        "found": 0,
+        "nodes": 693301,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3635,
+        "found": 0,
+        "nodes": 809609,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3650,
+        "found": 0,
+        "nodes": 750615,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3653,
+        "found": 0,
+        "nodes": 637792,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3675,
+        "found": 0,
+        "nodes": 740336,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3678,
+        "found": 0,
+        "nodes": 867118,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3679,
+        "found": 0,
+        "nodes": 845631,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3680,
+        "found": 0,
+        "nodes": 618513,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3695,
+        "found": 0,
+        "nodes": 699817,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3696,
+        "found": 0,
+        "nodes": 746054,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3700,
+        "found": 0,
+        "nodes": 690018,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3701,
+        "found": 0,
+        "nodes": 693472,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3702,
+        "found": 0,
+        "nodes": 666430,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3707,
+        "found": 0,
+        "nodes": 728015,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3712,
+        "found": 0,
+        "nodes": 761389,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3721,
+        "found": 0,
+        "nodes": 890878,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3724,
+        "found": 0,
+        "nodes": 918835,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3762,
+        "found": 0,
+        "nodes": 751592,
+        "capped": false,
+        "tables": []
+       }
+      ]
+     },
+     "third_slot": []
+    }
+   ]
+  },
+  {
+   "first_neighbour": 1275,
+   "tables_total_found": 1,
+   "tables_enum_capped": false,
+   "tables_enum_nodes": 5049413,
+   "tables": [
+    [
+     1,
+     26,
+     44,
+     57,
+     74,
+     85,
+     108,
+     110,
+     132,
+     154,
+     163,
+     193,
+     203,
+     212,
+     242,
+     252,
+     266,
+     276,
+     305,
+     322,
+     328,
+     349,
+     375,
+     386,
+     392,
+     406,
+     442,
+     455,
+     478,
+     500,
+     509,
+     517,
+     537,
+     546,
+     570,
+     593,
+     600,
+     617,
+     624,
+     659
+    ]
+   ],
+   "per_table": [
+    {
+     "second_slot": {
+      "candidates": 181,
+      "with_tables": [],
+      "capped": [],
+      "nodes": 147474470,
+      "wall_s": 68.07,
+      "results": [
+       {
+        "neighbour": 9,
+        "found": 0,
+        "nodes": 901746,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 36,
+        "found": 0,
+        "nodes": 835798,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 40,
+        "found": 0,
+        "nodes": 849655,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 88,
+        "found": 0,
+        "nodes": 789671,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 104,
+        "found": 0,
+        "nodes": 922516,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 105,
+        "found": 0,
+        "nodes": 845254,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 137,
+        "found": 0,
+        "nodes": 809664,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 138,
+        "found": 0,
+        "nodes": 833335,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 145,
+        "found": 0,
+        "nodes": 799553,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 161,
+        "found": 0,
+        "nodes": 932910,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 207,
+        "found": 0,
+        "nodes": 775556,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 213,
+        "found": 0,
+        "nodes": 815487,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 217,
+        "found": 0,
+        "nodes": 713982,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 223,
+        "found": 0,
+        "nodes": 825113,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 233,
+        "found": 0,
+        "nodes": 730983,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 239,
+        "found": 0,
+        "nodes": 758997,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 241,
+        "found": 0,
+        "nodes": 870889,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 243,
+        "found": 0,
+        "nodes": 802992,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 254,
+        "found": 0,
+        "nodes": 776999,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 266,
+        "found": 0,
+        "nodes": 779728,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 269,
+        "found": 0,
+        "nodes": 790061,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 271,
+        "found": 0,
+        "nodes": 819341,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 276,
+        "found": 0,
+        "nodes": 778223,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 286,
+        "found": 0,
+        "nodes": 798253,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 288,
+        "found": 0,
+        "nodes": 907477,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 290,
+        "found": 0,
+        "nodes": 851241,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 291,
+        "found": 0,
+        "nodes": 788275,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 292,
+        "found": 0,
+        "nodes": 818901,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 296,
+        "found": 0,
+        "nodes": 848292,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 312,
+        "found": 0,
+        "nodes": 923488,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 322,
+        "found": 0,
+        "nodes": 809649,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 323,
+        "found": 0,
+        "nodes": 778699,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 341,
+        "found": 0,
+        "nodes": 744382,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 342,
+        "found": 0,
+        "nodes": 730840,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 353,
+        "found": 0,
+        "nodes": 767790,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 354,
+        "found": 0,
+        "nodes": 768999,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 356,
+        "found": 0,
+        "nodes": 705216,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 435,
+        "found": 0,
+        "nodes": 753905,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 440,
+        "found": 0,
+        "nodes": 771710,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 444,
+        "found": 0,
+        "nodes": 926935,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 451,
+        "found": 0,
+        "nodes": 722988,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 452,
+        "found": 0,
+        "nodes": 826330,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 459,
+        "found": 0,
+        "nodes": 807456,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 463,
+        "found": 0,
+        "nodes": 734366,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1549,
+        "found": 0,
+        "nodes": 772893,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1558,
+        "found": 0,
+        "nodes": 799022,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1560,
+        "found": 0,
+        "nodes": 731886,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1570,
+        "found": 0,
+        "nodes": 761375,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1586,
+        "found": 0,
+        "nodes": 726477,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1588,
+        "found": 0,
+        "nodes": 851565,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1597,
+        "found": 0,
+        "nodes": 768089,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1598,
+        "found": 0,
+        "nodes": 702158,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1614,
+        "found": 0,
+        "nodes": 745374,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1627,
+        "found": 0,
+        "nodes": 724063,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1643,
+        "found": 0,
+        "nodes": 856466,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1651,
+        "found": 0,
+        "nodes": 843141,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1655,
+        "found": 0,
+        "nodes": 798090,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1716,
+        "found": 0,
+        "nodes": 905488,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1724,
+        "found": 0,
+        "nodes": 794419,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1764,
+        "found": 0,
+        "nodes": 905486,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1799,
+        "found": 0,
+        "nodes": 836133,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1818,
+        "found": 0,
+        "nodes": 817559,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1819,
+        "found": 0,
+        "nodes": 799286,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1823,
+        "found": 0,
+        "nodes": 812015,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1857,
+        "found": 0,
+        "nodes": 888609,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1867,
+        "found": 0,
+        "nodes": 894109,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1942,
+        "found": 0,
+        "nodes": 871099,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1945,
+        "found": 0,
+        "nodes": 809327,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1966,
+        "found": 0,
+        "nodes": 841533,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1973,
+        "found": 0,
+        "nodes": 788214,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 1981,
+        "found": 0,
+        "nodes": 856968,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2019,
+        "found": 0,
+        "nodes": 836926,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2026,
+        "found": 0,
+        "nodes": 815857,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2031,
+        "found": 0,
+        "nodes": 838053,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2032,
+        "found": 0,
+        "nodes": 773128,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2033,
+        "found": 0,
+        "nodes": 799578,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2045,
+        "found": 0,
+        "nodes": 791836,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2054,
+        "found": 0,
+        "nodes": 786996,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2055,
+        "found": 0,
+        "nodes": 846678,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2072,
+        "found": 0,
+        "nodes": 785374,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2078,
+        "found": 0,
+        "nodes": 679299,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2084,
+        "found": 0,
+        "nodes": 832848,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2091,
+        "found": 0,
+        "nodes": 840349,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2108,
+        "found": 0,
+        "nodes": 780057,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2110,
+        "found": 0,
+        "nodes": 830444,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2116,
+        "found": 0,
+        "nodes": 824350,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2122,
+        "found": 0,
+        "nodes": 846122,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2136,
+        "found": 0,
+        "nodes": 761562,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2140,
+        "found": 0,
+        "nodes": 840798,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2142,
+        "found": 0,
+        "nodes": 868104,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2149,
+        "found": 0,
+        "nodes": 858247,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2219,
+        "found": 0,
+        "nodes": 819987,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2283,
+        "found": 0,
+        "nodes": 930429,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2298,
+        "found": 0,
+        "nodes": 712482,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2302,
+        "found": 0,
+        "nodes": 936829,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2304,
+        "found": 0,
+        "nodes": 735347,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2307,
+        "found": 0,
+        "nodes": 777613,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2308,
+        "found": 0,
+        "nodes": 779856,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2325,
+        "found": 0,
+        "nodes": 769245,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2326,
+        "found": 0,
+        "nodes": 747319,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2332,
+        "found": 0,
+        "nodes": 863848,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2354,
+        "found": 0,
+        "nodes": 872753,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2355,
+        "found": 0,
+        "nodes": 854733,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2364,
+        "found": 0,
+        "nodes": 868930,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2380,
+        "found": 0,
+        "nodes": 724850,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2383,
+        "found": 0,
+        "nodes": 726728,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2384,
+        "found": 0,
+        "nodes": 923414,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2385,
+        "found": 0,
+        "nodes": 879537,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2387,
+        "found": 0,
+        "nodes": 798708,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2388,
+        "found": 0,
+        "nodes": 831232,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2395,
+        "found": 0,
+        "nodes": 833273,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2406,
+        "found": 0,
+        "nodes": 821641,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2407,
+        "found": 0,
+        "nodes": 802483,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2489,
+        "found": 0,
+        "nodes": 784182,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2505,
+        "found": 0,
+        "nodes": 754944,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2507,
+        "found": 0,
+        "nodes": 920681,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2511,
+        "found": 0,
+        "nodes": 820870,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2590,
+        "found": 0,
+        "nodes": 780215,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2607,
+        "found": 0,
+        "nodes": 812889,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2612,
+        "found": 0,
+        "nodes": 797300,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2629,
+        "found": 0,
+        "nodes": 945103,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2630,
+        "found": 0,
+        "nodes": 873462,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2646,
+        "found": 0,
+        "nodes": 715141,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2660,
+        "found": 0,
+        "nodes": 830402,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2721,
+        "found": 0,
+        "nodes": 819037,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2741,
+        "found": 0,
+        "nodes": 773247,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2756,
+        "found": 0,
+        "nodes": 762608,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2760,
+        "found": 0,
+        "nodes": 917862,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2777,
+        "found": 0,
+        "nodes": 895926,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2795,
+        "found": 0,
+        "nodes": 848110,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2865,
+        "found": 0,
+        "nodes": 870649,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2875,
+        "found": 0,
+        "nodes": 871782,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2893,
+        "found": 0,
+        "nodes": 761329,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2905,
+        "found": 0,
+        "nodes": 790465,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2918,
+        "found": 0,
+        "nodes": 873471,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2929,
+        "found": 0,
+        "nodes": 836163,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2941,
+        "found": 0,
+        "nodes": 881021,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2945,
+        "found": 0,
+        "nodes": 746045,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2956,
+        "found": 0,
+        "nodes": 722390,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2985,
+        "found": 0,
+        "nodes": 787181,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2988,
+        "found": 0,
+        "nodes": 801357,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2989,
+        "found": 0,
+        "nodes": 780934,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 2998,
+        "found": 0,
+        "nodes": 796149,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3004,
+        "found": 0,
+        "nodes": 788352,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3037,
+        "found": 0,
+        "nodes": 942339,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3055,
+        "found": 0,
+        "nodes": 865299,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3125,
+        "found": 0,
+        "nodes": 863981,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3133,
+        "found": 0,
+        "nodes": 700272,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3134,
+        "found": 0,
+        "nodes": 983545,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3148,
+        "found": 0,
+        "nodes": 823526,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3153,
+        "found": 0,
+        "nodes": 793464,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3165,
+        "found": 0,
+        "nodes": 813803,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3167,
+        "found": 0,
+        "nodes": 873080,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3171,
+        "found": 0,
+        "nodes": 778457,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3176,
+        "found": 0,
+        "nodes": 832142,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3183,
+        "found": 0,
+        "nodes": 788681,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3200,
+        "found": 0,
+        "nodes": 865745,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3204,
+        "found": 0,
+        "nodes": 832195,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3205,
+        "found": 0,
+        "nodes": 848860,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3208,
+        "found": 0,
+        "nodes": 839337,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3252,
+        "found": 0,
+        "nodes": 864204,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3253,
+        "found": 0,
+        "nodes": 807798,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3337,
+        "found": 0,
+        "nodes": 853173,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3626,
+        "found": 0,
+        "nodes": 851627,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3636,
+        "found": 0,
+        "nodes": 803481,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3650,
+        "found": 0,
+        "nodes": 836289,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3651,
+        "found": 0,
+        "nodes": 850885,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3657,
+        "found": 0,
+        "nodes": 858872,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3661,
+        "found": 0,
+        "nodes": 682806,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3675,
+        "found": 0,
+        "nodes": 785960,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3681,
+        "found": 0,
+        "nodes": 716252,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3695,
+        "found": 0,
+        "nodes": 823202,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3700,
+        "found": 0,
+        "nodes": 815435,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3701,
+        "found": 0,
+        "nodes": 849598,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3702,
+        "found": 0,
+        "nodes": 768267,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3713,
+        "found": 0,
+        "nodes": 876311,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3721,
+        "found": 0,
+        "nodes": 849043,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3731,
+        "found": 0,
+        "nodes": 846994,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3776,
+        "found": 0,
+        "nodes": 728356,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3853,
+        "found": 0,
+        "nodes": 758176,
+        "capped": false,
+        "tables": []
+       },
+       {
+        "neighbour": 3855,
+        "found": 0,
+        "nodes": 751416,
+        "capped": false,
+        "tables": []
+       }
+      ]
+     },
+     "third_slot": []
+    }
+   ]
+  }
+ ],
+ "pending_completed": [
+  444,
+  1275
+ ],
+ "found_not_completed": [
+  1598
+ ],
+ "configs_found": [],
+ "control_sample0_cand7_nodes": 4351301,
+ "runtime_s": 209.96
+}
