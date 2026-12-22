@@ -1,0 +1,27 @@
+sample2 rechoose_idx 2 neighbour 3592 overlap {0: 1, 1: 0, 3: 1, 4: 2, 5: 0} kept [3592, 926, 678] omitted [2283, 2877, 3176]
+candidates_total 379 first32 [2283, 2877, 3176, 7, 9, 11, 15, 36, 40, 41, 42, 88, 104, 105, 135, 137, 138, 145, 149, 150, 159, 161, 178, 179, 207, 210, 213, 214, 217, 223, 233, 239]
+control sample0 cand7: 1 table, nodes 4351301
+sample3 rechoose_idx 4 neighbour 3176 overlap {0: 1, 1: 0, 2: 1, 3: 2, 5: 0} kept [3176, 926, 678] omitted [2283, 3592, 2877]
+sample3 indices384-389 [3833, 3834, 3839, 3841, 3853, 3855]
+sample3 indices384-389 cap5M with_table [] proved_empty_n 5 capped [3834] nodes 27544727 wall 12.6
+sample3 retry20m batch ending 16/169 with_table [] proved_empty_n 16 capped [] nodes 83718227 wall 38.68
+saved after retry batch 16 elapsed 54.4
+sample3 retry20m batch ending 32/169 with_table [] proved_empty_n 16 capped [] nodes 82644269 wall 38.5
+saved after retry batch 32 elapsed 92.9
+sample3 retry20m batch ending 48/169 with_table [] proved_empty_n 16 capped [] nodes 83908876 wall 38.69
+saved after retry batch 48 elapsed 131.6
+sample3 retry20m batch ending 64/169 with_table [] proved_empty_n 16 capped [] nodes 83533361 wall 38.01
+saved after retry batch 64 elapsed 169.6
+sample3 retry20m batch ending 80/169 with_table [1745] proved_empty_n 15 capped [] nodes 83247499 wall 37.88
+saved after retry batch 80 elapsed 207.5
+sample3-retry branch 1745: 1 tables capped=False nodes=5019653
+sample3-retry via 1745 2nd slot (204) with_table [] proved_empty_n 204 capped [] nodes 165318196 wall 76.63
+saved after retry branch 1745 pending [] elapsed 287.3
+sample3 retry20m batch ending 96/169 with_table [] proved_empty_n 16 capped [] nodes 84736511 wall 37.71
+saved after retry batch 96 elapsed 325.1
+sample3 retry20m batch ending 112/169 with_table [2145] proved_empty_n 15 capped [] nodes 84427679 wall 38.64
+saved after retry batch 112 elapsed 363.7
+sample3-retry branch 2145: 1 tables capped=False nodes=5484305
+sample3-retry via 2145 2nd slot (208) with_table [] proved_empty_n 208 capped [] nodes 167508152 wall 77.6
+saved after retry branch 2145 pending [] elapsed 444.8
+configs 0 pending [] runtime 444.81 DONE

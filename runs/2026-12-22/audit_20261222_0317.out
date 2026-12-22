@@ -1,0 +1,50 @@
+chunk 200..231: [1999, 2006, 2007, 2008, 2045, 2048, 2050, 2054, 2059, 2072, 2079, 2082, 2084, 2085, 2086, 2089, 2090, 2108, 2138, 2149, 2151, 2152, 2154, 2166, 2167, 2168, 2198, 2207, 2210, 2212, 2230, 2254]
+control 7: 1 table, nodes 4351301
+branch 1763: 1 tables capped=False nodes=3989602
+via 1763 2nd slot (204) with_table [] proved_empty 204 capped [] nodes 159174517 wall 77.07
+branch 1919: 1 tables capped=False nodes=5021914
+via 1919 2nd slot (200) with_table [2658] proved_empty 199 capped [] nodes 150871378 wall 74.21
+via 1919+2658: 1 tables capped=False nodes=795835
+via 1919+2658 3rd slot (69) with_table [] proved_empty 69 capped [] nodes 8535570 wall 4.31
+branch 1981: 1 tables capped=False nodes=5140534
+via 1981 2nd slot (209) with_table [280] proved_empty 208 capped [] nodes 155456378 wall 74.98
+via 1981+280: 1 tables capped=False nodes=627566
+via 1981+280 3rd slot (96) with_table [] proved_empty 96 capped [] nodes 11749700 wall 5.98
+branch 1992: 1 tables capped=False nodes=4547375
+via 1992 2nd slot (185) with_table [3794] proved_empty 184 capped [] nodes 142810685 wall 68.77
+via 1992+3794: 1 tables capped=False nodes=831214
+via 1992+3794 3rd slot (91) with_table [] proved_empty 91 capped [] nodes 11112341 wall 5.63
+cand 1999 0 4530390 False
+cand 2006 0 4909565 False
+cand 2007 0 4765486 False
+cand 2008 0 5000001 True
+cand 2045 0 4483026 False
+cand 2048 0 4957343 False
+cand 2050 0 4383175 False
+cand 2054 0 5000001 True
+cand 2059 0 4949114 False
+cand 2072 0 4254831 False
+cand 2079 0 4267496 False
+cand 2082 0 4628596 False
+cand 2084 1 3532718 False
+cand 2085 0 4893625 False
+cand 2086 0 4501406 False
+cand 2089 0 4257283 False
+cand 2090 0 4250726 False
+cand 2108 1 1562469 False
+cand 2138 0 4507067 False
+cand 2149 0 5000001 True
+cand 2151 0 5000001 True
+cand 2152 0 4763509 False
+cand 2154 0 4949893 False
+cand 2166 0 4849707 False
+cand 2167 0 4480441 False
+cand 2168 0 5000001 True
+cand 2198 0 5000001 True
+cand 2207 0 4499840 False
+cand 2210 0 4541318 False
+cand 2212 0 4669097 False
+cand 2230 0 5000001 True
+cand 2254 0 4825260 False
+chunk 200..231 @5M: with_table [2084, 2108] proved_empty 23 capped [2008, 2054, 2149, 2151, 2168, 2198, 2230] nodes 146213388 wall 69.15
+configs 0 runtime 397.5 DONE

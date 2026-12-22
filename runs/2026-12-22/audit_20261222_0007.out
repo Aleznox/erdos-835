@@ -1,0 +1,36 @@
+{
+  "cinco_bloques": {
+    "star_plus_outside_equals_total": true,
+    "feasible_equals_outside": true,
+    "outside_fraction": 0.2877
+  },
+  "seis_bloques": {
+    "star_plus_outside_equals_total": true,
+    "feasible_equals_outside": true,
+    "outside_fraction": 0.5017
+  },
+  "siete_bloques_pr3": {
+    "star_plus_outside_equals_total": true,
+    "feasible_equals_outside": true,
+    "outside_fraction": 0.6051
+  },
+  "bigmove_chunk0": {
+    "tasks": 30,
+    "alternatives_from_distribution": 57,
+    "alternatives_from_neighbours": 57,
+    "consistent_with_57": true
+  },
+  "siete_bloques_coste": {
+    "casos_fuera_estrella": 662,
+    "cota_inferior_segundos_serie": 780,
+    "cota_inferior_s_por_caso": 1.178,
+    "cota_inferior_4_procesos_s_si_uniforme": 195.0,
+    "nota": "cota inferior, no estimacion: la cola por caso es desconocida; muestrear 10 casos antes de barrer"
+  },
+  "pr5": {
+    "archivos": 52,
+    "todos_added": true,
+    "check": "exact-two-star success 2026-12-21T22:38:24Z"
+  }
+}
+OK: cifras internamente consistentes

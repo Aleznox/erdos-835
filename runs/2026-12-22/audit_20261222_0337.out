@@ -1,0 +1,47 @@
+chunk 296..327: [3022, 3026, 3037, 3042, 3043, 3045, 3055, 3062, 3066, 3070, 3350, 3352, 3353, 3355, 3361, 3383, 3384, 3391, 3393, 3402, 3404, 3411, 3412, 3443, 3447, 3466, 3467, 3470, 3500, 3511, 3512, 3516]
+control 7: 1 table, nodes 4351301
+branch 2627: 1 tables capped=False nodes=4352632
+via 2627 2nd slot (179) with_table [] proved_empty 179 capped [] nodes 139469343 wall 67.92
+branch 2658: 2 tables capped=False nodes=4490312
+via 2658 2nd slot (160) with_table [1919, 2108] proved_empty 158 capped [] nodes 127983383 wall 61.91
+via 2658+1919: 1 tables capped=False nodes=864087
+via 2658+1919 3rd slot (69) with_table [] proved_empty 69 capped [] nodes 8535570 wall 4.19
+via 2658+2108: 1 tables capped=False nodes=709567
+via 2658+2108 3rd slot (72) with_table [] proved_empty 72 capped [] nodes 9146278 wall 4.57
+via 2658 2nd slot (160) with_table [] proved_empty 160 capped [] nodes 121139753 wall 57.65
+branch 2739: 1 tables capped=False nodes=4492436
+via 2739 2nd slot (201) with_table [] proved_empty 201 capped [] nodes 146987811 wall 70.63
+cand 3022 0 4886188 False
+cand 3026 0 4064026 False
+cand 3037 0 4812622 False
+cand 3042 0 3635639 False
+cand 3043 0 4000253 False
+cand 3045 0 4372717 False
+cand 3055 0 4278471 False
+cand 3062 0 4292781 False
+cand 3066 0 4382109 False
+cand 3070 0 4225509 False
+cand 3350 0 4766425 False
+cand 3352 0 4893671 False
+cand 3353 0 4543435 False
+cand 3355 0 4605344 False
+cand 3361 0 4688472 False
+cand 3383 0 4429414 False
+cand 3384 0 4160305 False
+cand 3391 0 4338285 False
+cand 3393 0 4394548 False
+cand 3402 0 4451300 False
+cand 3404 0 4502395 False
+cand 3411 0 4295242 False
+cand 3412 0 4583605 False
+cand 3443 0 4683392 False
+cand 3447 0 4973204 False
+cand 3466 0 4404333 False
+cand 3467 0 4562266 False
+cand 3470 0 5000001 True
+cand 3500 1 876837 False
+cand 3511 0 4941055 False
+cand 3512 0 5000001 True
+cand 3516 0 4184494 False
+chunk 296..327 @5M: with_table [3500] proved_empty 29 capped [3470, 3512] nodes 140228339 wall 65.78
+configs 0 runtime 345.89 DONE

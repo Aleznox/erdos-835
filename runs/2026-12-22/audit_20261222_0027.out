@@ -1,0 +1,95 @@
+{'cfg': 0, 'central': 0, 'alts': 37}
+{'cfg': 1, 'central': 0, 'alts': 40}
+{'cfg': 2, 'central': 1121, 'alts': 42}
+{'cfg': 3, 'central': 1121, 'alts': 43}
+{'cfg': 4, 'central': 1121, 'alts': 47}
+{
+ "cases": 209,
+ "family_blocked_cand": {
+  "('blocked_by_used', 192)": 209,
+  "('cand', 264)": 209,
+  "('edge_max', 8)": 209,
+  "('family', 456)": 209
+ },
+ "edge_min_distribution": {
+  "5": 209
+ },
+ "orbit_counts_sorted_example": [
+  5,
+  5,
+  5,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  7,
+  7,
+  7,
+  7,
+  7,
+  7,
+  7,
+  7,
+  7,
+  7,
+  7,
+  7,
+  7,
+  7,
+  7,
+  7,
+  7,
+  7,
+  7,
+  8,
+  8,
+  8,
+  8
+ ],
+ "branch_total": 1049,
+ "branch_dead_empty_orbit": 0,
+ "branch_dead_uncoverable_edge": 0,
+ "branch_survive_one_step": 1049,
+ "survive_per_case_distribution": {
+  "5": 205,
+  "6": 4
+ },
+ "rows": [
+  {
+   "cfg": 0,
+   "central": 0,
+   "alts": 37
+  },
+  {
+   "cfg": 1,
+   "central": 0,
+   "alts": 40
+  },
+  {
+   "cfg": 2,
+   "central": 1121,
+   "alts": 42
+  },
+  {
+   "cfg": 3,
+   "central": 1121,
+   "alts": 43
+  },
+  {
+   "cfg": 4,
+   "central": 1121,
+   "alts": 47
+  }
+ ]
+}
+DONE

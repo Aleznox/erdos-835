@@ -1,0 +1,9 @@
+sample2 rechoose_idx 2 neighbour 3592 overlap {0: 1, 1: 0, 3: 1, 4: 2, 5: 0} kept [3592, 926, 678] omitted [2283, 2877, 3176]
+candidates_total 379 first32 [2283, 2877, 3176, 7, 9, 11, 15, 36, 40, 41, 42, 88, 104, 105, 135, 137, 138, 145, 149, 150, 159, 161, 178, 179, 207, 210, 213, 214, 217, 223, 233, 239]
+control sample0 cand7: 1 table, nodes 4351301
+sample2 first-slot idx64-95 cap5M with_table [444, 1275, 1282, 1325, 1340] proved_empty_n 14 capped [362, 452, 463, 1264, 1267, 1329, 1341, 1347, 1351, 1352, 1353, 1357, 1360] nodes 140521554 wall 64.65
+branch 295: 1 tables capped=False nodes=4970845
+via 295 2nd slot (175) with_table [] proved_empty_n 175 capped [] nodes 136209661 wall 64.3
+branch 323: 1 tables capped=False nodes=5411153
+via 323 2nd slot (184) with_table [] proved_empty_n 184 capped [] nodes 152603864 wall 71.92
+configs 0 runtime 210.62 DONE

@@ -1,0 +1,76 @@
+chunk 232..295: [2258, 2534, 2538, 2546, 2547, 2551, 2553, 2590, 2594, 2595, 2598, 2607, 2612, 2619, 2620, 2627, 2633, 2642, 2643, 2646, 2658, 2673, 2675, 2716, 2720, 2721, 2724, 2732, 2739, 2740, 2741, 2756, 2757, 2758, 2761, 2765, 2766, 2795, 2796, 2797, 2815, 2817, 2818, 2820, 2822, 2865, 2866, 2874, 2878, 2882, 2892, 2943, 2945, 2947, 2950, 2955, 2988, 2989, 2998, 2999, 3000, 3004, 3015, 3017]
+control 7: 1 table, nodes 4351301
+branch 2084: 1 tables capped=False nodes=4438600
+via 2084 2nd slot (204) with_table [3545] proved_empty 203 capped [] nodes 155736798 wall 74.41
+via 2084+3545: 1 tables capped=False nodes=789151
+via 2084+3545 3rd slot (89) with_table [] proved_empty 89 capped [] nodes 11129885 wall 5.67
+branch 2108: 1 tables capped=False nodes=4458551
+via 2108 2nd slot (193) with_table [2658] proved_empty 192 capped [] nodes 147582236 wall 71.42
+via 2108+2658: 1 tables capped=False nodes=785643
+via 2108+2658 3rd slot (72) with_table [] proved_empty 72 capped [] nodes 9146278 wall 4.65
+cand 2258 0 4890192 False
+cand 2534 0 5000001 True
+cand 2538 0 4441506 False
+cand 2546 0 4598744 False
+cand 2547 0 4767555 False
+cand 2551 0 4604869 False
+cand 2553 0 4878564 False
+cand 2590 0 4187412 False
+cand 2594 0 4631416 False
+cand 2595 0 4527183 False
+cand 2598 0 4208823 False
+cand 2607 0 4470361 False
+cand 2612 0 4666644 False
+cand 2619 0 4493805 False
+cand 2620 0 3764131 False
+cand 2627 1 3113396 False
+cand 2633 0 4866643 False
+cand 2642 0 4236602 False
+cand 2643 0 4701780 False
+cand 2646 0 4438543 False
+cand 2658 1 993711 False
+cand 2673 0 4792949 False
+cand 2675 0 5000001 True
+cand 2716 0 4370614 False
+cand 2720 0 4670845 False
+cand 2721 0 4660830 False
+cand 2724 0 4852270 False
+cand 2732 0 4667753 False
+cand 2739 1 2096571 False
+cand 2740 0 4735329 False
+cand 2741 0 4543734 False
+cand 2756 0 4775944 False
+cand 2757 0 4505902 False
+cand 2758 0 4647516 False
+cand 2761 0 4174270 False
+cand 2765 0 4715855 False
+cand 2766 0 4695717 False
+cand 2795 0 4621989 False
+cand 2796 0 4211273 False
+cand 2797 0 4079856 False
+cand 2815 0 4398919 False
+cand 2817 0 4974666 False
+cand 2818 0 4340125 False
+cand 2820 0 4249261 False
+cand 2822 0 4423558 False
+cand 2865 0 4357336 False
+cand 2866 0 4467369 False
+cand 2874 0 4517811 False
+cand 2878 0 4712516 False
+cand 2882 0 3978760 False
+cand 2892 0 3808224 False
+cand 2943 0 4659959 False
+cand 2945 0 4647728 False
+cand 2947 0 4334019 False
+cand 2950 0 4308204 False
+cand 2955 0 3931798 False
+cand 2988 0 4464624 False
+cand 2989 0 3739732 False
+cand 2998 0 4922557 False
+cand 2999 0 4389677 False
+cand 3000 0 5000001 True
+cand 3004 0 4204928 False
+cand 3015 0 4122934 False
+cand 3017 0 4607290 False
+chunk 232..295 @5M: with_table [2627, 2658, 2739] proved_empty 58 capped [2534, 2675, 3000] nodes 280863095 wall 132.54
+configs 0 runtime 299.01 DONE

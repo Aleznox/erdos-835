@@ -1,0 +1,12 @@
+control 7: 1 table, nodes 4351301
+branch 3681: 1 tables capped=False nodes=4757059
+via 3681 2nd slot (172) with_table [1519] proved_empty 171 capped [] nodes 135047182 wall 65.57
+via 3681+1519: 1 tables capped=False nodes=767352
+via 3681+1519 3rd slot (83) with_table [] proved_empty 83 capped [] nodes 10352305 wall 5.11
+branch 3794: 1 tables capped=False nodes=4954082
+via 3794 2nd slot (197) with_table [1992] proved_empty 196 capped [] nodes 147511854 wall 71.44
+via 3794+1992: 1 tables capped=False nodes=769056
+via 3794+1992 3rd slot (91) with_table [] proved_empty 91 capped [] nodes 11112341 wall 5.47
+branch 3839: 1 tables capped=False nodes=4238413
+via 3839 2nd slot (183) with_table [] proved_empty 183 capped [] nodes 140214136 wall 66.58
+configs 0 runtime 227.9 DONE
