@@ -1,0 +1,26 @@
+control sample0 cand7: exactly 1 table, fresh-solver nodes 6423095
+sample84 rechoose_idx 0 neighbour 2283 overlap {1: 0, 2: 4, 3: 4, 4: 5, 5: 0} kept [2283, 926, 678] omitted [3592, 2877, 3176]
+candidates_total 370 chunk [2112, 2116, 2117, 2136, 2140, 2149, 2194, 2210, 2212, 2216, 2222, 2223, 2234, 2254, 2534, 2537, 2538, 2546, 2553, 2589, 2590, 2607, 2612, 2620, 2630, 2636, 2637, 2643, 2646, 2658, 2660, 2708]
+sample84 indices 192-223 with_table [2136, 2538, 2589, 2708] proved_empty_n 28 capped [] nodes 220676690 wall 65.43
+sample84 branch 2136: 1 tables capped=False nodes=7265001
+sample84 via 2136 2nd slot (192) with_table [2589, 3353] proved_empty_n 190 capped [] nodes 222893499 wall 68.42
+sample84 via 2136+2589: 1 tables capped=False nodes=1148295
+sample84 via 2136+2589 3rd slot (84) with_table [] proved_empty_n 84 capped [] nodes 15388009 wall 5.11
+sample84 via 2136+3353: 1 tables capped=False nodes=1120310
+sample84 via 2136+3353 3rd slot (81) with_table [] proved_empty_n 81 capped [] nodes 15268488 wall 4.88
+saved after branch 2136 pending [2538, 2589, 2708] elapsed 150.9
+sample84 branch 2538: 1 tables capped=False nodes=7223912
+sample84 via 2538 2nd slot (174) with_table [] proved_empty_n 174 capped [] nodes 208441633 wall 63.42
+saved after branch 2538 pending [2589, 2708] elapsed 217.3
+sample84 branch 2589: 2 tables capped=False nodes=6921624
+sample84 via 2589 2nd slot (183) with_table [2136] proved_empty_n 182 capped [] nodes 215126522 wall 64.43
+sample84 via 2589+2136: 1 tables capped=False nodes=1166091
+sample84 via 2589+2136 3rd slot (84) with_table [] proved_empty_n 84 capped [] nodes 15388009 wall 4.84
+sample84 via 2589 2nd slot (183) with_table [3617] proved_empty_n 182 capped [] nodes 215328484 wall 63.67
+sample84 via 2589+3617: 1 tables capped=False nodes=1053122
+sample84 via 2589+3617 3rd slot (83) with_table [] proved_empty_n 83 capped [] nodes 15438306 wall 4.79
+saved after branch 2589 pending [2708] elapsed 358.9
+sample84 branch 2708: 1 tables capped=False nodes=7468274
+sample84 via 2708 2nd slot (192) with_table [] proved_empty_n 192 capped [] nodes 232008851 wall 69.5
+saved after branch 2708 pending [] elapsed 431.5
+configs 0 pending [] chunks [[192, 223]] runtime 431.53 DONE
