@@ -1,0 +1,23 @@
+control sample0 cand7: exactly 1 table, fresh-solver nodes 6423095
+sample65 rechoose_idx 3 neighbour 2877 overlap {0: 5, 1: 1, 2: 5, 4: 0, 5: 0} kept [2877, 3176, 678] omitted [2283, 926, 3592]
+candidates_total 361 chunk [1499, 1508, 1513, 1519, 1523, 1525, 1530, 1535, 1546, 1549, 1555, 1585, 1586, 1600, 1606, 1612, 1614, 1622, 1623, 1642, 1643, 1651, 1654, 1655, 1690, 1700, 1706, 1709, 1716, 1718, 1733, 1735]
+sample65 indices 128-159 with_table [1508, 1642] proved_empty_n 30 capped [] nodes 201983721 wall 72.57
+sample65 branch 1508: 1 tables capped=False nodes=6981453
+sample65 via 1508 2nd slot (186) with_table [745, 1642, 2466, 3592] proved_empty_n 182 capped [] nodes 203783186 wall 71.86
+sample65 via 1508+745: 1 tables capped=False nodes=1231019
+sample65 via 1508+745 3rd slot (85) with_table [] proved_empty_n 85 capped [] nodes 14087015 wall 4.68
+sample65 via 1508+1642: 1 tables capped=False nodes=1112918
+sample65 via 1508+1642 3rd slot (93) with_table [] proved_empty_n 93 capped [] nodes 16648249 wall 5.77
+sample65 via 1508+2466: 1 tables capped=False nodes=1247205
+sample65 via 1508+2466 3rd slot (83) with_table [] proved_empty_n 83 capped [] nodes 14310759 wall 5.22
+sample65 via 1508+3592: 1 tables capped=False nodes=1070684
+sample65 via 1508+3592 3rd slot (96) with_table [] proved_empty_n 96 capped [] nodes 16712943 wall 6.05
+saved after branch 1508 pending [1642] elapsed 175.2
+sample65 branch 1642: 1 tables capped=False nodes=6689113
+sample65 via 1642 2nd slot (181) with_table [1508, 1831] proved_empty_n 179 capped [] nodes 210919738 wall 72.79
+sample65 via 1642+1508: 1 tables capped=False nodes=1173528
+sample65 via 1642+1508 3rd slot (93) with_table [] proved_empty_n 93 capped [] nodes 16648249 wall 6.13
+sample65 via 1642+1831: 1 tables capped=False nodes=1168082
+sample65 via 1642+1831 3rd slot (88) with_table [] proved_empty_n 88 capped [] nodes 16500807 wall 6.15
+saved after branch 1642 pending [] elapsed 264.4
+configs 0 pending [] chunks [[128, 159]] runtime 264.43 DONE

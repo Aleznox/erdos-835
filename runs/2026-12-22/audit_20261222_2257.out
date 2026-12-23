@@ -1,0 +1,25 @@
+control sample0 cand7: exactly 1 table, fresh-solver nodes 6423095
+sample65 rechoose_idx 3 neighbour 2877 overlap {0: 5, 1: 1, 2: 5, 4: 0, 5: 0} kept [2877, 3176, 678] omitted [2283, 926, 3592]
+candidates_total 361 chunk [970, 975, 995, 1002, 1274, 1280, 1289, 1290, 1292, 1294, 1340, 1341, 1345, 1346, 1353, 1357, 1368, 1402, 1409, 1417, 1430, 1441, 1444, 1449, 1453, 1462, 1470, 1471, 1483, 1487, 1488, 1498]
+sample65 indices 96-127 with_table [970, 1345, 1346, 1462] proved_empty_n 28 capped [] nodes 200058731 wall 69.83
+sample65 branch 970: 1 tables capped=False nodes=6664110
+sample65 via 970 2nd slot (177) with_table [] proved_empty_n 177 capped [] nodes 200083590 wall 72.36
+saved after branch 970 pending [1345, 1346, 1462] elapsed 148.8
+sample65 branch 1345: 1 tables capped=False nodes=6385065
+sample65 via 1345 2nd slot (195) with_table [] proved_empty_n 195 capped [] nodes 217287588 wall 75.47
+saved after branch 1345 pending [1346, 1462] elapsed 227.3
+sample65 branch 1346: 1 tables capped=False nodes=6627780
+sample65 via 1346 2nd slot (191) with_table [166, 2464] proved_empty_n 189 capped [] nodes 221562436 wall 76.52
+sample65 via 1346+166: 1 tables capped=False nodes=1386697
+sample65 via 1346+166 3rd slot (90) with_table [] proved_empty_n 90 capped [] nodes 16723988 wall 6.39
+sample65 via 1346+2464: 1 tables capped=False nodes=1138079
+sample65 via 1346+2464 3rd slot (99) with_table [] proved_empty_n 99 capped [] nodes 18945849 wall 6.48
+saved after branch 1346 pending [1462] elapsed 321.0
+sample65 branch 1462: 1 tables capped=False nodes=7289567
+sample65 via 1462 2nd slot (175) with_table [788, 3735] proved_empty_n 173 capped [] nodes 199170762 wall 67.84
+sample65 via 1462+788: 1 tables capped=False nodes=1232887
+sample65 via 1462+788 3rd slot (86) with_table [] proved_empty_n 86 capped [] nodes 14884879 wall 5.39
+sample65 via 1462+3735: 1 tables capped=False nodes=1050372
+sample65 via 1462+3735 3rd slot (77) with_table [] proved_empty_n 77 capped [] nodes 14440004 wall 5.48
+saved after branch 1462 pending [] elapsed 404.2
+configs 0 pending [] chunks [[96, 127]] runtime 404.2 DONE
