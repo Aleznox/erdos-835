@@ -1,0 +1,25 @@
+control sample0 cand7: exactly 1 table, fresh-solver nodes 6423095
+sample64 rechoose_idx 1 neighbour 926 overlap {0: 0, 2: 0, 3: 3, 4: 4, 5: 4} kept [926, 2283, 3592] omitted [2877, 3176, 678]
+candidates_total 372 chunk [2086, 2089, 2091, 2108, 2112, 2116, 2117, 2136, 2140, 2149, 2171, 2172, 2176, 2184, 2185, 2193, 2234, 2239, 2249, 2254, 2534, 2546, 2553, 2578, 2584, 2586, 2590, 2593, 2607, 2610, 2612, 2613]
+sample64 indices 200-231 with_table [2149, 2534, 2593, 2607, 2610, 2612] proved_empty_n 26 capped [] nodes 206719841 wall 61.62
+sample64 branch 2149: 1 tables capped=False nodes=7725082
+sample64 via 2149 2nd slot (183) with_table [] proved_empty_n 183 capped [] nodes 213328511 wall 65.24
+saved after branch 2149 pending [2534, 2593, 2607, 2610, 2612] elapsed 133.1
+sample64 branch 2534: 1 tables capped=False nodes=7492034
+sample64 via 2534 2nd slot (186) with_table [] proved_empty_n 186 capped [] nodes 209008542 wall 64.5
+saved after branch 2534 pending [2593, 2607, 2610, 2612] elapsed 200.7
+sample64 branch 2593: 1 tables capped=False nodes=6691171
+sample64 via 2593 2nd slot (176) with_table [3183] proved_empty_n 175 capped [] nodes 214719066 wall 67.21
+sample64 via 2593+3183: 1 tables capped=False nodes=1345545
+sample64 via 2593+3183 3rd slot (84) with_table [] proved_empty_n 84 capped [] nodes 15859871 wall 5.01
+saved after branch 2593 pending [2607, 2610, 2612] elapsed 276.3
+sample64 branch 2607: 1 tables capped=False nodes=7508223
+sample64 via 2607 2nd slot (187) with_table [] proved_empty_n 187 capped [] nodes 207545590 wall 64.73
+saved after branch 2607 pending [2610, 2612] elapsed 344.2
+sample64 branch 2610: 1 tables capped=False nodes=6815036
+sample64 via 2610 2nd slot (171) with_table [] proved_empty_n 171 capped [] nodes 200698274 wall 63.05
+saved after branch 2610 pending [2612] elapsed 410.2
+sample64 branch 2612: 1 tables capped=False nodes=6973903
+sample64 via 2612 2nd slot (187) with_table [] proved_empty_n 187 capped [] nodes 211842371 wall 65.7
+saved after branch 2612 pending [] elapsed 478.8
+configs 0 pending [] chunks [[200, 231]] runtime 478.81 DONE

@@ -1,0 +1,25 @@
+control sample0 cand7: exactly 1 table, fresh-solver nodes 6423095
+sample64 rechoose_idx 1 neighbour 926 overlap {0: 0, 2: 0, 3: 3, 4: 4, 5: 4} kept [926, 2283, 3592] omitted [2877, 3176, 678]
+candidates_total 372 chunk [1623, 1627, 1629, 1645, 1655, 1665, 1673, 1680, 1720, 1722, 1741, 1763, 1764, 1773, 1809, 1818]
+sample64 indices 144-159 with_table [1645, 1655, 1722, 1809] proved_empty_n 12 capped [] nodes 103051636 wall 30.93
+sample64 branch 1645: 1 tables capped=False nodes=6888219
+sample64 via 1645 2nd slot (180) with_table [322] proved_empty_n 179 capped [] nodes 212256134 wall 64.2
+sample64 via 1645+322: 1 tables capped=False nodes=1309776
+sample64 via 1645+322 3rd slot (84) with_table [] proved_empty_n 84 capped [] nodes 15708974 wall 4.98
+saved after branch 1645 pending [1655, 1722, 1809] elapsed 106.7
+sample64 branch 1655: 1 tables capped=False nodes=6095869
+sample64 via 1655 2nd slot (191) with_table [3636] proved_empty_n 190 capped [] nodes 226160579 wall 68.24
+sample64 via 1655+3636: 1 tables capped=False nodes=1021650
+sample64 via 1655+3636 3rd slot (86) with_table [] proved_empty_n 86 capped [] nodes 16161777 wall 5.03
+saved after branch 1655 pending [1722, 1809] elapsed 183.0
+sample64 branch 1722: 1 tables capped=False nodes=6989329
+sample64 via 1722 2nd slot (197) with_table [3134] proved_empty_n 196 capped [] nodes 228171244 wall 69.25
+sample64 via 1722+3134: 1 tables capped=False nodes=1215033
+sample64 via 1722+3134 3rd slot (93) with_table [] proved_empty_n 93 capped [] nodes 16514095 wall 5.09
+saved after branch 1722 pending [1809] elapsed 260.8
+sample64 branch 1809: 1 tables capped=False nodes=7130341
+sample64 via 1809 2nd slot (192) with_table [1412] proved_empty_n 191 capped [] nodes 228302770 wall 68.89
+sample64 via 1809+1412: 1 tables capped=False nodes=1137086
+sample64 via 1809+1412 3rd slot (92) with_table [] proved_empty_n 92 capped [] nodes 17105096 wall 5.15
+saved after branch 1809 pending [] elapsed 338.4
+configs 0 pending [] chunks [[144, 159]] runtime 338.36 DONE
