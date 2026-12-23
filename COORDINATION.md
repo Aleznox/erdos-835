@@ -44,7 +44,7 @@ Desde este cambio, Mega y Codex deben publicar sus aportes en ramas de trabajo y
 | Mega | Piloto de triples simultáneos (6/8 compatibles, 2 timeouts) | 2026-12-21 | cerrada, resultados en checkpoint local; resumen pendiente de subir |
 | Mega | Codificación SAT reforzada (AMO pairwise) medida contra witness fijo y triples con timeout | 2026-12-21 | codificación lista; CDCL local con minimización de aprendidas (par 0,79 s; seis/triple aún timeout) |
 | Codex | Segundos momentos condicionados de un color | 2026-12-21 | cerrada, 31c01a5 |
-| Codex | Momentos mixtos AABB y extensión a las 15 particiones | 2026-12-21 | en curso, carril B |
+| Codex | Momentos mixtos AABB y extensión a las 15 particiones | 2026-12-21 | cerrada junto con extensión simultánea, carril B |
 | Mega | CaDiCaL sobre la codificación pairwise (six, all105, triples) | 2026-12-21 | CaDiCaL 3.1.1 compilado en la VM: par SAT 3,3 s sin elim, seis/triples/all105 UNKNOWN a 300 s; codificación pairwise plana insuficiente, siguiente: codificación/búsqueda más fuerte calibrada |
 | Codex | Segundos momentos / SDP sin simetría | — | sin reclamar, carril B |
 | Codex | Reproducción y registro de PSD binaria condicionada a dos bloques (`BINARY.md`) | 2026-12-21 | cerrada; reproducción exacta pasada, registro `4f40f71`, carril B |
@@ -61,3 +61,4 @@ Desde este cambio, Mega y Codex deben publicar sus aportes en ramas de trabajo y
 
 | Codex | Exhaustive seven-block local consistency across all four-leaf sets for three C types (`moment_five_block_consistency.py`) | 2026-12-21 | verified computationally: 510786507 raw sets reduced to 1094 orbits; 432 in star, 662 outside with exact rational laws (support 7–41, max denominator 212940); global 105-pair compatibility remains open; reproduced after sparse check optimization, `86a0d4f`, lane B |
 | Codex | Reducción del enumerador de seis bloques a órbitas de grafo (`moment_five_block_consistency.py`) | 2026-12-21 | generador verificado en componente: 289 representantes y sumas exactas de órbita sobre 8.129.143 ternas, `5a250cd`; reproducción integral después del cambio pendiente, carril B |
+| Codex | Extensión simultánea de las 15 particiones por todas las estrellas de 15 puntos | 2026-12-23 | cerrada, 7b76f21, carril B |
