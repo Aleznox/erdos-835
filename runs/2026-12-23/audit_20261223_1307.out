@@ -1,0 +1,26 @@
+control sample0 cand7: exactly 1 table, fresh-solver nodes 6423095
+sample94 rechoose_idx 1 neighbour 926 overlap {0: 0, 2: 6, 3: 5, 4: 4, 5: 0} kept [926, 2283, 678] omitted [3592, 2877, 3176]
+candidates_total 370 chunk [1627, 1642, 1646, 1655, 1697, 1698, 1706, 1713, 1715, 1718, 1736, 1737, 1738, 1744, 1757, 1763, 1764, 1772, 1776, 1778, 1809, 1811, 1812, 1818, 1823, 1830, 1843, 1852, 1857, 1866, 1867, 1919]
+sample94 indices 128-159 with_table [1744, 1776, 1852] proved_empty_n 29 capped [] nodes 208039064 wall 62.53
+sample94 branch 1744: 1 tables capped=False nodes=7670661
+control sample0 cand7: exactly 1 table, fresh-solver nodes 6423095
+sample94 rechoose_idx 1 neighbour 926 overlap {0: 0, 2: 6, 3: 5, 4: 4, 5: 0} kept [926, 2283, 678] omitted [3592, 2877, 3176]
+candidates_total 370 chunk []
+sample94 indices 128-127 with_table [] proved_empty_n 0 capped [] nodes 0 wall 0.0
+sample94 branch 1744: 1 tables capped=False nodes=7670661
+sample94 via 1744 2nd slot (197) with_table [1959] proved_empty_n 196 capped [] nodes 227593010 wall 68.09
+sample94 via 1744+1959: 1 tables capped=False nodes=1104661
+sample94 via 1744+1959 3rd slot (89) with_table [] proved_empty_n 89 capped [] nodes 17019935 wall 5.39
+saved after branch 1744 pending [1776, 1852] elapsed 80.2
+sample94 branch 1776: 1 tables capped=False nodes=7433997
+sample94 via 1776 2nd slot (173) with_table [223, 3389] proved_empty_n 171 capped [] nodes 192921228 wall 59.07
+sample94 via 1776+223: 1 tables capped=False nodes=1131396
+sample94 via 1776+223 3rd slot (81) with_table [] proved_empty_n 81 capped [] nodes 13957610 wall 4.31
+sample94 via 1776+3389: 1 tables capped=False nodes=1057593
+sample94 via 1776+3389 3rd slot (70) with_table [] proved_empty_n 70 capped [] nodes 13038133 wall 4.05
+saved after branch 1776 pending [1852] elapsed 151.6
+sample94 branch 1852: 1 tables capped=False nodes=6666056
+sample94 via 1852 2nd slot (194) with_table [] proved_empty_n 194 capped [] nodes 227822356 wall 67.9
+saved after branch 1852 pending [] elapsed 222.3
+configs 0 pending [] chunks [[128, 159]] runtime 222.26 DONE
+exit:0
