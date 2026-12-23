@@ -1,0 +1,24 @@
+control sample0 cand7: exactly 1 table, fresh-solver nodes 6423095
+sample65 rechoose_idx 3 neighbour 2877 overlap {0: 5, 1: 1, 2: 5, 4: 0, 5: 0} kept [2877, 3176, 678] omitted [2283, 926, 3592]
+candidates_total 361 chunk [3512, 3518, 3529, 3530, 3531, 3537, 3600, 3609, 3614, 3652, 3653, 3654, 3659, 3663, 3673, 3680, 3689, 3691, 3720, 3721, 3731, 3735, 3737, 3775, 3776, 3777, 3779, 3781, 3785, 3786, 3798, 3801, 3802, 3833, 3834, 3840, 3841, 3843, 3851, 3853, 3854]
+sample65 indices 320-360 with_table [3512, 3735, 3737, 3834, 3853] proved_empty_n 36 capped [] nodes 266705198 wall 96.91
+sample65 branch 3512: 1 tables capped=False nodes=6507413
+sample65 via 3512 2nd slot (185) with_table [2145] proved_empty_n 184 capped [] nodes 206723620 wall 73.55
+sample65 via 3512+2145: 1 tables capped=False nodes=1303155
+sample65 via 3512+2145 3rd slot (97) with_table [] proved_empty_n 97 capped [] nodes 17574488 wall 6.79
+saved after branch 3512 pending [3735, 3737, 3834, 3853] elapsed 184.4
+sample65 branch 3735: 1 tables capped=False nodes=6738234
+sample65 via 3735 2nd slot (183) with_table [1462] proved_empty_n 182 capped [] nodes 212845525 wall 73.35
+sample65 via 3735+1462: 1 tables capped=False nodes=1334516
+sample65 via 3735+1462 3rd slot (77) with_table [] proved_empty_n 77 capped [] nodes 14440004 wall 5.58
+saved after branch 3735 pending [3737, 3834, 3853] elapsed 267.0
+sample65 branch 3737: 1 tables capped=False nodes=6598917
+sample65 via 3737 2nd slot (185) with_table [] proved_empty_n 185 capped [] nodes 215345820 wall 76.14
+saved after branch 3737 pending [3834, 3853] elapsed 346.3
+sample65 branch 3834: 1 tables capped=False nodes=7232808
+sample65 via 3834 2nd slot (181) with_table [] proved_empty_n 181 capped [] nodes 206124893 wall 73.22
+saved after branch 3834 pending [3853] elapsed 422.9
+sample65 branch 3853: 1 tables capped=False nodes=6106580
+sample65 via 3853 2nd slot (186) with_table [] proved_empty_n 186 capped [] nodes 210002529 wall 74.39
+saved after branch 3853 pending [] elapsed 500.0
+configs 0 pending [] chunks [[320, 360]] runtime 500.04 DONE

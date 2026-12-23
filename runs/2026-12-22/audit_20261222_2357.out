@@ -1,0 +1,26 @@
+control sample0 cand7: exactly 1 table, fresh-solver nodes 6423095
+sample65 rechoose_idx 3 neighbour 2877 overlap {0: 5, 1: 1, 2: 5, 4: 0, 5: 0} kept [2877, 3176, 678] omitted [2283, 926, 3592]
+candidates_total 361 chunk [2622, 2625, 2633, 2642, 2643, 2646, 2656, 2671, 2673, 2706, 2711, 2716, 2724, 2732, 2739, 2740]
+sample65 indices 272-287 with_table [2633, 2673] proved_empty_n 14 capped [] nodes 102039434 wall 37.36
+sample65 branch 2501: 1 tables capped=False nodes=6184164
+sample65 via 2501 2nd slot (166) with_table [15, 166, 1831] proved_empty_n 163 capped [] nodes 186266555 wall 65.32
+sample65 via 2501+15: 1 tables capped=False nodes=1189881
+sample65 via 2501+15 3rd slot (81) with_table [1831] proved_empty_n 80 capped [] nodes 14278667 wall 4.87
+CONFIG 1121 [2877, 3176, 678, 2501, 15, 1831] known True
+sample65 via 2501+166: 1 tables capped=False nodes=1238337
+sample65 via 2501+166 3rd slot (81) with_table [] proved_empty_n 81 capped [] nodes 14268418 wall 5.35
+sample65 via 2501+1831: 1 tables capped=False nodes=1117198
+sample65 via 2501+1831 3rd slot (79) with_table [15] proved_empty_n 78 capped [] nodes 14530440 wall 5.72
+CONFIG 1121 [2877, 3176, 678, 2501, 1831, 15] known True
+saved after branch 2501 pending [2532, 2633, 2673] elapsed 126.6
+sample65 branch 2532: 1 tables capped=False nodes=7573553
+sample65 via 2532 2nd slot (184) with_table [] proved_empty_n 184 capped [] nodes 205524526 wall 75.95
+saved after branch 2532 pending [2633, 2673] elapsed 206.1
+sample65 branch 2633: 2 tables capped=False nodes=6822311
+sample65 via 2633 2nd slot (169) with_table [] proved_empty_n 169 capped [] nodes 191038086 wall 67.79
+sample65 via 2633 2nd slot (169) with_table [] proved_empty_n 169 capped [] nodes 184829901 wall 64.5
+saved after branch 2633 pending [2673] elapsed 341.6
+sample65 branch 2673: 1 tables capped=False nodes=6355013
+sample65 via 2673 2nd slot (191) with_table [] proved_empty_n 191 capped [] nodes 218223885 wall 77.9
+saved after branch 2673 pending [] elapsed 422.4
+configs 2 pending [] chunks [[272, 287]] runtime 422.44 DONE

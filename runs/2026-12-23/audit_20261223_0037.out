@@ -1,0 +1,30 @@
+control sample0 cand7: exactly 1 table, fresh-solver nodes 6423095
+sample99 rechoose_idx 3 neighbour 2877 overlap {0: 3, 1: 7, 2: 6, 4: 0, 5: 0} kept [2877, 3176, 678] omitted [2283, 926, 3592]
+candidates_total 361 chunk [194, 195, 198, 239, 252, 275, 276, 278, 280, 306, 311, 312, 315, 322, 325, 345, 347, 354, 356, 358, 383, 385, 412, 416, 419, 427, 428, 429, 437, 442, 443, 445]
+sample99 indices 32-63 with_table [195, 198, 280, 347, 356] proved_empty_n 27 capped [] nodes 207584497 wall 74.19
+sample99 branch 195: 1 tables capped=False nodes=6864724
+sample99 via 195 2nd slot (177) with_table [1792] proved_empty_n 176 capped [] nodes 199560535 wall 70.41
+sample99 via 195+1792: 1 tables capped=False nodes=1076320
+sample99 via 195+1792 3rd slot (76) with_table [] proved_empty_n 76 capped [] nodes 14070530 wall 5.06
+saved after branch 195 pending [198, 280, 347, 356] elapsed 156.8
+sample99 branch 198: 1 tables capped=False nodes=6605152
+sample99 via 198 2nd slot (187) with_table [2671] proved_empty_n 186 capped [] nodes 206515295 wall 74.88
+sample99 via 198+2671: 1 tables capped=False nodes=1128653
+sample99 via 198+2671 3rd slot (93) with_table [] proved_empty_n 93 capped [] nodes 16614131 wall 5.99
+saved after branch 198 pending [280, 347, 356] elapsed 241.3
+sample99 branch 280: 1 tables capped=False nodes=6350876
+sample99 via 280 2nd slot (166) with_table [1795, 3775] proved_empty_n 164 capped [] nodes 187727255 wall 66.38
+sample99 via 280+1795: 1 tables capped=False nodes=1232020
+sample99 via 280+1795 3rd slot (78) with_table [] proved_empty_n 78 capped [] nodes 14419404 wall 5.3
+sample99 via 280+3775: 1 tables capped=False nodes=1299987
+sample99 via 280+3775 3rd slot (77) with_table [] proved_empty_n 77 capped [] nodes 13660462 wall 4.72
+saved after branch 280 pending [347, 356] elapsed 322.0
+sample99 branch 347: 1 tables capped=False nodes=6333448
+sample99 via 347 2nd slot (192) with_table [] proved_empty_n 192 capped [] nodes 215757284 wall 78.79
+saved after branch 347 pending [356] elapsed 403.8
+sample99 branch 356: 1 tables capped=False nodes=6250303
+sample99 via 356 2nd slot (197) with_table [2299] proved_empty_n 196 capped [] nodes 225389040 wall 80.24
+sample99 via 356+2299: 1 tables capped=False nodes=1078887
+sample99 via 356+2299 3rd slot (89) with_table [] proved_empty_n 89 capped [] nodes 15782300 wall 5.78
+saved after branch 356 pending [] elapsed 493.4
+configs 0 pending [] chunks [[32, 63]] runtime 493.42 DONE

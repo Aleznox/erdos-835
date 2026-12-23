@@ -1,0 +1,26 @@
+control sample0 cand7: exactly 1 table, fresh-solver nodes 6423095
+sample65 rechoose_idx 3 neighbour 2877 overlap {0: 5, 1: 1, 2: 5, 4: 0, 5: 0} kept [2877, 3176, 678] omitted [2283, 926, 3592]
+candidates_total 361 chunk [1986, 1988, 1989, 1992, 1993, 1995, 1997, 1999, 2006, 2007, 2008, 2012, 2019, 2022, 2059, 2080]
+sample65 indices 192-207 with_table [1989] proved_empty_n 15 capped [] nodes 112641847 wall 39.77
+sample65 branch 1831: 1 tables capped=False nodes=6881507
+sample65 via 1831 2nd slot (186) with_table [15, 1642, 2145, 2501] proved_empty_n 182 capped [] nodes 215619798 wall 77.87
+sample65 via 1831+15: 1 tables capped=False nodes=1203106
+sample65 via 1831+15 3rd slot (92) with_table [2145, 2501] proved_empty_n 90 capped [] nodes 16875423 wall 6.45
+CONFIG 1121 [2877, 3176, 678, 1831, 15, 2145] known True
+CONFIG 1121 [2877, 3176, 678, 1831, 15, 2501] known True
+sample65 via 1831+1642: 1 tables capped=False nodes=1179762
+sample65 via 1831+1642 3rd slot (88) with_table [] proved_empty_n 88 capped [] nodes 16500807 wall 6.06
+sample65 via 1831+2145: 1 tables capped=False nodes=1216860
+sample65 via 1831+2145 3rd slot (104) with_table [15] proved_empty_n 103 capped [] nodes 19710139 wall 7.22
+CONFIG 1121 [2877, 3176, 678, 1831, 2145, 15] known True
+sample65 via 1831+2501: 1 tables capped=False nodes=1111604
+sample65 via 1831+2501 3rd slot (79) with_table [15] proved_empty_n 78 capped [] nodes 14530440 wall 5.51
+CONFIG 1121 [2877, 3176, 678, 1831, 2501, 15] known True
+saved after branch 1831 pending [1960, 1989] elapsed 152.0
+sample65 branch 1960: 1 tables capped=False nodes=6957258
+sample65 via 1960 2nd slot (188) with_table [] proved_empty_n 188 capped [] nodes 220833308 wall 78.81
+saved after branch 1960 pending [1989] elapsed 234.0
+sample65 branch 1989: 1 tables capped=False nodes=7483270
+sample65 via 1989 2nd slot (175) with_table [] proved_empty_n 175 capped [] nodes 198128383 wall 71.01
+saved after branch 1989 pending [] elapsed 308.5
+configs 4 pending [] chunks [[192, 207]] runtime 308.47 DONE
