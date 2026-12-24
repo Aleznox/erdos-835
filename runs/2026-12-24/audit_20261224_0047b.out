@@ -1,0 +1,25 @@
+control sample0 cand7: exactly 1 table, fresh-solver nodes 6423095
+sample18 rechoose_idx 4 neighbour 3176 overlap {0: 1, 1: 3, 2: 0, 3: 3, 5: 0} kept [3176, 3592, 678] omitted [2283, 926, 2877]
+candidates_total 374 chunk [2607, 2612, 2619, 2620, 2622, 2627, 2633, 2642, 2646, 2649, 2652, 2658, 2671, 2673, 2675, 2711]
+sample18 indices 272-287 with_table [2619, 2620, 2652, 2671] proved_empty_n 12 capped [] nodes 100980479 wall 29.73
+sample18 branch 2619: 1 tables capped=False nodes=7190046
+sample18 via 2619 2nd slot (187) with_table [3600] proved_empty_n 186 capped [] nodes 215700231 wall 64.41
+sample18 via 2619+3600: 1 tables capped=False nodes=1305010
+sample18 via 2619+3600 3rd slot (87) with_table [] proved_empty_n 87 capped [] nodes 15774583 wall 4.85
+saved after branch 2619 pending [2620, 2652, 2671] elapsed 105.6
+sample18 branch 2620: 1 tables capped=False nodes=7051070
+sample18 via 2620 2nd slot (188) with_table [] proved_empty_n 188 capped [] nodes 213360964 wall 63.62
+saved after branch 2620 pending [2652, 2671] elapsed 172.1
+sample18 branch 2652: 1 tables capped=False nodes=6767883
+sample18 via 2652 2nd slot (178) with_table [] proved_empty_n 178 capped [] nodes 208954253 wall 61.84
+saved after branch 2652 pending [2671] elapsed 236.8
+sample18 branch 2671: 1 tables capped=False nodes=7612812
+sample18 via 2671 2nd slot (182) with_table [1486, 1762, 2484] proved_empty_n 179 capped [] nodes 212681389 wall 62.96
+sample18 via 2671+1486: 1 tables capped=False nodes=1204790
+sample18 via 2671+1486 3rd slot (100) with_table [] proved_empty_n 100 capped [] nodes 18101658 wall 5.56
+sample18 via 2671+1762: 1 tables capped=False nodes=1206565
+sample18 via 2671+1762 3rd slot (92) with_table [] proved_empty_n 92 capped [] nodes 16541688 wall 5.13
+sample18 via 2671+2484: 1 tables capped=False nodes=1284479
+sample18 via 2671+2484 3rd slot (87) with_table [] proved_empty_n 87 capped [] nodes 16471180 wall 5.24
+saved after branch 2671 pending [] elapsed 320.4
+configs 0 pending [] chunks [[272, 287]] runtime 320.44 DONE
