@@ -1,0 +1,21 @@
+control sample0 cand7: exactly 1 table, fresh-solver nodes 6423095
+sample27 rechoose_idx 4 neighbour 3176 overlap {0: 3, 1: 4, 2: 0, 3: 1, 5: 0} kept [3176, 3592, 678] omitted [2283, 926, 2877]
+candidates_total 374 chunk [3073, 3600, 3605, 3606, 3609, 3614, 3617, 3635, 3636, 3639, 3652, 3653, 3654, 3658, 3659, 3663]
+sample27 indices 336-351 with_table [3073, 3614, 3636, 3658] proved_empty_n 12 capped [] nodes 97537841 wall 29.68
+sample27 branch 3073: 1 tables capped=False nodes=6294652
+sample27 via 3073 2nd slot (187) with_table [1292] proved_empty_n 186 capped [] nodes 223049139 wall 67.16
+sample27 via 3073+1292: 1 tables capped=False nodes=1117150
+sample27 via 3073+1292 3rd slot (96) with_table [] proved_empty_n 96 capped [] nodes 17449451 wall 5.63
+saved after branch 3073 pending [3614, 3636, 3658] elapsed 108.6
+sample27 branch 3614: 1 tables capped=False nodes=6793838
+sample27 via 3614 2nd slot (200) with_table [243] proved_empty_n 199 capped [] nodes 234408001 wall 69.41
+sample27 via 3614+243: 1 tables capped=False nodes=1057923
+sample27 via 3614+243 3rd slot (91) with_table [] proved_empty_n 91 capped [] nodes 16426471 wall 4.99
+saved after branch 3614 pending [3636, 3658] elapsed 186.3
+sample27 branch 3636: 1 tables capped=False nodes=6784234
+sample27 via 3636 2nd slot (181) with_table [] proved_empty_n 181 capped [] nodes 216520072 wall 65.38
+saved after branch 3636 pending [3658] elapsed 254.6
+sample27 branch 3658: 1 tables capped=False nodes=6838450
+sample27 via 3658 2nd slot (189) with_table [] proved_empty_n 189 capped [] nodes 225092362 wall 67.94
+saved after branch 3658 pending [] elapsed 325.3
+configs 0 pending [] chunks [[336, 351]] runtime 325.34 DONE

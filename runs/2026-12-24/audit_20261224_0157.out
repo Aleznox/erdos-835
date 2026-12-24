@@ -1,0 +1,27 @@
+control sample0 cand7: exactly 1 table, fresh-solver nodes 6423095
+sample27 rechoose_idx 4 neighbour 3176 overlap {0: 3, 1: 4, 2: 0, 3: 1, 5: 0} kept [3176, 3592, 678] omitted [2283, 926, 2877]
+candidates_total 374 chunk [800, 828, 829, 837, 838, 844, 876, 891, 892, 894, 896, 919, 921, 922, 925, 927]
+sample27 indices 80-95 with_table [828, 844, 876, 925] proved_empty_n 12 capped [] nodes 90921575 wall 26.99
+sample27 branch 828: 1 tables capped=False nodes=7399885
+sample27 via 828 2nd slot (192) with_table [94, 2302] proved_empty_n 190 capped [] nodes 222495353 wall 65.4
+sample27 via 828+94: 1 tables capped=False nodes=1083597
+sample27 via 828+94 3rd slot (97) with_table [] proved_empty_n 97 capped [] nodes 18296736 wall 5.57
+sample27 via 828+2302: 1 tables capped=False nodes=1094952
+sample27 via 828+2302 3rd slot (96) with_table [] proved_empty_n 96 capped [] nodes 16646285 wall 4.99
+saved after branch 828 pending [844, 876, 925] elapsed 110.0
+sample27 branch 844: 1 tables capped=False nodes=6687396
+sample27 via 844 2nd slot (178) with_table [2054, 3855] proved_empty_n 176 capped [] nodes 214894029 wall 62.99
+sample27 via 844+2054: 1 tables capped=False nodes=1169885
+sample27 via 844+2054 3rd slot (81) with_table [] proved_empty_n 81 capped [] nodes 15594237 wall 4.84
+sample27 via 844+3855: 1 tables capped=False nodes=1161818
+sample27 via 844+3855 3rd slot (79) with_table [] proved_empty_n 79 capped [] nodes 14816190 wall 4.76
+saved after branch 844 pending [876, 925] elapsed 186.4
+sample27 branch 876: 1 tables capped=False nodes=7231597
+sample27 via 876 2nd slot (188) with_table [2671] proved_empty_n 187 capped [] nodes 221392680 wall 65.43
+sample27 via 876+2671: 1 tables capped=False nodes=1170140
+sample27 via 876+2671 3rd slot (89) with_table [] proved_empty_n 89 capped [] nodes 15723994 wall 4.95
+saved after branch 876 pending [925] elapsed 260.3
+sample27 branch 925: 1 tables capped=False nodes=7144065
+sample27 via 925 2nd slot (166) with_table [] proved_empty_n 166 capped [] nodes 193940739 wall 58.12
+saved after branch 925 pending [] elapsed 321.5
+configs 0 pending [] chunks [[80, 95]] runtime 321.48 DONE

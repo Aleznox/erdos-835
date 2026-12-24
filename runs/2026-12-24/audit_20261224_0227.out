@@ -1,0 +1,25 @@
+control sample0 cand7: exactly 1 table, fresh-solver nodes 6423095
+sample27 rechoose_idx 4 neighbour 3176 overlap {0: 3, 1: 4, 2: 0, 3: 1, 5: 0} kept [3176, 3592, 678] omitted [2283, 926, 2877]
+candidates_total 374 chunk [1511, 1513, 1515, 1518, 1519, 1523, 1525, 1531, 1533, 1549, 1558, 1560, 1561, 1570, 1582, 1585]
+sample27 indices 128-143 with_table [1519, 1531, 1585] proved_empty_n 13 capped [] nodes 101843924 wall 31.66
+sample27 branch 1519: 1 tables capped=False nodes=7479216
+sample27 via 1519 2nd slot (193) with_table [1341, 2026, 2671] proved_empty_n 190 capped [] nodes 232468424 wall 70.86
+sample27 via 1519+1341: 1 tables capped=False nodes=1039279
+sample27 via 1519+1341 3rd slot (94) with_table [] proved_empty_n 94 capped [] nodes 18922466 wall 6.46
+sample27 via 1519+2026: 1 tables capped=False nodes=1294856
+sample27 via 1519+2026 3rd slot (88) with_table [] proved_empty_n 88 capped [] nodes 16272832 wall 5.21
+sample27 via 1519+2671: 1 tables capped=False nodes=1254391
+sample27 via 1519+2671 3rd slot (86) with_table [] proved_empty_n 86 capped [] nodes 16294251 wall 5.01
+saved after branch 1519 pending [1531, 1585] elapsed 127.2
+sample27 branch 1531: 2 tables capped=False nodes=6203066
+sample27 via 1531 2nd slot (175) with_table [2054] proved_empty_n 174 capped [] nodes 214166428 wall 67.13
+sample27 via 1531+2054: 1 tables capped=False nodes=1376266
+sample27 via 1531+2054 3rd slot (75) with_table [] proved_empty_n 75 capped [] nodes 14470175 wall 4.66
+sample27 via 1531 2nd slot (175) with_table [] proved_empty_n 175 capped [] nodes 207163212 wall 63.52
+saved after branch 1531 pending [1585] elapsed 265.7
+sample27 branch 1585: 1 tables capped=False nodes=6715525
+sample27 via 1585 2nd slot (201) with_table [2671] proved_empty_n 200 capped [] nodes 239229505 wall 72.26
+sample27 via 1585+2671: 1 tables capped=False nodes=1282893
+sample27 via 1585+2671 3rd slot (83) with_table [] proved_empty_n 83 capped [] nodes 15681358 wall 5.06
+saved after branch 1585 pending [] elapsed 346.5
+configs 0 pending [] chunks [[128, 143]] runtime 346.5 DONE

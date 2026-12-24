@@ -1,0 +1,11 @@
+control sample0 cand7: exactly 1 table, fresh-solver nodes 6423095
+sample68 rechoose_idx 3 neighbour 2877 overlap {0: 7, 1: 0, 2: 0, 4: 2, 5: 2} kept [2877, 926, 3592] omitted [2283, 3176, 678]
+candidates_total 374 chunk [3200, 3202, 3204, 3208, 3210, 3212, 3252, 3253, 3300, 3301, 3303, 3304, 3312, 3313, 3337, 3600]
+sample68 indices 320-335 with_table [3202, 3210] proved_empty_n 14 capped [] nodes 108935986 wall 31.65
+sample68 branch 3202: 1 tables capped=False nodes=7036281
+sample68 via 3202 2nd slot (184) with_table [] proved_empty_n 184 capped [] nodes 204875214 wall 62.19
+saved after branch 3202 pending [3210] elapsed 99.8
+sample68 branch 3210: 1 tables capped=False nodes=7082153
+sample68 via 3210 2nd slot (188) with_table [] proved_empty_n 188 capped [] nodes 211735810 wall 65.2
+saved after branch 3210 pending [] elapsed 167.9
+configs 0 pending [] chunks [[320, 335]] runtime 167.94 DONE
